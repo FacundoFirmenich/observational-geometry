@@ -1,0 +1,56 @@
+{
+  "desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "offline": true,
+    "document_delivery": "authored document loaded directly into an offline Chromium page; requests blocked",
+    "nodes_tested_per_language": 42,
+    "languages": 2,
+    "edges": 56,
+    "tasks": 22,
+    "horizontal_overflow": false,
+    "javascript_errors": [],
+    "external_requests": [],
+    "interaction_checks": [
+      "guided previous/next",
+      "language switch",
+      "search",
+      "index selection",
+      "evidence view",
+      "zoom/fit",
+      "calculator",
+      "theme",
+      "appendix navigation",
+      "deep links"
+    ]
+  },
+  "mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "offline": true,
+    "document_delivery": "authored document loaded directly into an offline Chromium page; requests blocked",
+    "nodes_tested_per_language": 42,
+    "languages": 2,
+    "edges": 56,
+    "tasks": 22,
+    "horizontal_overflow": false,
+    "javascript_errors": [],
+    "external_requests": [],
+    "interaction_checks": [
+      "guided previous/next",
+      "language switch",
+      "search",
+      "index selection",
+      "evidence view",
+      "zoom/fit",
+      "calculator",
+      "theme",
+      "appendix navigation",
+      "deep links"
+    ]
+  }
+}

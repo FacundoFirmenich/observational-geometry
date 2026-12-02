@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this computational supplement and its associated manuscript when using the results or code."
+title: "Observational geometry and curvature reconstruction: Computational Supplement"
+type: software
+authors:
+  - family-names: Firmenich
+    given-names: Facundo
+    orcid: "https://orcid.org/0009-0002-6578-3811"
+repository-code: "https://github.com/FacundoFirmenich/observational-geometry"
+abstract: "Reproducible computational verification and bilingual epistemic atlas for calibrated observational geometry, curvature reconstruction, exact optical fibres, complementary acquisition, stability and resilience."
+keywords:
+  - mathematical physics
+  - differential geometry
+  - curvature reconstruction
+  - inverse problems
+  - Lorentzian geometry
+  - optimal recovery
+  - reproducibility

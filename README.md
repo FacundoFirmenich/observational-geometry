@@ -4,6 +4,12 @@
 
 Computational supplement reconstructed from the author's 1 December 2026 v7 scientific source archive. The private manuscript, its LaTeX files, written proofs, editorial correspondence, working-paper materials and exploratory decimal/cosmological corpus are not included.
 
+**[Castellano](README_ES.md)** · **[Epistemic atlas](docs/index.html)** · **[Atlas instructions / instrucciones](docs/README.md)**
+
+## Interactive scientific atlas
+
+Open `docs/index.html` in a browser after downloading the repository. The standalone bilingual atlas contains 42 scientific nodes, 56 semantic relations, a guided reading route, manuscript locators, the nine appendices, a formula-based acquisition explorer and links to all 22 scientific replay tasks. It runs offline with no MathBox, external JavaScript or hosted CI. GitHub's file view shows the HTML source; use the local browser for the interactive view. The optional browser check and its receipt are in `docs/`.
+
 ## Run locally
 
 Install Python (3.12 or 3.13) and the pinned scientific dependencies in a virtual environment of your choice. The original source archive records Python 3.12.14; the release replay here was performed using Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0 and mpmath 1.3.0.

@@ -1,0 +1,2196 @@
+{
+  "version": "v7",
+  "tracks": [
+    {
+      "id": "foundations",
+      "name": {
+        "es": "Contratos y fibras",
+        "en": "Contracts and fibres"
+      },
+      "color": "#167b82"
+    },
+    {
+      "id": "surfaces",
+      "name": {
+        "es": "Geometría de superficies",
+        "en": "Surface geometry"
+      },
+      "color": "#48805a"
+    },
+    {
+      "id": "physics",
+      "name": {
+        "es": "Realización y calibración",
+        "en": "Realisation and calibration"
+      },
+      "color": "#aa7336"
+    },
+    {
+      "id": "optics",
+      "name": {
+        "es": "Canal óptico y espectro",
+        "en": "Optical channel and spectrum"
+      },
+      "color": "#356fa4"
+    },
+    {
+      "id": "fibres",
+      "name": {
+        "es": "Fibras geométricas",
+        "en": "Geometric fibres"
+      },
+      "color": "#8260a7"
+    },
+    {
+      "id": "acquisition",
+      "name": {
+        "es": "Adquisición y estabilidad",
+        "en": "Acquisition and stability"
+      },
+      "color": "#a44e63"
+    },
+    {
+      "id": "robust",
+      "name": {
+        "es": "Resiliencia y evidencia",
+        "en": "Resilience and evidence"
+      },
+      "color": "#576879"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "contract",
+      "track": 0,
+      "section": "§1–2.2",
+      "ref": "(2.1)–(2.4)",
+      "title": {
+        "en": "The observation contract",
+        "es": "El contrato observacional"
+      },
+      "formula": "Θ_y = {ϑ : O_P(ϑ) = y} · T = T̃ ∘ O_P",
+      "question": {
+        "en": "What can the record actually identify?",
+        "es": "¿Qué puede identificar realmente el registro?"
+      },
+      "explain": {
+        "en": "A measurement is an application from admissible configurations to labelled data. The target may be a curvature value, a tensor or a field. Two configurations sharing the record need not share every target.",
+        "es": "Una medición es una aplicación de configuraciones admisibles a datos etiquetados. El objetivo puede ser una curvatura, un tensor o un campo. Dos configuraciones con el mismo registro pueden diferir en otros objetivos."
+      },
+      "mechanism": {
+        "en": "A target factors through the observation map precisely when it is constant on every nonempty fibre. Calibration variables belong to the admissible class, so their uncertainty is part of the mathematical problem.",
+        "es": "Un objetivo factoriza por la aplicación observacional precisamente cuando es constante en cada fibra no vacía. Las variables de calibración pertenecen a la clase admisible; su incertidumbre forma parte del problema matemático."
+      },
+      "scope": {
+        "en": "The map, the admissible class and the target must be fixed together. This is a criterion of identification, not an assertion of physical observability.",
+        "es": "Mapa, clase admisible y objetivo deben fijarse conjuntamente. Es un criterio de identificación, no una afirmación de observabilidad física."
+      },
+      "tasks": [],
+      "pages": {
+        "en": 4,
+        "es": 5
+      }
+    },
+    {
+      "id": "sufficiency",
+      "track": 0,
+      "section": "§2.3–2.4; A.1–A.2",
+      "ref": "§2.4",
+      "title": {
+        "en": "Quantitative sufficiency",
+        "es": "Suficiencia cuantitativa"
+      },
+      "formula": "‖Gx‖ ≤ C‖Ax‖",
+      "question": {
+        "en": "When does exact identification become stable?",
+        "es": "¿Cuándo se convierte la identificación en recuperación estable?"
+      },
+      "explain": {
+        "en": "For linear channels, the target can be recovered with a bounded factor precisely when a norm inequality controls it by the data. A minimum complementary catalogue separates every remaining target-distinct pair.",
+        "es": "En canales lineales, un factor acotado recupera el objetivo si una desigualdad de normas lo controla mediante los datos. Un catálogo complementario mínimo separa las parejas restantes con distinto objetivo."
+      },
+      "mechanism": {
+        "en": "The bounded factorisation criterion (Douglas) and the geometry of compatible records determine recovery constants. In finite dimension, independent scalar readings can remove the kernel by rank.",
+        "es": "El criterio de factorización acotada (Douglas) y la geometría de los registros compatibles determinan las constantes de recuperación. En dimensión finita, lecturas escalares independientes eliminan el núcleo por rango."
+      },
+      "scope": {
+        "en": "Exact recoverability, optimal error and acquisition cost are distinct statements.",
+        "es": "Recuperabilidad exacta, error óptimo y coste de adquisición son afirmaciones distintas."
+      },
+      "tasks": [],
+      "pages": {
+        "en": 4,
+        "es": 5
+      }
+    },
+    {
+      "id": "granular",
+      "track": 0,
+      "section": "§2.5",
+      "ref": "Thm 2.2; Prop 2.3",
+      "title": {
+        "en": "Local uncertainty certificates",
+        "es": "Certificados locales de incertidumbre"
+      },
+      "formula": "Ω_ℓ(ε) = min_{Aᵀλ=ℓ} Σ_c ε_c |λ_c|",
+      "question": {
+        "en": "What is lost by replacing individual error bounds with an aggregate?",
+        "es": "¿Qué se pierde al sustituir las cotas individuales por una envolvente agregada?"
+      },
+      "explain": {
+        "en": "Retain the direction, screen, order and error budget of each reading. The scalar minimax interval is exact; a single Euclidean envelope generally enlarges it.",
+        "es": "Se conservan dirección, pantalla, orden y presupuesto de error de cada lectura. El intervalo minimax escalar es exacto; una envolvente euclídea única generalmente lo amplía."
+      },
+      "mechanism": {
+        "en": "Linear programming duality gives a weighted certificate for each target. Equality with the aggregate bound requires alignment of the absolute least-Euclidean-norm certificate and the positive error profile. Shared calibration modes can be cancelled by adding Bᵀλ=0.",
+        "es": "La dualidad lineal da un certificado ponderado por objetivo. La igualdad con la cota agregada exige alineación de los módulos del certificado de mínima norma euclídea y el perfil positivo de errores. Los modos comunes de calibración se cancelan añadiendo Bᵀλ=0."
+      },
+      "scope": {
+        "en": "Deterministic simultaneous bounds; no Gaussian or independence assumption. A finite optical example certifies strict improvement, not an empirical error distribution.",
+        "es": "Cotas deterministas simultáneas; sin hipótesis gaussianas ni de independencia. Un ejemplo óptico finito certifica mejora estricta, no una distribución empírica de errores."
+      },
+      "tasks": [
+        "granular_optics"
+      ],
+      "pages": {
+        "en": 6,
+        "es": 7
+      }
+    },
+    {
+      "id": "hierarchy",
+      "track": 1,
+      "section": "§3.1; A.3–A.4; E",
+      "ref": "Thm 3.2",
+      "title": {
+        "en": "Intrinsic geodesic refinement",
+        "es": "Refinamiento geodésico intrínseco"
+      },
+      "formula": "d_n = s·3⁻ⁿ;  N_n = 4ⁿ;  D = log 4 / log 3",
+      "question": {
+        "en": "How can a fractal measurement support live on a smooth surface?",
+        "es": "¿Cómo puede vivir un soporte de medición fractal sobre una superficie suave?"
+      },
+      "explain": {
+        "en": "Replace each geodesic edge by four smaller edges using an intrinsic equilateral construction. Uniform local containers keep branches separated except at allowed endpoints.",
+        "es": "Cada arista geodésica se sustituye por cuatro aristas menores mediante una construcción equilátera intrínseca. Los contenedores locales uniformes mantienen separadas las ramas salvo contactos permitidos."
+      },
+      "mechanism": {
+        "en": "Controlled Moran estimates yield a limiting simple arc, dimension log 4/log 3, positive finite Hausdorff measure and an Ahlfors-regular probability measure. The canonical parametrisation is Hölder with sharp exponent 1/D.",
+        "es": "Las estimaciones de Moran controladas producen un arco simple límite, dimensión log 4/log 3, medida de Hausdorff positiva y finita y una probabilidad Ahlfors-regular. La parametrización canónica es Hölder con exponente óptimo 1/D."
+      },
+      "scope": {
+        "en": "Small edges in a regular compact neighbourhood; the sphere has an explicit sufficient range s/R ≤ 3/5. The ambient metric is smooth.",
+        "es": "Aristas pequeñas en un entorno compacto regular; la esfera tiene rango suficiente explícito s/R ≤ 3/5. La métrica ambiente es suave."
+      },
+      "tasks": [
+        "historical_identities",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 7,
+        "es": 8
+      }
+    },
+    {
+      "id": "area",
+      "track": 1,
+      "section": "§3.2; A.5–A.6",
+      "ref": "Lem 3.3; Thm 3.4",
+      "title": {
+        "en": "Curvature from residual area",
+        "es": "Curvatura a partir del área residual"
+      },
+      "formula": "Area(τ) = √3 d²/4 + √3 K(p)d⁴/32 + O(d⁵)",
+      "question": {
+        "en": "Which curvature is sampled by the hierarchy?",
+        "es": "¿Qué curvatura muestrea la jerarquía?"
+      },
+      "explain": {
+        "en": "The flat leading area and the next intrinsic term separate a curvature contribution. Summing the disjoint triangles yields the residual area law.",
+        "es": "El término plano dominante y el siguiente término intrínseco separan una contribución de curvatura. La suma de los triángulos disjuntos produce la ley de área residual."
+      },
+      "mechanism": {
+        "en": "The limit identifies an integral against the canonical measure, and address-local ratios recover curvature along the limiting arc. The flux ratio avoids the flat subtraction but retains a shrinking denominator.",
+        "es": "El límite identifica una integral respecto de la medida canónica y los cocientes localizados por direcciones recuperan curvatura sobre el arco límite. El cociente de flujo evita la resta plana pero conserva un denominador decreciente."
+      },
+      "scope": {
+        "en": "The record probes its support, not all interior curvature. Error amplification depends on refinement scale.",
+        "es": "El registro sondea su soporte, no toda la curvatura interior. La amplificación del error depende de la escala de refinamiento."
+      },
+      "tasks": [
+        "historical_identities",
+        "local_revisions",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 8,
+        "es": 9
+      }
+    },
+    {
+      "id": "localarea",
+      "track": 1,
+      "section": "App F.1",
+      "ref": "(F.1)–(F.2)",
+      "title": {
+        "en": "Local area estimators",
+        "es": "Estimadores locales de área"
+      },
+      "formula": "81/d² [1−(9/4)G₁/G₀] = K(p)+O(d)",
+      "question": {
+        "en": "How does a local protocol improve its truncation error?",
+        "es": "¿Cómo mejora un protocolo local su error de truncamiento?"
+      },
+      "explain": {
+        "en": "Two generations around the marked point give a local curvature estimator. Reversing the parent endpoints and retaining the oriented generator improves its asymptotic error from O(d) to O(d²).",
+        "es": "Dos generaciones alrededor del punto marcado dan un estimador local de curvatura. Invertir los extremos del segmento padre manteniendo el generador orientado mejora el error asintótico de O(d) a O(d²)."
+      },
+      "mechanism": {
+        "en": "The paired signed-scale expansions cancel odd terms. This is a geometric symmetry operation of the local protocol, not pooling unrelated curvature jurisdictions.",
+        "es": "Las expansiones emparejadas en escala con signo cancelan los términos impares. Es una operación de simetría geométrica del protocolo local, no una agregación de jurisdicciones de curvatura distintas."
+      },
+      "scope": {
+        "en": "Five triangles per one-sided scale, ten for the paired protocol; a smooth local metric and valid small containers.",
+        "es": "Cinco triángulos por escala unilateral, diez para el protocolo emparejado; métrica local suave y contenedores pequeños válidos."
+      },
+      "tasks": [
+        "historical_identities",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 65,
+        "es": 70
+      }
+    },
+    {
+      "id": "compensation",
+      "track": 1,
+      "section": "§3.3–3.4; A.7–A.10",
+      "ref": "Thm 3.6, 3.8; Cor 3.7, 3.9",
+      "title": {
+        "en": "Compensated invisible interiors",
+        "es": "Interiores invisibles compensados"
+      },
+      "formula": "g_F = e^(2F) g₀",
+      "question": {
+        "en": "Can the full hierarchical record remain fixed while the geometry changes?",
+        "es": "¿Puede mantenerse fijo todo el registro jerárquico mientras cambia la geometría?"
+      },
+      "explain": {
+        "en": "Conformal perturbations supported away from registered boundaries change interior curvature while preserving the recorded lengths, areas and holonomies under the compensation conditions. Arbitrarily many independent marked curvature parameters can be realised.",
+        "es": "Perturbaciones conformes soportadas lejos de los bordes registrados cambian curvatura interior y conservan longitudes, áreas y holonomías registradas bajo las condiciones de compensación. Pueden realizarse arbitrariamente muchos parámetros de curvatura marcados independientes."
+      },
+      "mechanism": {
+        "en": "Use disjoint local modifications, area compensation and a strict detour margin to preserve the geodesic construction. The new marked optical readings have diagonal response I/12.",
+        "es": "Se usan modificaciones locales disjuntas, compensación de área y un margen estricto de desvío para preservar la construcción geodésica. Las nuevas lecturas ópticas marcadas tienen respuesta diagonal I/12."
+      },
+      "scope": {
+        "en": "Small smooth perturbations of the labelled spherical reference; positive curvature and the prescribed finite records are retained.",
+        "es": "Pequeñas perturbaciones suaves de la referencia esférica etiquetada; se conservan curvatura positiva y los registros finitos prescritos."
+      },
+      "tasks": [
+        "historical_identities",
+        "historical_certificates",
+        "cone_and_sampling"
+      ],
+      "pages": {
+        "en": 9,
+        "es": 11
+      }
+    },
+    {
+      "id": "caps",
+      "track": 1,
+      "section": "§4.1–4.3; B",
+      "ref": "Lem 4.1; Prop 4.2; Thm 4.3",
+      "title": {
+        "en": "Cap holonomy as an inverse map",
+        "es": "Holonomía de casquetes como inversa"
+      },
+      "formula": "H_θF = −∫_{C_θ(x)} Δ_γF dΩ;  Λ_ℓ = 2π sin²θ P′_ℓ(cos θ)",
+      "question": {
+        "en": "What additional surface data separates conformal shapes?",
+        "es": "¿Qué datos adicionales separan formas conformes?"
+      },
+      "explain": {
+        "en": "Labelled cap holonomies encode the conformal curvature flux. The real phase lift is uniquely fixed by continuity and zero mean in the ideal continuum.",
+        "es": "Las holonomías etiquetadas de casquetes codifican el flujo de curvatura conforme. La continuidad y la media nula fijan la fase real en el continuo ideal."
+      },
+      "mechanism": {
+        "en": "Spherical harmonic diagonalisation exposes the individual multipliers. At π/3 the mean-zero conformal factor has a stable inverse; the constant mode is recovered separately using an area channel.",
+        "es": "La diagonalización armónica esférica revela los multiplicadores individuales. En π/3 el factor conforme de media nula admite una inversa estable; el modo constante se recupera mediante un canal de área separado."
+      },
+      "scope": {
+        "en": "Known spherical reference, labelled cap centres, lifted phases and conformal metric class.",
+        "es": "Referencia esférica conocida, centros etiquetados, fases levantadas y clase métrica conforme."
+      },
+      "tasks": [
+        "cone_and_sampling",
+        "expansion"
+      ],
+      "pages": {
+        "en": 11,
+        "es": 12
+      }
+    },
+    {
+      "id": "weak",
+      "track": 1,
+      "section": "§4.4–4.7",
+      "ref": "Thm 4.4–4.5",
+      "title": {
+        "en": "The weak sector at π/6",
+        "es": "El sector débil en π/6"
+      },
+      "formula": "ℓ ≡ 1 (mod 6);  error ≍ M^(1/(r+1)) ε^(r/(r+1))",
+      "question": {
+        "en": "Can an injective channel still be unstable?",
+        "es": "¿Puede ser inestable un canal inyectivo?"
+      },
+      "explain": {
+        "en": "At aperture π/6, one residue class of spherical harmonic degrees has decreasing multiplier magnitude while the other five have increasing magnitude. Retaining those classes separately gives a mixed Sobolev inverse.",
+        "es": "Con apertura π/6, una clase residual de grados armónicos tiene multiplicadores decrecientes, mientras las otras cinco tienen magnitudes crecientes. Conservar las clases por separado da una inversa en norma mixta de Sobolev."
+      },
+      "mechanism": {
+        "en": "The two-term Jacobi asymptotic isolates the weak sector. Cutting off only that sector balances propagated error and approximation error; opposite harmonics give the matching lower rate.",
+        "es": "La expansión de Jacobi a dos términos aísla el sector débil. El corte sólo de ese sector equilibra error propagado y de aproximación; armónicos opuestos dan la tasa inferior correspondiente."
+      },
+      "scope": {
+        "en": "r>0 is the extra Sobolev regularity and M is its prior bound. The rate is asymptotic in ε/M; injectivity alone does not give a uniformly stable inverse.",
+        "es": "r>0 es la regularidad adicional de Sobolev y M su cota previa. La tasa es asintótica en ε/M; la inyectividad por sí sola no da estabilidad uniforme."
+      },
+      "tasks": [
+        "expansion"
+      ],
+      "pages": {
+        "en": 12,
+        "es": 13
+      }
+    },
+    {
+      "id": "adaptivecaps",
+      "track": 1,
+      "section": "§4.7–4.8",
+      "ref": "Cor 4.6",
+      "title": {
+        "en": "Finite queries and bandwidth",
+        "es": "Consultas finitas y banda"
+      },
+      "formula": "finite cap record ≠ full conformal field",
+      "question": {
+        "en": "Does adaptivity remove the invisible interior?",
+        "es": "¿La adaptatividad elimina el interior invisible?"
+      },
+      "explain": {
+        "en": "Finite deterministic cap queries, even chosen from previous answers, can leave arbitrarily large compensated families on the reference branch. Finite reconstruction of a band-limited field is a different contract.",
+        "es": "Consultas deterministas finitas de casquetes, aun elegidas según respuestas anteriores, pueden dejar familias compensadas arbitrariamente grandes en la rama de referencia. La reconstrucción finita de un campo de banda limitada es otro contrato."
+      },
+      "mechanism": {
+        "en": "Collect the finite cap list on the reference transcript and enforce all its constraints in the compensated construction. For a finite harmonic band, positive quadrature can instead recover its coefficients.",
+        "es": "Se recoge la lista finita de casquetes en la transcripción de referencia y se imponen sus restricciones en la construcción compensada. Para una banda armónica finita, la cuadratura positiva puede recuperar sus coeficientes."
+      },
+      "scope": {
+        "en": "The obstruction assumes finite termination on the reference metric; known bandwidth and phase unwrapping change the admissible class.",
+        "es": "La obstrucción supone terminación finita en la métrica de referencia; la banda conocida y el desempaquetado de fase cambian la clase admisible."
+      },
+      "tasks": [
+        "cone_and_sampling",
+        "historical_certificates"
+      ],
+      "pages": {
+        "en": 13,
+        "es": 15
+      }
+    },
+    {
+      "id": "product",
+      "track": 2,
+      "section": "§5.1–5.2; C.1–C.4",
+      "ref": "Thm 5.4",
+      "title": {
+        "en": "Common Einstein–matter family",
+        "es": "Familia Einstein–materia común"
+      },
+      "formula": "g⁽⁴⁾ = −dt² + dz² + g;  𝓕 = K_g dA_g",
+      "question": {
+        "en": "Can geometries in the same fibre solve one fixed matter theory?",
+        "es": "¿Pueden geometrías de la misma fibra resolver una única teoría de materia?"
+      },
+      "explain": {
+        "en": "The positively curved surface products are realised in one magnetic square-root nonlinear electrodynamics theory, with fixed coupling, bundle and flux.",
+        "es": "Los productos con superficies de curvatura positiva se realizan en una teoría magnética de electrodinámica no lineal de raíz cuadrada, con acoplamiento, fibrado y flujo fijos."
+      },
+      "mechanism": {
+        "en": "The magnetic curvature form is K_g dA_g. Gauss–Bonnet fixes its integral on S². The product Einstein tensor and the gauge equations give the stated solution family.",
+        "es": "La forma de curvatura magnética es K_g dA_g. Gauss–Bonnet fija su integral en S². El tensor de Einstein del producto y las ecuaciones gauge dan la familia de soluciones."
+      },
+      "scope": {
+        "en": "Classical magnetic product sector, I>0; this is a family of exact backgrounds, not a general dynamical well-posedness result.",
+        "es": "Sector producto magnético clásico, I>0; es una familia de fondos exactos, no un resultado general de buena formulación dinámica."
+      },
+      "tasks": [
+        "historical_certificates",
+        "closure"
+      ],
+      "pages": {
+        "en": 14,
+        "es": 15
+      }
+    },
+    {
+      "id": "constitutive",
+      "track": 2,
+      "section": "§5.2.1–5.2.3; C.5–C.8",
+      "ref": "Thm 5.6; Prop 5.8",
+      "title": {
+        "en": "Constitutive rigidity and dynamics",
+        "es": "Rigidez constitutiva y dinámica"
+      },
+      "formula": "P_L = L−2IL′;  χ_L = L′+2IL″",
+      "question": {
+        "en": "Why does the transverse metric disappear, and what happens to waves?",
+        "es": "¿Por qué desaparece la métrica transversal y qué ocurre con las ondas?"
+      },
+      "explain": {
+        "en": "Transverse metric independence selects L=c√I. Extraordinary characteristic rank two alone allows L=c√I+d. The constant shifts the stress, separating the two conditions.",
+        "es": "La independencia de la métrica transversal selecciona L=c√I. El rango característico extraordinario dos por sí solo admite L=c√I+d. La constante desplaza el esfuerzo y separa ambas condiciones."
+      },
+      "mechanism": {
+        "en": "The constitutive ordinary differential equations give both classifications. For the standard frozen electromagnetic system, α=1+2IL″/L′>0 gives strong hyperbolicity; α=0 exhibits a constrained Jordan mode.",
+        "es": "Las ecuaciones diferenciales constitutivas dan ambas clasificaciones. Para el sistema electromagnético congelado estándar, α=1+2IL″/L′>0 da hiperbolicidad fuerte; α=0 exhibe un modo de Jordan en el subespacio de restricciones."
+      },
+      "scope": {
+        "en": "Connected interval of positive magnetic intensities, L∈C² and L′≠0; the dynamic result uses the specified product time and variables.",
+        "es": "Intervalo conexo de intensidades magnéticas positivas, L∈C² y L′≠0; el resultado dinámico usa el tiempo producto y las variables especificadas."
+      },
+      "tasks": [
+        "closure"
+      ],
+      "pages": {
+        "en": 15,
+        "es": 16
+      }
+    },
+    {
+      "id": "productoptics",
+      "track": 2,
+      "section": "§5.3; C.9–C.11; F",
+      "ref": "Prop 5.9–5.10; Cor 5.11",
+      "title": {
+        "en": "Product optics and spectral response",
+        "es": "Óptica del producto y respuesta espectral"
+      },
+      "formula": "J = diag(0,K);  a₂(p) = K(p)/12",
+      "question": {
+        "en": "What changes when an interior ray is acquired?",
+        "es": "¿Qué cambia al adquirir un rayo interior?"
+      },
+      "explain": {
+        "en": "A flat screen mode and a curved screen mode separate in the product. The logarithmic Jacobi record and relative spectral determinant give a calibrated response.",
+        "es": "En el producto se separan un modo plano de pantalla y otro curvo. El registro logarítmico de Jacobi y el determinante espectral relativo dan una respuesta calibrada."
+      },
+      "mechanism": {
+        "en": "The scalar Jacobi equation controls the curved mode, and the relative determinant links it to a one-dimensional boundary-value operator. Its leading vertex coefficient separates the marked interior parameters.",
+        "es": "La ecuación escalar de Jacobi controla el modo curvo y el determinante relativo lo enlaza con un operador unidimensional de contorno. El coeficiente dominante de vértice separa los parámetros interiores marcados."
+      },
+      "scope": {
+        "en": "The one-curved-mode coefficient differs from the two-curved-mode coefficient. Constant-curvature identities have their own domain.",
+        "es": "El coeficiente con un modo curvo difiere del correspondiente a dos modos. Las identidades de curvatura constante tienen su propio dominio."
+      },
+      "tasks": [
+        "historical_identities",
+        "historical_transport",
+        "cone_and_sampling"
+      ],
+      "pages": {
+        "en": 16,
+        "es": 18
+      }
+    },
+    {
+      "id": "calibration",
+      "track": 2,
+      "section": "§6.1–6.2; D",
+      "ref": "Thm 6.1–6.2; Prop 6.3–6.4",
+      "title": {
+        "en": "Independent calibration",
+        "es": "Calibración independiente"
+      },
+      "formula": "y = 1 − (9/4)(Z₂−Z₁)/(Z₁−Z₀);  K = Φ⁻¹(y)/s²",
+      "question": {
+        "en": "Can an unknown common gain and offset be eliminated?",
+        "es": "¿Pueden eliminarse una ganancia y un desplazamiento comunes desconocidos?"
+      },
+      "explain": {
+        "en": "Three accumulated area readings identify spherical curvature on the explicit admissible interval even with an unknown common affine instrumental response. A separately calibrated optical response supplies an independent contrast.",
+        "es": "Tres lecturas de área acumulada identifican la curvatura esférica en el intervalo admisible explícito aun con respuesta instrumental afín común desconocida. Una respuesta óptica calibrada por separado aporta un contraste independiente."
+      },
+      "mechanism": {
+        "en": "The area ratio cancels gain and offset. Strict monotonicity of Φ gives inversion; the spectral response E is strictly increasing on (−∞,π²). A separately fixed length ratio relates both acquisitions.",
+        "es": "El cociente de áreas cancela ganancia y desplazamiento. La monotonía estricta de Φ da la inversa; la respuesta espectral E es estrictamente creciente en (−∞,π²). Una razón de longitudes fijada independientemente relaciona las adquisiciones."
+      },
+      "scope": {
+        "en": "Area inversion assumes constant K, 0≤Ks²≤9/25, known s and common positive gain. The optical comparison assumes its independently specified calibration.",
+        "es": "La inversión de áreas supone K constante, 0≤Ks²≤9/25, s conocida y ganancia positiva común. La comparación óptica supone su calibración independiente."
+      },
+      "tasks": [
+        "historical_identities",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 18,
+        "es": 20
+      }
+    },
+    {
+      "id": "holonomy",
+      "track": 2,
+      "section": "App G",
+      "ref": "Thm G.1; Prop G.2; (G.6)",
+      "title": {
+        "en": "Full matrix holonomy",
+        "es": "Holonomía matricial completa"
+      },
+      "formula": "−h⁻² log H_{u,v}(h) → R(u,v)",
+      "question": {
+        "en": "Which additional information is carried by full Lorentz transport?",
+        "es": "¿Qué información adicional lleva el transporte de Lorentz completo?"
+      },
+      "explain": {
+        "en": "The complete infinitesimal plane channel observes six bivector-form components and detects scalar curvature invisible to null screens. Five appropriately chosen planes in three observer rest frames determine unrestricted algebraic curvature.",
+        "es": "El canal infinitesimal completo de plano observa seis componentes de la forma bivectorial y detecta curvatura escalar invisible a pantallas nulas. Cinco planos apropiados en tres marcos de reposo determinan la curvatura algebraica irrestricta."
+      },
+      "mechanism": {
+        "en": "Symmetry on bivectors leaves 21 entries before the single algebraic Bianchi relation. The annihilator of five measured planes has dimension one; its Bianchi contraction decides injectivity. Centred finite loops have bias O(h²) and logarithmic-noise amplification O(h⁻²).",
+        "es": "La simetría en bivectores deja 21 entradas antes de la relación de Bianchi algebraica. El anulador de cinco planos medidos tiene dimensión uno; su contracción de Bianchi decide inyectividad. Los bucles finitos centrados tienen sesgo O(h²) y amplificación O(h⁻²) del ruido logarítmico."
+      },
+      "scope": {
+        "en": "Calibrated oriented areas and complete transport matrices, not scalar rotation angles alone. Finite-loop error depends on smoothness and calibration.",
+        "es": "Áreas orientadas y matrices de transporte completas calibradas, no sólo ángulos escalares. El error de bucle finito depende de suavidad y calibración."
+      },
+      "tasks": [
+        "historical_certificates",
+        "historical_transport"
+      ],
+      "pages": {
+        "en": 66,
+        "es": 70
+      }
+    },
+    {
+      "id": "holonomyjets",
+      "track": 2,
+      "section": "App H",
+      "ref": "Prop H.1",
+      "title": {
+        "en": "Finite holonomy-jet designs",
+        "es": "Diseños finitos de jets de holonomía"
+      },
+      "formula": "j=1,2,3: directions 4,7,12; direction–plane pairs 10,21,38",
+      "question": {
+        "en": "How does transport compare curvature derivatives at distinct events?",
+        "es": "¿Cómo compara el transporte derivadas de curvatura en eventos distintos?"
+      },
+      "explain": {
+        "en": "Parallel transport identifies tensors at displaced points with the calibrated vertex frame. The first three orders admit sharp complete directional and direction–plane counts.",
+        "es": "El transporte paralelo identifica tensores en puntos desplazados con el marco calibrado del vértice. Los tres primeros órdenes admiten recuentos óptimos de direcciones completas y pares dirección–plano."
+      },
+      "mechanism": {
+        "en": "Integer Bianchi matrices and rational minors certify the stated ranks. Symmetrized higher derivative differences use common lower jets; commutators are fixed by the lower-order affine origin. Finite cycles and displacement stencils have separate error bounds.",
+        "es": "Matrices enteras de Bianchi y menores racionales certifican los rangos. Las diferencias de derivadas superiores simetrizadas usan jets inferiores comunes; los conmutadores están fijados por el origen afín de orden inferior. Ciclos finitos y diferencias de desplazamiento tienen cotas de error propias."
+      },
+      "scope": {
+        "en": "Ideal calibrated complete holonomy-jet records. Numerical Schwarzschild and Brinkmann evaluations are consistency checks, not blind observational reconstruction.",
+        "es": "Registros ideales calibrados de jets de holonomía completos. Las evaluaciones numéricas de Schwarzschild y Brinkmann son controles de consistencia, no reconstrucción observacional ciega."
+      },
+      "tasks": [
+        "historical_certificates",
+        "historical_transport"
+      ],
+      "pages": {
+        "en": 68,
+        "es": 72
+      }
+    },
+    {
+      "id": "jacobi",
+      "track": 3,
+      "section": "§7; I",
+      "ref": "Def 7.1; Lem 7.2",
+      "title": {
+        "en": "Calibrated null-screen data",
+        "es": "Datos calibrados de pantalla nula"
+      },
+      "formula": "𝔇″ + J𝔇 = 0;  𝔇(0)=0;  𝔇′(0)=I₂",
+      "question": {
+        "en": "What does a complete optical profile contain?",
+        "es": "¿Qué contiene un perfil óptico completo?"
+      },
+      "explain": {
+        "en": "A calibrated vertex tetrad, null direction, affine parameter and parallel screen fix the tidal matrix J and the Jacobi map. Area alone omits the independent shear.",
+        "es": "Una tétrada de vértice, dirección nula, parámetro afín y pantalla paralela calibrados fijan la matriz de marea J y la aplicación de Jacobi. El área sola omite la cizalla independiente."
+      },
+      "mechanism": {
+        "en": "Differentiating the Jacobi initial-value equation gives a triangular correspondence: each new tidal derivative appears with nonzero coefficient at Jacobi order j+3.",
+        "es": "La diferenciación del problema inicial de Jacobi da una correspondencia triangular: cada nueva derivada de marea aparece con coeficiente no nulo en el orden de Jacobi j+3."
+      },
+      "scope": {
+        "en": "Common tangent identification and calibration; data are geometric screen records, not automatically directly measured photon observables.",
+        "es": "Identificación tangente común y calibración; son registros geométricos de pantalla, no automáticamente observables fotónicos directos."
+      },
+      "tasks": [
+        "local_revisions",
+        "cone_and_sampling"
+      ],
+      "pages": {
+        "en": 20,
+        "es": 22
+      }
+    },
+    {
+      "id": "rank",
+      "track": 3,
+      "section": "§8.1–8.2; I.1–I.2",
+      "ref": "Prop 8.1; Thm 8.2",
+      "title": {
+        "en": "Exact longitudinal rank",
+        "es": "Rango longitudinal exacto"
+      },
+      "formula": "N_j=(j+1)(j+4)(j+5);  r_j=3(j+3)²−8;  k_j=N_j−r_j",
+      "question": {
+        "en": "How many curvature-jet coordinates does the null sky actually resolve?",
+        "es": "¿Cuántas coordenadas del jet de curvatura resuelve realmente el cielo nulo?"
+      },
+      "explain": {
+        "en": "For common lower curvature jets in four dimensions, the normal difference space has dimension N_j. The longitudinal screen map resolves a trace sector and an independent complex shear sector.",
+        "es": "Con jets inferiores comunes en cuatro dimensiones, el espacio normal de diferencias tiene dimensión N_j. La pantalla longitudinal resuelve un sector de traza y otro independiente de cizalla compleja."
+      },
+      "mechanism": {
+        "en": "Normal-coordinate jet correspondence and the scalar and spinorial harmonic descriptions give image dimensions (j+3)² and 2(j+1)(j+5). Their sum gives r_j. The invisible dimension is j³+7j²+11j+1.",
+        "es": "La correspondencia de jets normales y las descripciones armónicas escalar y espinorial dan dimensiones de imagen (j+3)² y 2(j+1)(j+5). Su suma da r_j. La dimensión invisible es j³+7j²+11j+1."
+      },
+      "scope": {
+        "en": "No field equations imposed. The statement concerns the longitudinal map at the specified order with equal lower jets.",
+        "es": "Sin ecuaciones de campo impuestas. Se trata del mapa longitudinal en el orden dado con jets inferiores iguales."
+      },
+      "tasks": [
+        "optical_spectrum",
+        "expansion",
+        "local_revisions"
+      ],
+      "pages": {
+        "en": 22,
+        "es": 24
+      }
+    },
+    {
+      "id": "einstein",
+      "track": 3,
+      "section": "§8.3",
+      "ref": "Prop 8.3; Cor 8.4–8.5",
+      "title": {
+        "en": "Einstein shear and rigidity",
+        "es": "Cizalla Einstein y rigidez"
+      },
+      "formula": "Ric(g)=Λg;  (j+1)(j+5) complex samples",
+      "question": {
+        "en": "What changes when the field equations restrict the fibre?",
+        "es": "¿Qué cambia cuando las ecuaciones de campo restringen la fibra?"
+      },
+      "explain": {
+        "en": "For fixed Λ Einstein germs with common lower jets, the shear channel identifies the remaining curvature jet. Suitable finite complex shear samples suffice. In the analytic category, all-order equality yields pointed local isometry.",
+        "es": "Para gérmenes Einstein con Λ fija y jets inferiores comunes, la cizalla identifica el jet restante. Bastan muestras complejas adecuadas. En categoría analítica, la igualdad a todo orden da isometría local apuntada."
+      },
+      "mechanism": {
+        "en": "The Einstein constraints remove independent Ricci freedom; the remaining Weyl spinors are recovered by their evaluation polynomial. The all-order argument then uses analytic jet determination.",
+        "es": "Las restricciones Einstein eliminan la libertad Ricci independiente; los espinores de Weyl restantes se recuperan mediante su polinomio de evaluación. El paso a todo orden usa determinación analítica por jets."
+      },
+      "scope": {
+        "en": "Fixed Λ and calibrated comparison. Smooth equality of jets does not alone imply germ equality.",
+        "es": "Λ fija y comparación calibrada. La igualdad de jets suaves no implica por sí sola igualdad de gérmenes."
+      },
+      "tasks": [
+        "local_revisions",
+        "plane_wave"
+      ],
+      "pages": {
+        "en": 23,
+        "es": 25
+      }
+    },
+    {
+      "id": "vacuum",
+      "track": 3,
+      "section": "§8.3",
+      "ref": "Prop 8.6",
+      "title": {
+        "en": "Smooth vacuum boundary",
+        "es": "Frontera del vacío suave"
+      },
+      "formula": "g_a = −2du dv + dx² + dy² + a(u)(x²−y²)du²",
+      "question": {
+        "en": "Where does analytic rigidity stop?",
+        "es": "¿Dónde termina la rigidez analítica?"
+      },
+      "explain": {
+        "en": "Smooth Ricci-flat plane-wave profiles flat at the vertex give nonisometric germs with the same vertex jets. A profile supported on the opposite side preserves future-cone records; a future-side profile can change them.",
+        "es": "Perfiles suaves de onda plana Ricci-nula, planos en el vértice, dan gérmenes no isométricos con los mismos jets. Un perfil activo del lado opuesto conserva el registro futuro; uno activo hacia el futuro puede modificarlo."
+      },
+      "mechanism": {
+        "en": "The explicit metric permits direct connection, curvature and screen calculations. Flatness of a at the origin leaves all Taylor coefficients unchanged but need not leave the germ unchanged.",
+        "es": "La métrica explícita permite calcular conexión, curvatura y pantalla. La planitud de a en el origen conserva todos los coeficientes de Taylor pero no necesariamente el germen."
+      },
+      "scope": {
+        "en": "The first comparison is a bilateral pointed germ with a common future cone. It does not contradict analytic rigidity.",
+        "es": "La primera comparación es de gérmenes bilaterales apuntados con cono futuro común. No contradice la rigidez analítica."
+      },
+      "tasks": [
+        "plane_wave"
+      ],
+      "pages": {
+        "en": 24,
+        "es": 26
+      }
+    },
+    {
+      "id": "flrw",
+      "track": 3,
+      "section": "§8.4; I.3",
+      "ref": "Prop 8.7–8.8; Cor 8.9",
+      "title": {
+        "en": "FLRW optical twins",
+        "es": "Gemelos ópticos FLRW"
+      },
+      "formula": "a_A=x²;  a_B=x²√(2x²−5x+4);  x=(1−5λ/3)^(1/5)",
+      "question": {
+        "en": "Can equal affine optics hide distinct cosmological geometries?",
+        "es": "¿Puede la óptica afín idéntica ocultar geometrías cosmológicas distintas?"
+      },
+      "explain": {
+        "en": "Two explicit nonisometric FLRW models share the calibrated affine optical profile along the past branch. Both satisfy the four standard energy conditions there; model B has a causal barotropic derivative.",
+        "es": "Dos modelos FLRW explícitos no isométricos comparten el perfil óptico afín calibrado en la rama pasada. Ambos satisfacen las cuatro condiciones de energía; el modelo B tiene derivada barotrópica causal."
+      },
+      "mechanism": {
+        "en": "The scale factors solve the common affine Jacobi relation while scalar-curvature derivatives distinguish the marked vertices. Independent redshift information can break the ambiguity.",
+        "es": "Los factores de escala resuelven la relación común de Jacobi afín, mientras derivadas de la curvatura escalar distinguen los vértices marcados. Información independiente de corrimiento al rojo puede romper la ambigüedad."
+      },
+      "scope": {
+        "en": "0<x≤1 on the regular past branch. The two sources need not have the same equation of state. These are geometric comparisons, not fits to cosmological data.",
+        "es": "0<x≤1 en la rama pasada regular. Las dos fuentes no necesitan la misma ecuación de estado. Son comparaciones geométricas, no ajustes a datos cosmológicos."
+      },
+      "tasks": [
+        "local_revisions",
+        "closure"
+      ],
+      "pages": {
+        "en": 25,
+        "es": 27
+      }
+    },
+    {
+      "id": "angular",
+      "track": 3,
+      "section": "§9.1–9.2",
+      "ref": "Thm 9.1",
+      "title": {
+        "en": "Finite angular quadrature",
+        "es": "Cuadratura angular finita"
+      },
+      "formula": "M_j=(j+3)(2j+5)",
+      "question": {
+        "en": "Can the entire optical image be sampled by finitely many directions?",
+        "es": "¿Puede muestrearse toda la imagen óptica con finitas direcciones?"
+      },
+      "explain": {
+        "en": "The longitudinal image occupies finite scalar and spin-two harmonic bands. Positive angular quadrature reproduces its normalized inner product exactly.",
+        "es": "La imagen longitudinal ocupa bandas armónicas finitas escalares y de espín dos. Una cuadratura angular positiva reproduce exactamente su producto interno normalizado."
+      },
+      "mechanism": {
+        "en": "Gauss–Legendre nodes and evenly spaced azimuths integrate all products needed for the band-limited Gram. Low orders also admit economical explicit designs.",
+        "es": "Nodos de Gauss–Legendre y acimuts equiespaciados integran todos los productos necesarios para el Gram de banda limitada. Los órdenes bajos admiten además diseños explícitos económicos."
+      },
+      "scope": {
+        "en": "Isometry of the image norm is not uniform conditioning of the tensor inverse. The design counts directions, not all mixed temporal configurations.",
+        "es": "La isometría de la norma de imagen no equivale a condicionamiento uniforme de la inversa tensorial. El diseño cuenta direcciones, no todas las configuraciones temporales mixtas."
+      },
+      "tasks": [
+        "cone_and_sampling",
+        "angular_norms",
+        "optical_spectrum"
+      ],
+      "pages": {
+        "en": 27,
+        "es": 29
+      }
+    },
+    {
+      "id": "spectrum",
+      "track": 3,
+      "section": "§9.3; I.4",
+      "ref": "Thm 9.2; Cor 9.3–9.4",
+      "title": {
+        "en": "Full optical singular spectrum",
+        "es": "Espectro singular óptico completo"
+      },
+      "formula": "L=j+2;  λ_tr=2^(L−1)(L!)²/[(L−ℓ)!(L+ℓ+1)!]",
+      "question": {
+        "en": "How strongly does each harmonic mode amplify noise?",
+        "es": "¿Cuánto amplifica el ruido cada modo armónico?"
+      },
+      "explain": {
+        "en": "Closed factorial formulas give squared singular values of the trace and shear sectors, with multiplicities. The pseudoinverse acts only on the observable complement of the kernel.",
+        "es": "Fórmulas factoriales cerradas dan los valores singulares al cuadrado de los sectores de traza y cizalla, con multiplicidades. La pseudoinversa actúa sólo en el complemento observable del núcleo."
+      },
+      "mechanism": {
+        "en": "A geometric Riesz representative reduces the Gram to spherical convolution. Scalar and spin-two harmonics diagonalise it. Rotational averaging proves the stated normalized angular-design optimum.",
+        "es": "Un representante de Riesz geométrico reduce el Gram a convolución esférica. Armónicos escalares y de espín dos lo diagonalizan. El promedio rotacional demuestra el óptimo de diseño angular normalizado declarado."
+      },
+      "scope": {
+        "en": "Positive ordered tetrad norm and normalized sky norm; exact finite spectra j=0–3 and additional numerical checks are separate from the all-order proof.",
+        "es": "Norma positiva tetrádica ordenada y norma celeste normalizada; espectros finitos exactos j=0–3 y contrastes numéricos adicionales se distinguen de la prueba a todo orden."
+      },
+      "tasks": [
+        "optical_spectrum",
+        "expansion"
+      ],
+      "pages": {
+        "en": 28,
+        "es": 30
+      }
+    },
+    {
+      "id": "cone",
+      "track": 4,
+      "section": "§10.1–10.2",
+      "ref": "Thm 10.6",
+      "title": {
+        "en": "Exact vertex-cone fibre",
+        "es": "Fibra exacta del cono de vértice"
+      },
+      "formula": "G = λ⁻² 𝔇ᵀ𝔇;  P′=−G⁻¹G′P/2",
+      "question": {
+        "en": "Which geometry is determined by the complete calibrated cone?",
+        "es": "¿Qué geometría determina el cono calibrado completo?"
+      },
+      "explain": {
+        "en": "In common normal coordinates, equality of complete longitudinal optical profiles is equivalent to equality of the induced metric on the vertex cone. The restriction need not determine the ambient metric.",
+        "es": "En coordenadas normales comunes, la igualdad de perfiles ópticos longitudinales completos equivale a la igualdad de la métrica inducida sobre el cono de vértice. Esa restricción no necesariamente determina la métrica ambiente."
+      },
+      "mechanism": {
+        "en": "The radial identity and the screen connection determine parallel transport on the quotient screen. Jacobi maps and the screen metric determine one another through the displayed identities.",
+        "es": "La identidad radial y la conexión de pantalla determinan el transporte paralelo en la pantalla cociente. Las aplicaciones de Jacobi y la métrica de pantalla se determinan mutuamente mediante las identidades indicadas."
+      },
+      "scope": {
+        "en": "C² metric components in the specified normal chart, common tangent calibration and a sufficiently small neighbourhood.",
+        "es": "Componentes métricos C² en la carta normal especificada, calibración tangente común y entorno suficientemente pequeño."
+      },
+      "tasks": [
+        "expansion",
+        "plane_wave"
+      ],
+      "pages": {
+        "en": 31,
+        "es": 34
+      }
+    },
+    {
+      "id": "kernel",
+      "track": 4,
+      "section": "§10.2",
+      "ref": "Thm 10.7; Cor 10.8",
+      "title": {
+        "en": "All invisible curvature jets",
+        "es": "Todos los jets de curvatura invisibles"
+      },
+      "formula": "Φ_j(A)=QA−ξ⊗α−α⊗ξ+f_A ξ⊗ξ",
+      "question": {
+        "en": "Can every invisible direction be described geometrically?",
+        "es": "¿Puede describirse geométricamente toda dirección invisible?"
+      },
+      "explain": {
+        "en": "The homogeneous normal metric coefficient Φ_j(A) gives every invisible order-j curvature difference. Here Q=η(X,X), ξ=η(X,·), α=A(X,·) and A(X,X)=Q f_A.",
+        "es": "El coeficiente métrico normal homogéneo Φ_j(A) proporciona todas las diferencias de curvatura invisibles de orden j. Aquí Q=η(X,X), ξ=η(X,·), α=A(X,·) y A(X,X)=Q f_A."
+      },
+      "mechanism": {
+        "en": "The normal condition and vanishing tangential restriction to Q=0 prove inclusion. The redundancy ξ⊗v+v⊗ξ and a dimension identity prove exhaustion; adding the coefficient to a reference metric realises the jet locally.",
+        "es": "La condición normal y la restricción tangente nula a Q=0 prueban inclusión. La redundancia ξ⊗v+v⊗ξ y una identidad dimensional prueban exhaustividad; sumar el coeficiente a una métrica de referencia realiza localmente el jet."
+      },
+      "scope": {
+        "en": "Differences at order j with common lower jets. No field equation is imposed on the general family.",
+        "es": "Diferencias de orden j con jets inferiores comunes. No se imponen ecuaciones de campo a la familia general."
+      },
+      "tasks": [
+        "expansion",
+        "conformal_parameter"
+      ],
+      "pages": {
+        "en": 32,
+        "es": 34
+      }
+    },
+    {
+      "id": "conformal",
+      "track": 4,
+      "section": "§10.1–10.2",
+      "ref": "Cor 10.3–10.4; Thm 10.7",
+      "title": {
+        "en": "Conformal and nonconformal modes",
+        "es": "Modos conformes y no conformes"
+      },
+      "formula": "dim(ker O_j / conformal kernel)=j(j+5)(5j+11)/6",
+      "question": {
+        "en": "Is every invisible jet conformal?",
+        "es": "¿Es conforme todo jet invisible?"
+      },
+      "explain": {
+        "en": "The conformal kernel comes from homogeneous factors f=QP. The remaining quotient has an exact dimension, nonzero at every positive order. The corrected normal representative separates it from the larger family Φ_j(Pη).",
+        "es": "El núcleo conforme procede de factores homogéneos f=QP. El cociente restante tiene dimensión exacta, no nula en todo orden positivo. El representante normal corregido lo separa de la familia mayor Φ_j(Pη)."
+      },
+      "mechanism": {
+        "en": "With m=j+2, A_conf=2[m(m−1)Pη+Hess(QP)]/[m(m+1)] gives the normal representative of 2QPη. Euler identities prove the formula. A nonzero Weyl derivative provides an explicit counterexample to identifying Φ_j(Pη) as universally conformal.",
+        "es": "Con m=j+2, A_conf=2[m(m−1)Pη+Hess(QP)]/[m(m+1)] da el representante normal de 2QPη. Identidades de Euler prueban la fórmula. Una derivada de Weyl no nula contradice la identificación universal de Φ_j(Pη) como conforme."
+      },
+      "scope": {
+        "en": "This is a statement about normal coefficients and their highest-order curvature differences; the conformal quotient is intrinsic.",
+        "es": "Se refiere a coeficientes normales y sus diferencias de curvatura de orden superior; el cociente conforme es intrínseco."
+      },
+      "tasks": [
+        "expansion",
+        "conformal_parameter"
+      ],
+      "pages": {
+        "en": 31,
+        "es": 34
+      }
+    },
+    {
+      "id": "smooth",
+      "track": 4,
+      "section": "§10.3",
+      "ref": "Thm 10.9; Cor 10.12",
+      "title": {
+        "en": "Smooth formal-tower realisation",
+        "es": "Realización suave de la torre formal"
+      },
+      "formula": "Taylor₀(h)=Σ_{m≥2} h_m;  h_m∈𝓘_m",
+      "question": {
+        "en": "Can infinitely many invisible orders be realised simultaneously?",
+        "es": "¿Pueden realizarse simultáneamente infinitos órdenes invisibles?"
+      },
+      "explain": {
+        "en": "Every compatible formal tower of invisible normal coefficients admits a supported smooth realisation inside the exact optical fibre of a smooth background. Lower-derivative changes can be made arbitrarily small.",
+        "es": "Toda torre formal compatible de coeficientes normales invisibles admite una realización suave con soporte dentro de la fibra óptica exacta de un fondo suave. Los cambios de derivadas inferiores pueden hacerse arbitrariamente pequeños."
+      },
+      "mechanism": {
+        "en": "A constrained Borel sum uses radial cutoffs with successively shrinking support. Each summand preserves the radial identity and cone restriction, and smooth convergence preserves both. The flat remainder explains why a Taylor tower need not determine a smooth germ.",
+        "es": "Una suma de Borel con restricciones usa cortes radiales de soporte decreciente. Cada sumando conserva la identidad radial y la restricción al cono, y la convergencia suave conserva ambas. El resto plano explica por qué una torre de Taylor no determina necesariamente un germen suave."
+      },
+      "scope": {
+        "en": "The construction does not impose field equations. Arbitrarily large invisible jets are possible in arbitrarily small C^{j+1} neighbourhoods.",
+        "es": "La construcción no impone ecuaciones de campo. Son posibles jets invisibles arbitrariamente grandes en entornos C^{j+1} arbitrariamente pequeños."
+      },
+      "tasks": [],
+      "pages": {
+        "en": 33,
+        "es": 35
+      }
+    },
+    {
+      "id": "finitefibres",
+      "track": 4,
+      "section": "§10.4–10.5",
+      "ref": "§10.4–10.5",
+      "title": {
+        "en": "Finite rays and transverse information",
+        "es": "Rayos finitos e información transversal"
+      },
+      "formula": "P(X)=∏_i (−t+n_i·x)²",
+      "question": {
+        "en": "Can a finite set of rays distinguish transverse geometry?",
+        "es": "¿Puede un conjunto finito de rayos distinguir la geometría transversal?"
+      },
+      "explain": {
+        "en": "Finite rays can retain identical optical records while curvature changes off those rays. Analytic constructions preserve any prescribed finite transverse order; smooth flat factors can preserve all orders on the selected lines.",
+        "es": "Rayos finitos pueden conservar registros ópticos idénticos mientras cambia la curvatura fuera de ellos. Construcciones analíticas preservan cualquier orden transversal finito prescrito; factores suaves planos pueden conservar todos los órdenes sobre las líneas seleccionadas."
+      },
+      "mechanism": {
+        "en": "Polynomial factors vanish with their gradients on each selected null line. Additional powers raise the preserved derivative order. A calibrated new ray or transverse acquisition can reveal a hidden direction.",
+        "es": "Factores polinómicos se anulan con sus gradientes sobre cada línea nula seleccionada. Potencias adicionales elevan el orden derivativo conservado. Un nuevo rayo calibrado o adquisición transversal puede revelar una dirección oculta."
+      },
+      "scope": {
+        "en": "Finite chosen rays, not the full vertex cone; the smooth all-order variant uses a flat function.",
+        "es": "Rayos finitos elegidos, no el cono de vértice completo; la variante suave a todo orden usa una función plana."
+      },
+      "tasks": [
+        "historical_certificates",
+        "expansion"
+      ],
+      "pages": {
+        "en": 34,
+        "es": 37
+      }
+    },
+    {
+      "id": "finite",
+      "track": 5,
+      "section": "§11.1",
+      "ref": "Thm 11.1",
+      "title": {
+        "en": "Constructive finite completion",
+        "es": "Completación finita constructiva"
+      },
+      "formula": "d_j=binom(j+3,3);  9d_j screens",
+      "question": {
+        "en": "How can complementary data recover the full jet?",
+        "es": "¿Cómo pueden los datos complementarios recuperar el jet completo?"
+      },
+      "explain": {
+        "en": "Independent timelike derivative directions and a fixed nine-ray screen catalogue recover the scalar-free coefficients. Contracted Bianchi completes the scalar part at positive orders.",
+        "es": "Direcciones temporales de derivación independientes y un catálogo fijo de nueve pantallas recuperan los coeficientes sin escalar. Bianchi contraída completa la parte escalar en órdenes positivos."
+      },
+      "mechanism": {
+        "en": "A simplicial temporal lattice is unisolvent for degree≤j polynomials. Finite differences invert Newton coefficients exactly; polarization and Bianchi recover the tensor.",
+        "es": "Una malla temporal simplicial es unisolvente para polinomios de grado≤j. Las diferencias finitas invierten exactamente los coeficientes de Newton; polarización y Bianchi recuperan el tensor."
+      },
+      "scope": {
+        "en": "j≥1, calibrated mixed records and common lower jets. Order-zero scalar curvature requires its own non-null anchor.",
+        "es": "j≥1, registros mixtos calibrados y jets inferiores comunes. La curvatura escalar de orden cero requiere su propio anclaje no nulo."
+      },
+      "tasks": [
+        "finite_catalogue",
+        "finite_stability",
+        "angular_norms"
+      ],
+      "pages": {
+        "en": 35,
+        "es": 38
+      }
+    },
+    {
+      "id": "scalarcost",
+      "track": 5,
+      "section": "§11.2",
+      "ref": "Thm 11.2; Prop 11.3",
+      "title": {
+        "en": "Sharp scalar acquisition cost",
+        "es": "Coste escalar óptimo"
+      },
+      "formula": "k_j=j³+7j²+11j+1;  D=A†y+B⁻¹(z−CA†y)",
+      "question": {
+        "en": "How many additional scalar readings are necessary?",
+        "es": "¿Cuántas lecturas escalares adicionales son necesarias?"
+      },
+      "explain": {
+        "en": "Exactly k_j independent supplementary scalar entries suffice with a trusted longitudinal record. The restriction of the complement to the kernel is invertible.",
+        "es": "Exactamente k_j entradas escalares suplementarias independientes bastan con registro longitudinal fiable. La restricción del complemento al núcleo es invertible."
+      },
+      "mechanism": {
+        "en": "Select pivots of the acquisition map restricted to the kernel. Recover the observable projection first, then solve the residual complementary record. Rank and the zero-transcript argument give the lower bound.",
+        "es": "Se seleccionan pivotes de la adquisición restringida al núcleo. Se recupera primero la proyección observable y después el registro complementario residual. El rango y la rama de transcripción nula dan la cota inferior."
+      },
+      "scope": {
+        "en": "Scalar entries, not whole screens or distinct null directions. The positive-order result also treats finite deterministic adaptive scalar queries.",
+        "es": "Entradas escalares, no pantallas completas ni direcciones nulas distintas. El resultado de orden positivo trata también consultas escalares adaptativas deterministas finitas."
+      },
+      "tasks": [
+        "closure",
+        "finite_catalogue"
+      ],
+      "pages": {
+        "en": 37,
+        "es": 40
+      }
+    },
+    {
+      "id": "raycost",
+      "track": 5,
+      "section": "§11.3",
+      "ref": "Thm 11.4; Lem 11.5–11.6; Cor 11.7",
+      "title": {
+        "en": "Sharp fixed-ray acquisition",
+        "es": "Adquisición óptima por rayos fijos"
+      },
+      "formula": "q₁=4;  q₂=5;  q_j=4 (j≥3)",
+      "question": {
+        "en": "Why is second order exceptional?",
+        "es": "¿Por qué es excepcional el segundo orden?"
+      },
+      "explain": {
+        "en": "With a trusted longitudinal record, the minimum number of supplementary fixed null directions is four, five, then four for all higher orders. At j≥3 the specified four-ray coefficient record is itself injective.",
+        "es": "Con registro longitudinal fiable, el mínimo de direcciones nulas fijas suplementarias es cuatro, cinco y cuatro en los órdenes superiores. Para j≥3 el registro de coeficientes de los cuatro rayos especificados es inyectivo por sí solo."
+      },
+      "mechanism": {
+        "en": "Three-ray invisibility gives a universal lower bound. Rational rank certificates prove the base cases; a universal polynomial obstruction excludes every four-ray choice at j=2. Fixing derivative indices prolongs the order-three injection.",
+        "es": "La invisibilidad de tres rayos da una cota inferior universal. Certificados racionales prueban los casos base; una obstrucción polinómica universal excluye toda elección de cuatro rayos en j=2. Fijar índices derivativos prolonga la inyección de orden tres."
+      },
+      "scope": {
+        "en": "A ray supports a full temporal coefficient catalogue. Ray count does not equal screen count.",
+        "es": "Un rayo admite un catálogo temporal completo de coeficientes. El número de rayos no equivale al número de pantallas."
+      },
+      "tasks": [
+        "closure",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 37,
+        "es": 40
+      }
+    },
+    {
+      "id": "grouped",
+      "track": 5,
+      "section": "§11.4",
+      "ref": "Thm 11.8",
+      "title": {
+        "en": "Grouped screen costs",
+        "es": "Costes agrupados de pantalla"
+      },
+      "formula": "m_j≥ceil(k_j/3);  m₁…m₅=7,20,42,74,119",
+      "question": {
+        "en": "Does the scalar minimum automatically give the screen minimum?",
+        "es": "¿Da automáticamente el mínimo escalar el mínimo de pantallas?"
+      },
+      "explain": {
+        "en": "A full screen has three independent entries. Exact rational examples meet the counting bound through order five. A finite universal polynomial catalogue preserves the continuous maximum grouped rank at each order.",
+        "es": "Una pantalla completa tiene tres entradas independientes. Ejemplos racionales exactos alcanzan la cota de conteo hasta orden cinco. Un catálogo polinómico finito universal conserva el máximo rango agrupado continuo en cada orden."
+      },
+      "mechanism": {
+        "en": "Clear denominators in the block evaluation matrices. Unisolvent grids retain any nonzero polynomial minor, reducing the continuous problem to a terminating finite search.",
+        "es": "Se eliminan denominadores en las matrices de evaluación por bloques. Mallas unisolventes conservan todo menor polinómico no nulo y reducen el problema continuo a una búsqueda finita que termina."
+      },
+      "scope": {
+        "en": "The exact closed-form minimum for j≥6 remains open; finite reduction is not an efficient search guarantee.",
+        "es": "La fórmula cerrada del mínimo exacto para j≥6 sigue abierta; la reducción finita no garantiza una búsqueda eficiente."
+      },
+      "tasks": [
+        "closure"
+      ],
+      "pages": {
+        "en": 40,
+        "es": 43
+      }
+    },
+    {
+      "id": "module",
+      "track": 5,
+      "section": "§11.5",
+      "ref": "Thm 11.9–11.10",
+      "title": {
+        "en": "Three-ray Bianchi module",
+        "es": "Módulo de Bianchi de tres rayos"
+      },
+      "formula": "dim E_j=6j+28 (j≥4);  screens ≤3d_j+6j+28",
+      "question": {
+        "en": "How can three catalogues be almost sufficient?",
+        "es": "¿Cómo pueden ser casi suficientes tres catálogos?"
+      },
+      "explain": {
+        "en": "The three-ray coefficient kernel has a Hilbert series with eventually linear dimension. Three full temporal catalogues plus a linear-sized fourth-ray correction reduce the asymptotic redundancy to 3/2.",
+        "es": "El núcleo de coeficientes de tres rayos tiene serie de Hilbert y dimensión finalmente lineal. Tres catálogos temporales completos más una corrección lineal sobre el cuarto reducen la redundancia asintótica a 3/2."
+      },
+      "mechanism": {
+        "en": "A rational module of differential Bianchi relations yields leading monomial ideals. The Gröbner certificate and inclusion–exclusion calculate the Hilbert series. The fourth ray separates the residual by pivots.",
+        "es": "Un módulo racional de relaciones diferenciales de Bianchi da ideales monomiales iniciales. El certificado de Gröbner y la inclusión–exclusión calculan la serie de Hilbert. El cuarto rayo separa el residuo mediante pivotes."
+      },
+      "scope": {
+        "en": "The linear correction bound stated uses j≥4; the construction is valid from j≥3 with its separate low-order bound. It improves a sufficient catalogue, not the unknown global grouped minimum.",
+        "es": "La cota lineal indicada usa j≥4; la construcción vale desde j≥3 con su cota específica de orden bajo. Mejora un catálogo suficiente, no el mínimo agrupado global desconocido."
+      },
+      "tasks": [
+        "three_ray_module",
+        "closure"
+      ],
+      "pages": {
+        "en": 40,
+        "es": 43
+      }
+    },
+    {
+      "id": "norms",
+      "track": 5,
+      "section": "§11.1; §12.1",
+      "ref": "Prop 12.1–12.2",
+      "title": {
+        "en": "Norms and temporal inversion",
+        "es": "Normas e inversión temporal"
+      },
+      "formula": "‖V_j⁻¹‖∞=2^j;  ‖B_j‖∞=[4(j+1)]^j/j!",
+      "question": {
+        "en": "Which norm is used when reconstruction error grows?",
+        "es": "¿Qué norma se utiliza cuando crece el error de reconstrucción?"
+      },
+      "explain": {
+        "en": "The unweighted multi-index norm and the ordered positive tetrad norm have different multiplicities. The exact multinomial comparison, Bianchi contraction and recomposition control those differences.",
+        "es": "La norma sin pesos por multiíndice y la norma tetrádica positiva ordenada tienen multiplicidades distintas. La comparación multinomial exacta, la contracción de Bianchi y la recomposición controlan esas diferencias."
+      },
+      "mechanism": {
+        "en": "Stirling/Newton coefficients give exact row sums. The weighted analysis and geometric projection quantify the temporal inverse for the specified simplicial family, with a tunable width and timelike margin.",
+        "es": "Los coeficientes de Stirling/Newton dan sumas exactas de filas. El análisis ponderado y la proyección geométrica cuantifican la inversa temporal de la familia simplicial especificada, con amplitud y margen temporal regulables."
+      },
+      "scope": {
+        "en": "A positive norm in a fixed tetrad is not a Lorentz-invariant positive norm. The unweighted and weighted rates refer to different operators/norms.",
+        "es": "Una norma positiva en tétrada fija no es una norma positiva invariante de Lorentz. Las tasas sin pesos y ponderadas corresponden a distintos operadores y normas."
+      },
+      "tasks": [
+        "finite_stability",
+        "temporal_lattice",
+        "independent_norms",
+        "closure"
+      ],
+      "pages": {
+        "en": 42,
+        "es": 45
+      }
+    },
+    {
+      "id": "chebyshev",
+      "track": 5,
+      "section": "§12.2",
+      "ref": "Thm 12.8–12.10; Cor 12.11",
+      "title": {
+        "en": "Optimal global cubical rate",
+        "es": "Tasa cúbica global óptima"
+      },
+      "formula": "Λ_square(a)=2/a;  a=1/2 ⇒ Λ_square=4",
+      "question": {
+        "en": "Can the amplification base be reduced without approaching the null boundary?",
+        "es": "¿Puede reducirse la base de amplificación sin acercarse al borde nulo?"
+      },
+      "explain": {
+        "en": "A tensor-product Chebyshev acquisition gives an exact exponential rate 2/a for complete coefficient recovery in a calibrated temporal cube. At half-width 1/2 it gives rate 4 with uniform timelike margin.",
+        "es": "Una adquisición de Chebyshev por producto tensorial da tasa exponencial exacta 2/a para recuperar todos los coeficientes en un cubo temporal calibrado. Con semiancho 1/2 da tasa 4 con margen temporal uniforme."
+      },
+      "mechanism": {
+        "en": "Discrete orthogonality provides the explicit inverse. A geometrically realised Chebyshev witness controls every allowed reading and proves the matching minimax exponential lower rate even for finite adaptive acquisition.",
+        "es": "La ortogonalidad discreta da la inversa explícita. Un testigo Chebyshev realizado geométricamente controla cada lectura admisible y prueba la tasa exponencial minimax inferior incluso con adquisición adaptativa finita."
+      },
+      "scope": {
+        "en": "0<a≤1/√3; fixed calibrated cube and specified individual or RMS noise contract; optimal exponential rate, not global optimality over arbitrary temporal domains.",
+        "es": "0<a≤1/√3; cubo calibrado fijo y contrato individual o RMS especificado; tasa exponencial óptima, no optimalidad global sobre dominios temporales arbitrarios."
+      },
+      "tasks": [
+        "chebyshev",
+        "temporal_lattice",
+        "independent_norms"
+      ],
+      "pages": {
+        "en": 47,
+        "es": 50
+      }
+    },
+    {
+      "id": "local",
+      "track": 5,
+      "section": "§12.3",
+      "ref": "Lem 12.12; Thm 12.13–12.16",
+      "title": {
+        "en": "Local directional recovery",
+        "es": "Recuperación direccional local"
+      },
+      "formula": "F_D(z)=D((e₀+z^ie_i)^j; ·);  lim 𝔈_dir(j)^(1/j)=1",
+      "question": {
+        "en": "Why is local recovery qualitatively more stable than complete coefficient recovery?",
+        "es": "¿Por qué la recuperación local es cualitativamente más estable que recuperar todos los coeficientes?"
+      },
+      "explain": {
+        "en": "The target is the directional contraction field of the jet at one base point, on a fixed interior velocity cube. Retaining individual screen bounds and oversampling yields an order-uniform bound.",
+        "es": "El objetivo es el campo de contracciones direccionales del jet en un punto base, sobre un cubo interior fijo de velocidades. Conservar cotas individuales y sobremuestrear da una cota uniforme en el orden."
+      },
+      "mechanism": {
+        "en": "Nine rays identify the scalar-free field at each node. A 1/j factor in the Euler–Bianchi scalar completion cancels the growth of interior polynomial derivatives. Bernstein and an oversampled Chebyshev norming grid control the field; feasible-fibre selection enforces differential Bianchi.",
+        "es": "Nueve rayos identifican el campo sin escalar en cada nodo. Un factor 1/j en la completación escalar Euler–Bianchi cancela el crecimiento de derivadas polinómicas interiores. Bernstein y una malla de Chebyshev sobremuestreada controlan el campo; la selección en la fibra factible impone Bianchi diferencial."
+      },
+      "scope": {
+        "en": "Fixed a and 0<ϱ<1, calibrated v=(1,z) readings; 72(j+1)^3 screens. This is locality in directional velocity space, not spatial localisation of curvature. Global coefficient recovery retains its exponential obstruction.",
+        "es": "a fija y 0<ϱ<1, lecturas calibradas v=(1,z); 72(j+1)^3 pantallas. Es localidad en el espacio direccional de velocidades, no localización espacial de curvatura. La recuperación global de coeficientes conserva su obstrucción exponencial."
+      },
+      "tasks": [
+        "local_geometry",
+        "granular_optics"
+      ],
+      "pages": {
+        "en": 49,
+        "es": 52
+      }
+    },
+    {
+      "id": "corruption",
+      "track": 6,
+      "section": "§13.1",
+      "ref": "Thm 13.1; Cor 13.2",
+      "title": {
+        "en": "Local certificates under corruption",
+        "es": "Certificados locales con corrupción"
+      },
+      "formula": "compare feasible patterns with up to 2s differing blocks",
+      "question": {
+        "en": "How does a target remain recoverable when whole jurisdictions fail?",
+        "es": "¿Cómo sigue recuperándose un objetivo cuando fallan jurisdicciones completas?"
+      },
+      "explain": {
+        "en": "The feasible set becomes a union over candidate corruption patterns. Its exact scalar minimax error is the largest half-width of the retained-fibre comparisons; ordinary errors keep their separate bounds.",
+        "es": "El conjunto factible se convierte en una unión sobre patrones de corrupción candidatos. Su error minimax escalar exacto es la mayor semianchura de las comparaciones de fibras retenidas; los errores ordinarios conservan sus cotas separadas."
+      },
+      "mechanism": {
+        "en": "Two compatible explanations may differ on the union of their corrupted blocks, hence 2s. On the other blocks, the linear dual certificates give the target width. The midpoint estimator attains it.",
+        "es": "Dos explicaciones compatibles pueden diferir en la unión de sus bloques corruptos, de ahí 2s. En los restantes, los certificados duales lineales dan la anchura del objetivo. El estimador del punto medio la alcanza."
+      },
+      "scope": {
+        "en": "Deterministic adversarial block errors and known erasures; scalar target. Vector minimax geometry requires its own radius.",
+        "es": "Errores deterministas adversariales por bloques y borrados conocidos; objetivo escalar. La geometría minimax vectorial requiere su propio radio."
+      },
+      "tasks": [
+        "robust_catalogue",
+        "granular_optics"
+      ],
+      "pages": {
+        "en": 51,
+        "es": 55
+      }
+    },
+    {
+      "id": "resilience",
+      "track": 6,
+      "section": "§13.2",
+      "ref": "Thm 13.3; Prop 13.4",
+      "title": {
+        "en": "Minimum fault-tolerant rays",
+        "es": "Mínimo de rayos resistentes"
+      },
+      "formula": "q_j(s,r)=q_j+2s+r",
+      "question": {
+        "en": "How many extra directions are needed for faults?",
+        "es": "¿Cuántas direcciones adicionales hacen falta ante fallos?"
+      },
+      "explain": {
+        "en": "Exactly q_j+2s+r fixed supplementary rays are required to correct s unknown corrupted ray catalogues and r known erasures, with the trusted longitudinal record.",
+        "es": "Exactamente q_j+2s+r rayos fijos suplementarios son necesarios para corregir s catálogos de rayos alterados desconocidos y r borrados conocidos, con registro longitudinal fiable."
+      },
+      "mechanism": {
+        "en": "The deletion criterion and polynomial nonvanishing of every required subdesign give sufficiency; the universal acquisition lower bound gives necessity. The rational seven-ray example has 91 verified minors.",
+        "es": "El criterio de borrado y la no anulación polinómica de todos los subdiseños requeridos dan suficiencia; la cota inferior universal de adquisición da necesidad. El ejemplo racional de siete rayos tiene 91 menores verificados."
+      },
+      "scope": {
+        "en": "For j≥3 the indicated four-ray subdesigns also identify without the longitudinal record. The formula counts distinct fixed rays, not screen configurations.",
+        "es": "Para j≥3 los subdiseños indicados de cuatro rayos identifican también sin registro longitudinal. La fórmula cuenta rayos fijos distintos, no configuraciones de pantalla."
+      },
+      "tasks": [
+        "robust_catalogue",
+        "robust_independent"
+      ],
+      "pages": {
+        "en": 52,
+        "es": 56
+      }
+    },
+    {
+      "id": "median",
+      "track": 6,
+      "section": "§13.2",
+      "ref": "Cor 13.5",
+      "title": {
+        "en": "Median of local reconstructions",
+        "es": "Mediana de reconstrucciones locales"
+      },
+      "formula": "2s+1 disjoint identifying groups",
+      "question": {
+        "en": "Can fault tolerance avoid a combinatorial search?",
+        "es": "¿Puede la resistencia a fallos evitar una búsqueda combinatoria?"
+      },
+      "explain": {
+        "en": "Disjoint identifying groups each reconstruct the same scalar target. If at most s groups are corrupted, their median retains the bounds of the surviving majority.",
+        "es": "Grupos identificantes disjuntos reconstruyen el mismo objetivo escalar. Si como máximo s grupos están alterados, su mediana conserva las cotas de la mayoría superviviente."
+      },
+      "mechanism": {
+        "en": "More than half of the estimates remain within their certified intervals. The median is trapped between the corresponding extreme admissible values.",
+        "es": "Más de la mitad de las estimaciones permanece en sus intervalos certificados. La mediana queda atrapada entre los valores admisibles extremos correspondientes."
+      },
+      "scope": {
+        "en": "This direct estimator uses more ray catalogues than the exact minimum and does not assume independent stochastic errors.",
+        "es": "Este estimador directo usa más catálogos que el mínimo exacto y no supone errores estocásticos independientes."
+      },
+      "tasks": [
+        "robust_catalogue"
+      ],
+      "pages": {
+        "en": 53,
+        "es": 56
+      }
+    },
+    {
+      "id": "robustlocal",
+      "track": 6,
+      "section": "§13.2",
+      "ref": "Cor 13.6",
+      "title": {
+        "en": "Uniform local stability despite faults",
+        "es": "Estabilidad local uniforme pese a fallos"
+      },
+      "formula": "M=9+2s+r;  screens=8M(j+1)³",
+      "question": {
+        "en": "Can the local rate-one guarantee survive corrupted rays?",
+        "es": "¿Sobrevive la garantía local de tasa uno a rayos corruptos?"
+      },
+      "explain": {
+        "en": "A larger fixed angular catalogue is chosen so that every retained nine-ray subdesign identifies the scalar-free sector. The compatible-fibre estimator keeps the local directional error uniformly bounded in j.",
+        "es": "Se elige un catálogo angular fijo mayor de modo que cada subdiseño retenido de nueve rayos identifica el sector sin escalar. El estimador por fibra compatible mantiene el error direccional local uniformemente acotado en j."
+      },
+      "mechanism": {
+        "en": "Two feasible explanations share enough uncorrupted channels. Apply the fixed angular lower singular-value bound, the oversampled polynomial norm inequality and scalar completion by Bianchi to their difference.",
+        "es": "Dos explicaciones factibles comparten suficientes canales no corruptos. Se aplican a su diferencia la cota singular angular fija, la desigualdad polinómica de muestreo y la completación escalar por Bianchi."
+      },
+      "scope": {
+        "en": "Fixed a,ϱ,s,r and a catalogue with the prescribed nine-subset property; this sufficient stability design is distinct from the smaller exact identifiability minimum.",
+        "es": "a,ϱ,s,r fijos y catálogo con la propiedad prescrita de subconjuntos de nueve; este diseño suficiente para estabilidad es distinto del mínimo exacto de identificabilidad."
+      },
+      "tasks": [
+        "robust_catalogue",
+        "robust_independent",
+        "local_geometry"
+      ],
+      "pages": {
+        "en": 53,
+        "es": 56
+      }
+    },
+    {
+      "id": "verification",
+      "track": 6,
+      "section": "§14; A–I",
+      "ref": "Computational verification",
+      "title": {
+        "en": "Reproducible evidence",
+        "es": "Evidencia reproducible"
+      },
+      "formula": "22 named replay tasks · exact / symbolic / numerical",
+      "question": {
+        "en": "How is the computational evidence audited?",
+        "es": "¿Cómo se audita la evidencia computacional?"
+      },
+      "explain": {
+        "en": "The supplement contains exact arithmetic certificates, symbolic identities, numerical singular-value checks and independent implementations. Run the same tasks on a local computer with pinned scientific dependencies.",
+        "es": "El suplemento contiene certificados de aritmética exacta, identidades simbólicas, contrastes numéricos de valores singulares e implementaciones independientes. Se ejecutan las mismas tareas en un ordenador local con dependencias científicas fijadas."
+      },
+      "mechanism": {
+        "en": "Each named task has a replay command, its code or entry point and the deposited execution log. Integrity is checked by SHA-256. The appendix map below locates the corresponding mathematical proofs in the separately maintained manuscript.",
+        "es": "Cada tarea identificada tiene comando de reproducción, código o punto de entrada y registro de ejecución depositado. La integridad se comprueba por SHA-256. El índice de apéndices localiza las pruebas matemáticas en el manuscrito mantenido por separado."
+      },
+      "scope": {
+        "en": "A finite check certifies its stated finite scope. The general theorems use their written proofs. Lean certification and human peer review are not claimed.",
+        "es": "Un control finito certifica su alcance finito declarado. Los teoremas generales usan sus demostraciones escritas. No se afirma certificación Lean ni arbitraje humano."
+      },
+      "tasks": [
+        "finite_catalogue",
+        "finite_stability",
+        "angular_norms",
+        "optical_spectrum",
+        "local_revisions",
+        "cone_and_sampling",
+        "historical_identities",
+        "historical_certificates",
+        "historical_transport",
+        "expansion",
+        "closure",
+        "temporal_lattice",
+        "chebyshev",
+        "three_ray_module",
+        "plane_wave",
+        "granular_optics",
+        "local_geometry",
+        "robust_catalogue",
+        "robust_independent",
+        "conformal_parameter",
+        "independent_norms",
+        "independent_regressions"
+      ],
+      "pages": {
+        "en": 54,
+        "es": 57
+      }
+    },
+    {
+      "id": "synthesis",
+      "track": 6,
+      "section": "§15",
+      "ref": "Discussion and conclusions",
+      "title": {
+        "en": "One observational architecture",
+        "es": "Una arquitectura observacional"
+      },
+      "formula": "fibre → target → acquisition → stability → resilience",
+      "question": {
+        "en": "What unifies the surface and relativistic results?",
+        "es": "¿Qué unifica los resultados de superficies y relatividad?"
+      },
+      "explain": {
+        "en": "Observation is a relation between a calibrated channel, its fibre and a selected target. Realise the invisible alternatives, identify the necessary complementary acquisitions, then quantify recovery at the right jurisdiction and error contract.",
+        "es": "La observación es una relación entre canal calibrado, fibra y objetivo elegido. Se realizan las alternativas invisibles, se identifican adquisiciones complementarias necesarias y se cuantifica la recuperación en la jurisdicción y el contrato de error adecuados."
+      },
+      "mechanism": {
+        "en": "The surface compensation examples, complete Lorentzian cone fibre, exact ranks and spectrum, minimal ray designs and local stability implement the same sequence in different mathematical settings.",
+        "es": "Los ejemplos de compensación superficial, la fibra lorentziana del cono completo, los rangos y espectro exactos, los diseños mínimos de rayos y la estabilidad local realizan la misma secuencia en distintos ámbitos matemáticos."
+      },
+      "scope": {
+        "en": "Open refinements include the grouped minimum beyond order five and the exact local minimax constant. This atlas follows the present principal manuscript, not the separately reserved foundational programme.",
+        "es": "Entre los refinamientos abiertos están el mínimo agrupado más allá del quinto orden y la constante minimax local exacta. Este atlas sigue el manuscrito principal actual, no el programa fundacional reservado por separado."
+      },
+      "tasks": [],
+      "pages": {
+        "en": 55,
+        "es": 59
+      }
+    }
+  ],
+  "edges": [
+    {
+      "a": "contract",
+      "b": "sufficiency",
+      "kind": "method",
+      "label": {
+        "en": "from exact to stable recovery",
+        "es": "de identificación a estabilidad"
+      }
+    },
+    {
+      "a": "sufficiency",
+      "b": "granular",
+      "kind": "method",
+      "label": {
+        "en": "target-specific dual certificates",
+        "es": "certificados duales por objetivo"
+      }
+    },
+    {
+      "a": "contract",
+      "b": "hierarchy",
+      "kind": "realisation",
+      "label": {
+        "en": "a concrete measurement support",
+        "es": "un soporte concreto de medición"
+      }
+    },
+    {
+      "a": "hierarchy",
+      "b": "area",
+      "kind": "method",
+      "label": {
+        "en": "refinement samples curvature",
+        "es": "el refinamiento muestrea curvatura"
+      }
+    },
+    {
+      "a": "area",
+      "b": "compensation",
+      "kind": "boundary",
+      "label": {
+        "en": "measured support versus interior",
+        "es": "soporte medido frente a interior"
+      }
+    },
+    {
+      "a": "compensation",
+      "b": "caps",
+      "kind": "completion",
+      "label": {
+        "en": "new continuum channel",
+        "es": "nuevo canal continuo"
+      }
+    },
+    {
+      "a": "caps",
+      "b": "weak",
+      "kind": "boundary",
+      "label": {
+        "en": "injectivity versus conditioning",
+        "es": "inyectividad frente a condicionamiento"
+      }
+    },
+    {
+      "a": "weak",
+      "b": "adaptivecaps",
+      "kind": "boundary",
+      "label": {
+        "en": "finite and infinite information",
+        "es": "información finita e infinita"
+      }
+    },
+    {
+      "a": "compensation",
+      "b": "adaptivecaps",
+      "kind": "realisation",
+      "label": {
+        "en": "finite transcript preserved",
+        "es": "transcripción finita conservada"
+      }
+    },
+    {
+      "a": "compensation",
+      "b": "product",
+      "kind": "realisation",
+      "label": {
+        "en": "same fibre in one field theory",
+        "es": "misma fibra en una teoría de campo"
+      }
+    },
+    {
+      "a": "product",
+      "b": "constitutive",
+      "kind": "method",
+      "label": {
+        "en": "why this action is selected",
+        "es": "por qué se selecciona esta acción"
+      }
+    },
+    {
+      "a": "product",
+      "b": "productoptics",
+      "kind": "completion",
+      "label": {
+        "en": "interior rays separate parameters",
+        "es": "rayos interiores separan parámetros"
+      }
+    },
+    {
+      "a": "area",
+      "b": "calibration",
+      "kind": "method",
+      "label": {
+        "en": "finite curvature calibration",
+        "es": "calibración finita de curvatura"
+      }
+    },
+    {
+      "a": "productoptics",
+      "b": "calibration",
+      "kind": "method",
+      "label": {
+        "en": "independent optical contrast",
+        "es": "contraste óptico independiente"
+      }
+    },
+    {
+      "a": "calibration",
+      "b": "jacobi",
+      "kind": "method",
+      "label": {
+        "en": "common calibration contract",
+        "es": "contrato común de calibración"
+      }
+    },
+    {
+      "a": "jacobi",
+      "b": "rank",
+      "kind": "method",
+      "label": {
+        "en": "longitudinal derivative map",
+        "es": "mapa de derivadas longitudinales"
+      }
+    },
+    {
+      "a": "rank",
+      "b": "einstein",
+      "kind": "boundary",
+      "label": {
+        "en": "restrict the admissible class",
+        "es": "restringir la clase admisible"
+      }
+    },
+    {
+      "a": "einstein",
+      "b": "vacuum",
+      "kind": "boundary",
+      "label": {
+        "en": "analytic versus smooth rigidity",
+        "es": "rigidez analítica frente a suave"
+      }
+    },
+    {
+      "a": "jacobi",
+      "b": "flrw",
+      "kind": "realisation",
+      "label": {
+        "en": "equal affine profiles",
+        "es": "perfiles afines iguales"
+      }
+    },
+    {
+      "a": "rank",
+      "b": "angular",
+      "kind": "completion",
+      "label": {
+        "en": "sample the optical image",
+        "es": "muestrear la imagen óptica"
+      }
+    },
+    {
+      "a": "angular",
+      "b": "spectrum",
+      "kind": "method",
+      "label": {
+        "en": "image versus tensor norm",
+        "es": "norma de imagen frente a tensor"
+      }
+    },
+    {
+      "a": "rank",
+      "b": "kernel",
+      "kind": "realisation",
+      "label": {
+        "en": "classify invisible directions",
+        "es": "clasificar direcciones invisibles"
+      }
+    },
+    {
+      "a": "jacobi",
+      "b": "cone",
+      "kind": "realisation",
+      "label": {
+        "en": "record equals induced cone metric",
+        "es": "registro equivale a métrica inducida"
+      }
+    },
+    {
+      "a": "cone",
+      "b": "kernel",
+      "kind": "method",
+      "label": {
+        "en": "normal metric coefficients",
+        "es": "coeficientes métricos normales"
+      }
+    },
+    {
+      "a": "kernel",
+      "b": "conformal",
+      "kind": "boundary",
+      "label": {
+        "en": "conformal subspace versus quotient",
+        "es": "subespacio conforme frente al cociente"
+      }
+    },
+    {
+      "a": "kernel",
+      "b": "smooth",
+      "kind": "realisation",
+      "label": {
+        "en": "all-order geometric realisation",
+        "es": "realización geométrica a todo orden"
+      }
+    },
+    {
+      "a": "cone",
+      "b": "finitefibres",
+      "kind": "boundary",
+      "label": {
+        "en": "finite rays versus full cone",
+        "es": "rayos finitos frente a cono completo"
+      }
+    },
+    {
+      "a": "kernel",
+      "b": "finite",
+      "kind": "completion",
+      "label": {
+        "en": "acquire the hidden sector",
+        "es": "adquirir el sector oculto"
+      }
+    },
+    {
+      "a": "sufficiency",
+      "b": "scalarcost",
+      "kind": "method",
+      "label": {
+        "en": "rank gives minimal complements",
+        "es": "el rango da complementos mínimos"
+      }
+    },
+    {
+      "a": "finite",
+      "b": "scalarcost",
+      "kind": "completion",
+      "label": {
+        "en": "select independent scalar entries",
+        "es": "seleccionar entradas independientes"
+      }
+    },
+    {
+      "a": "scalarcost",
+      "b": "raycost",
+      "kind": "boundary",
+      "label": {
+        "en": "scalar cost versus ray cost",
+        "es": "coste escalar frente a rayos"
+      }
+    },
+    {
+      "a": "raycost",
+      "b": "grouped",
+      "kind": "boundary",
+      "label": {
+        "en": "ray count versus screen count",
+        "es": "rayos frente a pantallas"
+      }
+    },
+    {
+      "a": "raycost",
+      "b": "module",
+      "kind": "completion",
+      "label": {
+        "en": "linear fourth-ray correction",
+        "es": "corrección lineal de cuarto rayo"
+      }
+    },
+    {
+      "a": "finite",
+      "b": "norms",
+      "kind": "method",
+      "label": {
+        "en": "bound the inverse in stated norms",
+        "es": "acotar la inversa en normas declaradas"
+      }
+    },
+    {
+      "a": "norms",
+      "b": "chebyshev",
+      "kind": "completion",
+      "label": {
+        "en": "improve temporal design",
+        "es": "mejorar diseño temporal"
+      }
+    },
+    {
+      "a": "spectrum",
+      "b": "chebyshev",
+      "kind": "method",
+      "label": {
+        "en": "angular and temporal inversion",
+        "es": "inversión angular y temporal"
+      }
+    },
+    {
+      "a": "granular",
+      "b": "local",
+      "kind": "method",
+      "label": {
+        "en": "retain each error profile",
+        "es": "conservar cada perfil de error"
+      }
+    },
+    {
+      "a": "chebyshev",
+      "b": "local",
+      "kind": "boundary",
+      "label": {
+        "en": "global coefficients versus local field",
+        "es": "coeficientes globales frente a campo local"
+      }
+    },
+    {
+      "a": "granular",
+      "b": "corruption",
+      "kind": "method",
+      "label": {
+        "en": "dual certificates on retained blocks",
+        "es": "certificados duales en bloques retenidos"
+      }
+    },
+    {
+      "a": "raycost",
+      "b": "resilience",
+      "kind": "completion",
+      "label": {
+        "en": "sharp extra directions",
+        "es": "direcciones adicionales óptimas"
+      }
+    },
+    {
+      "a": "corruption",
+      "b": "resilience",
+      "kind": "method",
+      "label": {
+        "en": "deletion criterion",
+        "es": "criterio de borrado"
+      }
+    },
+    {
+      "a": "resilience",
+      "b": "median",
+      "kind": "method",
+      "label": {
+        "en": "direct redundant alternative",
+        "es": "alternativa redundante directa"
+      }
+    },
+    {
+      "a": "local",
+      "b": "robustlocal",
+      "kind": "completion",
+      "label": {
+        "en": "uniform local recovery under faults",
+        "es": "recuperación local uniforme con fallos"
+      }
+    },
+    {
+      "a": "resilience",
+      "b": "robustlocal",
+      "kind": "boundary",
+      "label": {
+        "en": "identification versus stability",
+        "es": "identificación frente a estabilidad"
+      }
+    },
+    {
+      "a": "module",
+      "b": "verification",
+      "kind": "evidence",
+      "label": {
+        "en": "exact module certificate",
+        "es": "certificado exacto del módulo"
+      }
+    },
+    {
+      "a": "chebyshev",
+      "b": "verification",
+      "kind": "evidence",
+      "label": {
+        "en": "finite arithmetic and witnesses",
+        "es": "aritmética finita y testigos"
+      }
+    },
+    {
+      "a": "robustlocal",
+      "b": "verification",
+      "kind": "evidence",
+      "label": {
+        "en": "rank certificates and local identities",
+        "es": "certificados de rango e identidades locales"
+      }
+    },
+    {
+      "a": "smooth",
+      "b": "synthesis",
+      "kind": "realisation",
+      "label": {
+        "en": "realise the exact fibre",
+        "es": "realizar la fibra exacta"
+      }
+    },
+    {
+      "a": "weak",
+      "b": "synthesis",
+      "kind": "boundary",
+      "label": {
+        "en": "weak modes and recoverability",
+        "es": "modos débiles y recuperabilidad"
+      }
+    },
+    {
+      "a": "verification",
+      "b": "synthesis",
+      "kind": "evidence",
+      "label": {
+        "en": "separate proof and computation",
+        "es": "separar prueba y cómputo"
+      }
+    },
+    {
+      "a": "robustlocal",
+      "b": "synthesis",
+      "kind": "method",
+      "label": {
+        "en": "locality survives faults",
+        "es": "la localidad sobrevive a fallos"
+      }
+    },
+    {
+      "a": "area",
+      "b": "localarea",
+      "kind": "method",
+      "label": {
+        "en": "marked-point curvature estimator",
+        "es": "estimador de curvatura en punto marcado"
+      }
+    },
+    {
+      "a": "calibration",
+      "b": "holonomy",
+      "kind": "completion",
+      "label": {
+        "en": "full transport instead of scalar flux",
+        "es": "transporte completo frente a flujo escalar"
+      }
+    },
+    {
+      "a": "holonomy",
+      "b": "holonomyjets",
+      "kind": "method",
+      "label": {
+        "en": "covariant displacement and derivative order",
+        "es": "desplazamiento covariante y orden derivativo"
+      }
+    },
+    {
+      "a": "holonomy",
+      "b": "rank",
+      "kind": "boundary",
+      "label": {
+        "en": "non-null anchor detects the invisible scalar",
+        "es": "anclaje no nulo detecta el escalar invisible"
+      }
+    },
+    {
+      "a": "holonomyjets",
+      "b": "raycost",
+      "kind": "boundary",
+      "label": {
+        "en": "different measurement contracts and costs",
+        "es": "distintos contratos y costes de medición"
+      }
+    }
+  ],
+  "tasks": {
+    "finite_catalogue": "verification/verify_finite_complement.py",
+    "finite_stability": "verification/verify_finite_stability.py",
+    "angular_norms": "verification/verify_finite_angular_norms.py",
+    "optical_spectrum": "verification/verify_optical_spectrum.py",
+    "local_revisions": "verification/verify_local_revisions.py",
+    "cone_and_sampling": "verification/run_new_checks.py",
+    "historical_identities": "verification/run_rechecks.py",
+    "historical_certificates": "verification/run_rechecks.py",
+    "historical_transport": "verification/run_rechecks.py",
+    "expansion": "verification/replay_expansion.py",
+    "closure": "verification/replay_closure.py",
+    "temporal_lattice": "research/frontier/temporal/verify_temporal_lattice.py",
+    "chebyshev": "research/frontier/root/current/verify_chebyshev_acquisition.py",
+    "three_ray_module": "research/frontier/acquisition/verify_three_ray_certificate.py",
+    "plane_wave": "research/frontier/smooth/verify_plane_wave.py",
+    "granular_optics": "verification/verify_granular_optics.py",
+    "local_geometry": "verification/verify_local_geometry.py",
+    "robust_catalogue": "verification/verify_robust_ray_catalogue.py",
+    "robust_independent": "verification/audit_robust_minors_portable.py",
+    "conformal_parameter": "validation/adversarial/norms/check_conformal_parameter.py",
+    "independent_norms": "validation/adversarial/norms/check_norms_independent.py",
+    "independent_regressions": "validation/adversarial/regressions/independent_regressions.py"
+  },
+  "appendices": [
+    {
+      "letter": "A",
+      "node": "contract",
+      "title": {
+        "en": "Observation fibres and the geodesic construction",
+        "es": "Fibras observacionales y construcción geodésica"
+      },
+      "pages": {
+        "en": 56,
+        "es": 60
+      }
+    },
+    {
+      "letter": "B",
+      "node": "caps",
+      "title": {
+        "en": "Proofs for the reference-cap channel",
+        "es": "Demostraciones del canal de casquetes de referencia"
+      },
+      "pages": {
+        "en": 60,
+        "es": 64
+      }
+    },
+    {
+      "letter": "C",
+      "node": "product",
+      "title": {
+        "en": "Proofs for the relativistic and optical realisation",
+        "es": "Demostraciones de la realización relativista y óptica"
+      },
+      "pages": {
+        "en": 61,
+        "es": 65
+      }
+    },
+    {
+      "letter": "D",
+      "node": "calibration",
+      "title": {
+        "en": "Proofs for finite area and optical calibration",
+        "es": "Demostraciones de la calibración finita de área y óptica"
+      },
+      "pages": {
+        "en": 63,
+        "es": 68
+      }
+    },
+    {
+      "letter": "E",
+      "node": "hierarchy",
+      "title": {
+        "en": "An explicit sufficient spherical domain",
+        "es": "Un dominio esférico suficiente explícito"
+      },
+      "pages": {
+        "en": 65,
+        "es": 69
+      }
+    },
+    {
+      "letter": "F",
+      "node": "localarea",
+      "title": {
+        "en": "Local estimators and the complete screen",
+        "es": "Estimadores locales y pantalla completa"
+      },
+      "pages": {
+        "en": 65,
+        "es": 70
+      }
+    },
+    {
+      "letter": "G",
+      "node": "holonomy",
+      "title": {
+        "en": "Local four-dimensional curvature from matrix holonomy",
+        "es": "Curvatura local en cuatro dimensiones mediante holonomía matricial"
+      },
+      "pages": {
+        "en": 66,
+        "es": 70
+      }
+    },
+    {
+      "letter": "H",
+      "node": "holonomyjets",
+      "title": {
+        "en": "Finite matrix-holonomy designs for curvature derivatives",
+        "es": "Diseños finitos de holonomías matriciales para derivadas de curvatura"
+      },
+      "pages": {
+        "en": 68,
+        "es": 72
+      }
+    },
+    {
+      "letter": "I",
+      "node": "spectrum",
+      "title": {
+        "en": "Null tomography, calibrated angular sampling and hybrid completion",
+        "es": "Tomografía nula, muestreo angular calibrado y completación híbrida"
+      },
+      "pages": {
+        "en": 69,
+        "es": 74
+      }
+    }
+  ],
+  "source": {
+    "title": "Observational geometry and curvature reconstruction: Observation fibres, geodesic refinement and calibrated null data",
+    "author": "Facundo Firmenich",
+    "orcid": "0009-0002-6578-3811",
+    "date": "2026-12-01",
+    "pages": {
+      "en": 73,
+      "es": 78
+    },
+    "supplement_commit": "306474b8f85444acfbec11802bd5ca15b29d12c2"
+  }
+}
