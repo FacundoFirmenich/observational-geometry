@@ -1,0 +1,6 @@
+{
+  "all_passed": true,
+  "canonical_kernel_exact_dimension": 6,
+  "MN_polynomial_identity_exact_zero": true,
+  "angular_degree_at_most": 4
+}

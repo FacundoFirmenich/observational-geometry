@@ -1,0 +1,84 @@
+{
+  "claim_id": "REV20261129_identities",
+  "mathematics": {
+    "assertion_tested": "Finite exact symbolic identities of the original geometric, optical and conformal constructions.",
+    "coefficient_domain": "Rational and symbolic exact arithmetic; finite prime fields; IEEE double for designated numerical blocks.",
+    "conventions": "Original frozen signed tetrad, matrix and coordinate conventions; (-+++) metric.",
+    "inputs": [
+      "Archived explicit tensors, metrics and frozen designs; see hashed artifacts."
+    ],
+    "bounds": {
+      "group": "identities",
+      "protocol": "Documented archive commands and original parameter grids."
+    },
+    "non_claims": [
+      "No empirical observations.",
+      "No proof of universal theorems by sampling.",
+      "No new design search or stochastic simulated data."
+    ]
+  },
+  "execution_artifacts": [
+    "verification/run_rechecks.py",
+    "evidence/historical/stage15/ETAPA14.md",
+    "evidence/historical/stage15/INFORME.md",
+    "evidence/historical/stage15/REPRODUCIR.md",
+    "evidence/historical/stage15/design_probe.py",
+    "evidence/historical/stage15/redundancy.py",
+    "evidence/historical/stage15/reproduction.json",
+    "evidence/historical/stage15/run1/additional_pairs.csv",
+    "evidence/historical/stage15/run1/analytic_derivative.json",
+    "evidence/historical/stage15/run1/derivative_convergence.csv",
+    "evidence/historical/stage15/run1/design.csv",
+    "evidence/historical/stage15/run1/design_search.json",
+    "evidence/historical/stage15/run1/direction_ranks.csv",
+    "evidence/historical/stage15/run1/exact_system.json",
+    "evidence/historical/stage15/run1/graph.json",
+    "evidence/historical/stage15/run1/noncommuting_loops.csv",
+    "evidence/historical/stage15/run1/redundancy.csv",
+    "evidence/historical/stage15/run1/redundant_transport.csv",
+    "evidence/historical/stage15/run1/structural_checks.json",
+    "evidence/historical/stage15/run1/summary.json",
+    "evidence/historical/stage15/run2/additional_pairs.csv",
+    "evidence/historical/stage15/run2/analytic_derivative.json",
+    "evidence/historical/stage15/run2/derivative_convergence.csv",
+    "evidence/historical/stage15/run2/design.csv",
+    "evidence/historical/stage15/run2/design_search.json",
+    "evidence/historical/stage15/run2/direction_ranks.csv",
+    "evidence/historical/stage15/run2/exact_system.json",
+    "evidence/historical/stage15/run2/graph.json",
+    "evidence/historical/stage15/run2/noncommuting_loops.csv",
+    "evidence/historical/stage15/run2/redundancy.csv",
+    "evidence/historical/stage15/run2/redundant_transport.csv",
+    "evidence/historical/stage15/run2/structural_checks.json",
+    "evidence/historical/stage15/run2/summary.json",
+    "evidence/historical/stage15/structural_checks.py",
+    "evidence/historical/stage15/verify_network.py",
+    "evidence/verification/plot_multipliers.py",
+    "evidence/verification/verify_cqg_additions.py",
+    "evidence/verification/verify_geometry_optics_cp04.py",
+    "evidence/verification/verify_paper.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.3.5"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.17.0"
+    },
+    {
+      "name": "SymPy",
+      "version": "1.14.0"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

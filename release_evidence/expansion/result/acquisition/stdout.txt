@@ -1,0 +1,1 @@
+{"status": "finite checks passed", "exact_degrees": [1, 7, 13, 19, 25, 31], "asymptotic_degrees": [61, 121, 301, 601, 1201], "result": "verification_cap_002/result.json"}

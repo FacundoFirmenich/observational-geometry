@@ -1,0 +1,1 @@
+{"status": "PASS", "normal_rank": 336, "normal_metric_dimension": 224, "stacked_rank": 560, "selected_minor_determinant_mod_prime": 58398}

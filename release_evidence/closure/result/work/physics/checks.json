@@ -1,0 +1,235 @@
+{
+  "arithmetic": "exact SymPy expressions",
+  "checks": {
+    "square_root_plus_constant_transverse_stress": {
+      "passed": true,
+      "residual": "0"
+    },
+    "square_root_plus_constant_stiffness": {
+      "passed": true,
+      "residual": "0"
+    },
+    "stress_stiffness_differential_identity": {
+      "passed": true,
+      "residual": "0"
+    },
+    "magnetic_constitutive_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "isolated_example_stress_at_one": {
+      "passed": true,
+      "residual": "0"
+    },
+    "isolated_example_stiffness_at_one": {
+      "passed": true,
+      "residual": "0"
+    },
+    "isolated_example_not_identically_degenerate": {
+      "passed": true
+    },
+    "constitutive_jacobian": {
+      "passed": true,
+      "delta_D_over_minus_2_lp": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "delta_H_over_minus_2_lp": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, -(-4*b0**2*lpp - 2*lp)/(2*lp)]])"
+    },
+    "physical_symbol_characteristic_polynomial": {
+      "passed": true,
+      "residual": "0"
+    },
+    "jordan_block_at_alpha_zero": {
+      "passed": true,
+      "matrix": "Matrix([[0, 0, 0, 0], [-1, 0, 0, 0], [0, 0, 0, 1], [0, 0, 1, 0]])",
+      "zero_eigenvalue_algebraic_multiplicity": 2,
+      "zero_eigenspace_dimension": 1
+    },
+    "magnetic_symmetrizer_for_alpha_positive": {
+      "passed": true,
+      "symmetrizer": "Matrix([[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, alpha]])",
+      "positivity_condition": "alpha>0"
+    },
+    "Q_positive_completed_square": {
+      "passed": true,
+      "residual": "0"
+    },
+    "P_positive_completed_square": {
+      "passed": true,
+      "residual": "0"
+    },
+    "DEC_positive_completed_square": {
+      "passed": true,
+      "residual": "0"
+    },
+    "density_positive_completed_square": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_null_profile": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_stress_conservation": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_scalar_trace": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_density": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_pressure": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_scalar": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_scalar_first_cosmic_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "A_scalar_second_cosmic_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_null_profile": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_stress_conservation": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_scalar_trace": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_density": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_pressure": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_scalar": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_scalar_first_cosmic_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_scalar_second_cosmic_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_NEC_exact": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_DEC_exact": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_SEC_exact": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_density_strictly_monotone": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_barotropic_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_barotropic_subluminality_numerator": {
+      "passed": true,
+      "residual": "0"
+    },
+    "B_barotropic_positive_gap_completed_square": {
+      "passed": true,
+      "residual": "0"
+    },
+    "common_jacobi_equation": {
+      "passed": true,
+      "residual": "0"
+    },
+    "common_jacobi_vertex": {
+      "passed": true,
+      "residual": "0"
+    },
+    "common_jacobi_vertex_derivative": {
+      "passed": true,
+      "residual": "0"
+    },
+    "endpoint_affine_parameter": {
+      "passed": true,
+      "residual": "0"
+    },
+    "endpoint_angular_distance": {
+      "passed": true,
+      "residual": "0"
+    },
+    "endpoint_redshift_A": {
+      "passed": true,
+      "residual": "0"
+    },
+    "endpoint_redshift_B": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "FLRW": {
+    "A": {
+      "a": "x**2",
+      "H": "2/(3*x**3)",
+      "acceleration": "-2/(9*x**6)",
+      "Bcurvature": "4/(9*x**6)",
+      "kappa_rho": "4/(3*x**6)",
+      "kappa_p": "0",
+      "kappa_rho_plus_p": "4/(3*x**6)",
+      "kappa_rho_minus_p": "4/(3*x**6)",
+      "kappa_rho_plus_3p": "4/(3*x**6)",
+      "R": "4/(3*x**6)",
+      "dot_R_vertex": "-8/3",
+      "ddot_R_vertex": "8",
+      "gradient_norm_vertex": "-64/9"
+    },
+    "B": {
+      "a": "x**2*sqrt(2*x**2 - 5*x + 4)",
+      "H": "(x*(12*x - 25) + 16)/(6*x**3*sqrt(2*x**2 - 5*x + 4))",
+      "acceleration": "2*(3*x**2 - 4)/(9*x**6)",
+      "Bcurvature": "2*(9*x**2 - 15*x + 8)/(9*x**6)",
+      "kappa_rho": "2*(9*x**2 - 15*x + 8)/(3*x**6)",
+      "kappa_p": "10*(1 - x)/(3*x**5)",
+      "kappa_rho_plus_p": "4*(2*x**2 - 5*x + 4)/(3*x**6)",
+      "kappa_rho_minus_p": "4*(7*x**2 - 10*x + 4)/(3*x**6)",
+      "kappa_rho_plus_3p": "-4*(3*x**2 - 4)/(3*x**6)",
+      "R": "4*(12*x**2 - 15*x + 4)/(3*x**6)",
+      "dot_R_vertex": "4/3",
+      "ddot_R_vertex": "-22/3",
+      "gradient_norm_vertex": "-16/9",
+      "dp_drho": "-5*x*(4*x - 5)/(3*(12*x**2 - 25*x + 16))"
+    }
+  },
+  "scope": {
+    "constitutive": "symbolic identities; universal classification proved in constitutive_EN/ES.tex",
+    "principal_symbol": "exact constraint-reduced matrices at a nonzero purely magnetic background",
+    "FLRW": "exact symbolic identities for x>0; sign classification supplied analytically in TEX",
+    "randomness": "none",
+    "sampling": "none",
+    "numeric_tolerances": "none",
+    "non_claims": [
+      "not a nonlinear Einstein-matter stability theorem",
+      "not an independent author verification"
+    ]
+  },
+  "all_passed": true,
+  "number_of_checks": 45
+}

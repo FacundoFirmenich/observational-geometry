@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "sharp_local_error": "25/8",
+  "sharp_local_error_approx": "3.12500000000000",
+  "sharp_aggregate_error_squared": "1413615/69632",
+  "sharp_aggregate_error_approx": "4.50568823240249",
+  "strict_gain_exact_squared_gap": "733615/69632"
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5",
+  "exact_files_equal": {
+    "certificate.json": true,
+    "analytic_truth.json": true
+  },
+  "rows_compared": 36,
+  "max_abs_diff_relative_error": 0.0003416799686470453,
+  "scope": "Self-review, not independent external validation. Finite precision floor retained."
+}

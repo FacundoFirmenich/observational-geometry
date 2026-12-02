@@ -1,0 +1,55 @@
+{
+  "status": "PASS in the stated exact finite ranges; general algebra reviewed separately.",
+  "proof_source": "Reserved in the private manuscript; finite mathematical check only.",
+  "script_sha256": "4f9b8ce5ca4f7f0f1b3bbf753a485a3157b912bb65b792d8311ac88e74ba3ad4",
+  "arithmetic": "exact rational polynomial algebra",
+  "randomness_used": false,
+  "manuscript_modified": false,
+  "cases": [
+    {
+      "j": 0,
+      "all_homogeneous_monomials": 1,
+      "A_membership_exact": true,
+      "normal_representative_identity_exact": true,
+      "radial_identity_exact": true,
+      "removed_term_is_symmetric_derivative_exact": true,
+      "all_256_gauge_curvature_components_checked": true
+    },
+    {
+      "j": 1,
+      "all_homogeneous_monomials": 4,
+      "A_membership_exact": true,
+      "normal_representative_identity_exact": true,
+      "radial_identity_exact": true,
+      "removed_term_is_symmetric_derivative_exact": true,
+      "all_256_gauge_curvature_components_checked": true
+    },
+    {
+      "j": 2,
+      "all_homogeneous_monomials": 10,
+      "A_membership_exact": true,
+      "normal_representative_identity_exact": true,
+      "radial_identity_exact": true,
+      "removed_term_is_symmetric_derivative_exact": true,
+      "all_256_gauge_curvature_components_checked": false
+    },
+    {
+      "j": 3,
+      "all_homogeneous_monomials": 20,
+      "A_membership_exact": true,
+      "normal_representative_identity_exact": true,
+      "radial_identity_exact": true,
+      "removed_term_is_symmetric_derivative_exact": true,
+      "all_256_gauge_curvature_components_checked": false
+    }
+  ],
+  "counterexample_j2_P_X0_squared": {
+    "C_linear_0202": "-X1**2/6 + X2**2/3 - X3**2/6",
+    "partial_1_squared_at_zero": "-1/3",
+    "A_conf_normal_representative_all_Weyl_components_zero": true,
+    "removed_gauge_all_Riemann_components_zero": true
+  },
+  "software": {
+    "sympy": "1.14.0"
+  }
+}

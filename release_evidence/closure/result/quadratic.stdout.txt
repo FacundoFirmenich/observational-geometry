@@ -1,0 +1,33 @@
+Exact canonical kernel dimension 6
+Cramer polynomial kernel constructed
+{
+  "status": "PASS",
+  "minor_determinant": "4608*p*q**3*(p**2 + q**2)*(p**2 - 2*p + q**2 + 1)*(31*p**2 - 4*p - 41*q**2 - 41)",
+  "polynomial_kernel": [
+    [
+      "p**2 - 2*p + q**2 + 1",
+      "-3*(p**2 + q**2 - 1)"
+    ],
+    [
+      "0",
+      "2*q"
+    ],
+    [
+      "p**2 + q**2 - 1",
+      "-3*(p**2 + 2*p + q**2 + 1)"
+    ],
+    [
+      "2*q",
+      "0"
+    ],
+    [
+      "0",
+      "2*q"
+    ],
+    [
+      "0",
+      "12*p"
+    ]
+  ],
+  "elapsed_seconds": 3.15028327899995
+}

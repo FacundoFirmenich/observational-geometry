@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "claim_id": "CUBICAL-ACQUISITION-EXACT-RATE",
+  "repository": {
+    "commit": "unavailable: source archive, not a Git checkout",
+    "dirty": true,
+    "base_pdf_sha256": "addc75320a3eaad98e6a9383dd38ead6fe859f48bb3779be141dc5dd4430af1c"
+  },
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "/mnt/data/observational_geometry_supplement/research/frontier/root/current/verify_chebyshev_acquisition.py",
+    "/mnt/data/observational_geometry_supplement/runs/full_001/chebyshev/result"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.13.5"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.3.5"
+      }
+    ],
+    "hardware": "x86_64; 5 logical CPUs exposed"
+  },
+  "mathematics": {
+    "assertion_tested": "Rational moment/DCT reconstruction identities and geometric Chebyshev witness at j=1..5, a=1/2.",
+    "coefficient_domain": "Q; numerical trigonometric evaluation and spectral norms separately labelled float64",
+    "conventions": "Signature -+++; positive ordered tetrad weights j!/mu!; Frobenius screens; v0=k0=1",
+    "inputs": [
+      "Chebyshev recurrence, exact arcsine moments, homogeneous metric h22=P_(j+2)"
+    ],
+    "bounds": {
+      "jet_orders": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "half_width": "1/2",
+      "algebraic_bianchi_index_tuples_per_order": 256,
+      "differential_bianchi_index_tuples_per_order": 1024,
+      "numerical_inversion_tolerance": 5e-11
+    },
+    "non_claims": [
+      "No finite scan proves the all-order minimax theorem.",
+      "No claim of optimality beyond the calibrated cubical domain."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T01:56:06.088485+00:00",
+    "runtime_seconds": 1.0181882500000938,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "../../../../runs/full_001/chebyshev/result/checks.json",
+      "sha256": "4164fe13e397239afd68a08d3bab0e0590f6d14afafd4e89d3a2a74f09730f97",
+      "kind": "result"
+    },
+    {
+      "path": "../../../../runs/full_001/chebyshev/result/exact_matrices.json",
+      "sha256": "a7c005325f4dbcaa2d31796cefab04a4804144455fc0f42bd23c588df3fea110",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    "Exact moment orthogonality",
+    "Exact coefficient inversion",
+    "Exact covariance identity",
+    "Full finite Bianchi identities",
+    "Geometric witness normalization",
+    "Independent floating-point DCT evaluation"
+  ],
+  "result": "implementation and finite assertions verified in the stated range",
+  "residual_risks": [
+    "Universal and adaptive-minimax proofs require their mathematical audit."
+  ],
+  "input_artifacts": [
+    {
+      "path": "verify_chebyshev_acquisition.py",
+      "sha256": "a7cd9618b876fe9123936096592062c6780309092d09668ed9bbe7f400d089d4",
+      "sha256_after": "a7cd9618b876fe9123936096592062c6780309092d09668ed9bbe7f400d089d4"
+    }
+  ],
+  "declared_results": [
+    "../../../../runs/full_001/chebyshev/result/checks.json",
+    "../../../../runs/full_001/chebyshev/result/exact_matrices.json"
+  ]
+}

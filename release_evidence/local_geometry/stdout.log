@@ -1,0 +1,7 @@
+{
+  "output": "/mnt/data/observational_geometry_supplement/runs/full_001/local_geometry/result/verification.json",
+  "all_assertions_passed": true,
+  "metric_identities": 6660,
+  "chebyshev_gram_entries": 203,
+  "elapsed_seconds": 1.388
+}

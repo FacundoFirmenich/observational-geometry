@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "name": "four_ray_norm",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "compute_four_ray_norm.py"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/acquisition",
+      "exit_status": 0,
+      "runtime_seconds": 1.2438400759999695
+    },
+    {
+      "name": "quadratic",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_quadratic_exception.py"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/acquisition",
+      "exit_status": 0,
+      "runtime_seconds": 4.630795009000053
+    },
+    {
+      "name": "physics",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_physics.py",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/physics/checks.json"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/physics",
+      "exit_status": 0,
+      "runtime_seconds": 3.037946950999867
+    },
+    {
+      "name": "independent_order_three",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "independent_four_ray_check.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/root/normal_metric_check"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/root",
+      "exit_status": 0,
+      "runtime_seconds": 2.074010735999991
+    },
+    {
+      "name": "norms",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_physical_norms.py",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/norms/checks.json"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/norms",
+      "exit_status": 0,
+      "runtime_seconds": 16.09866611500013
+    },
+    {
+      "name": "blocks",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_block_acquisition.py",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/acquisition/block_acquisition_checks.json",
+        "--orders",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/acquisition",
+      "exit_status": 0,
+      "runtime_seconds": 17.811985936000042
+    },
+    {
+      "name": "independent_quadratic",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_acquisition_cross_review.py"
+      ],
+      "cwd": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/physics",
+      "exit_status": 0,
+      "runtime_seconds": 2.8432178119999207
+    }
+  ],
+  "scope": {
+    "fixed_ray_base_orders": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "minimum_full_screen_orders": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "quadratic_exception": "Exact identity over Q[p,q], independently checked against the complete longitudinal polynomial.",
+    "independent_order_three": "Direct homogeneous normal-metric construction over F_65521.",
+    "temporal_norm_orders": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Bianchi_Gram_orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "physics": "Symbolic constitutive, principal-symbol and FLRW identities.",
+    "numerical_values": "Four-ray singular values are floating-point approximations; positivity is certified separately.",
+    "general_proofs": "Prolongation, universal grouped-rank reduction and asymptotic rates are proved in the manuscript."
+  },
+  "configuration_search": {
+    "type": "Seeded pseudorandom search for exact rational design witnesses; no empirical or simulated physical observations.",
+    "generator": "NumPy default_rng/PCG64",
+    "seeds": {
+      "1": 2026120101,
+      "2": 2026120102,
+      "3": 2026120103,
+      "4": 2026120104,
+      "5": 2026120105
+    },
+    "validation": "Each retained witness has an exact nonzero modular minor."
+  }
+}

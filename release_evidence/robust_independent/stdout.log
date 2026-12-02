@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "counts": {
+    "j1_four_ray_subsets": 35,
+    "j2_five_ray_subsets": 21,
+    "j3_four_ray_subsets": 35,
+    "total": 91
+  },
+  "seconds": 3.857336819000011
+}

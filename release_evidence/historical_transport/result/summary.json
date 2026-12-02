@@ -1,0 +1,241 @@
+{
+  "group": "transport",
+  "status": "completed",
+  "runs": [
+    {
+      "name": "stage16_transport",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "stage16.py",
+        "--out",
+        "revised",
+        "--rtol",
+        "2e-13"
+      ],
+      "cwd_relative_to_output": "work/stage16",
+      "exit_code": 0,
+      "runtime_seconds": 10.145381006999969,
+      "outputs": [
+        {
+          "path": "stage16_transport__convergence.csv",
+          "sha256": "48d367e0e02b4dc20d3db9c6f9bfeaca2ad5f3f15fa57367eed9481cb66d4edf"
+        },
+        {
+          "path": "stage16_transport__analytic_truth.json",
+          "sha256": "23bd3c780ae7a66a825b986b45fcb18b5fc2293ac7204d4442affbafbd15bcf5"
+        },
+        {
+          "path": "stage16_transport__certificate.json",
+          "sha256": "7b34d2c9c0a111707784254f11190d760424d8628d682760859ac31612591087"
+        }
+      ]
+    },
+    {
+      "name": "stage17_wave24",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "wave.py",
+        "--out",
+        "revised24",
+        "--nodes",
+        "24",
+        "--rtol",
+        "2e-12"
+      ],
+      "cwd_relative_to_output": "work/stage17",
+      "exit_code": 0,
+      "runtime_seconds": 6.446579865999979,
+      "outputs": [
+        {
+          "path": "stage17_wave24__jet_convergence.csv",
+          "sha256": "3bfe43ffd33ca70c2bb5223c3e8527a8ca849a3a0a38af9416269e7e4303b0a8"
+        },
+        {
+          "path": "stage17_wave24__wave.json",
+          "sha256": "a0c52622ec757ac3b64ecc25e5c1d269604e7a50c11d5dd2de068c3880078be4"
+        }
+      ]
+    },
+    {
+      "name": "stage17_wave40",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "wave.py",
+        "--out",
+        "revised40",
+        "--nodes",
+        "40",
+        "--rtol",
+        "2e-13"
+      ],
+      "cwd_relative_to_output": "work/stage17",
+      "exit_code": 0,
+      "runtime_seconds": 9.202657928000008,
+      "outputs": [
+        {
+          "path": "stage17_wave40__jet_convergence.csv",
+          "sha256": "8644286765d1689098534112ec3ec3d7c255132822dfbe8d98685e400e0628b5"
+        },
+        {
+          "path": "stage17_wave40__wave.json",
+          "sha256": "4fad807d5d6db84bc6fa12aa127c776c4bc4f03f3fd8b945636337be39fddada"
+        }
+      ]
+    }
+  ],
+  "input_copy_hashes": [
+    {
+      "source": "evidence/heredado/historical/stage16/design21.npz",
+      "sha256": "a8fdece8c53291b019b4ced468a59bdbbd49dec6c48a1a53042922f9fb4aef7f",
+      "bytes": 2170
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/parent_sha256.txt",
+      "sha256": "bbc4020c87fcdd67166b0f21f48b85ddda13fb847cdd20c76cf0c2519dce12b2",
+      "bytes": 880
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/parent_transport.py",
+      "sha256": "e8091e1ba0957b26938a29f1f5d007f967668e0458f41a0e46befa1a25081d29",
+      "bytes": 12869
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/probe.npz",
+      "sha256": "1ca47ebfbb86038d63e526c79e320197215014259cb0d8d0f4d5a61428ac385d",
+      "bytes": 393134
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/probe.py",
+      "sha256": "4a15e54f401e9eeba7a59837543c6548f3f4dcc2b0c78ac6c1e1d8e65a97645f",
+      "bytes": 3641
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/replay_algebra/certificate.json",
+      "sha256": "7b34d2c9c0a111707784254f11190d760424d8628d682760859ac31612591087",
+      "bytes": 463424
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/reproduction.json",
+      "sha256": "8ff4bad0e8737ce6a73376c62c9c470a0d573c5afa4f26f1fe4e382b769a2805",
+      "bytes": 293
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run1/analytic_truth.json",
+      "sha256": "23bd3c780ae7a66a825b986b45fcb18b5fc2293ac7204d4442affbafbd15bcf5",
+      "bytes": 25534
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run1/certificate.json",
+      "sha256": "7b34d2c9c0a111707784254f11190d760424d8628d682760859ac31612591087",
+      "bytes": 463424
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run1/convergence.csv",
+      "sha256": "48d367e0e02b4dc20d3db9c6f9bfeaca2ad5f3f15fa57367eed9481cb66d4edf",
+      "bytes": 3295
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run2/analytic_truth.json",
+      "sha256": "23bd3c780ae7a66a825b986b45fcb18b5fc2293ac7204d4442affbafbd15bcf5",
+      "bytes": 25534
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run2/certificate.json",
+      "sha256": "7b34d2c9c0a111707784254f11190d760424d8628d682760859ac31612591087",
+      "bytes": 463424
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/run2/convergence.csv",
+      "sha256": "742a283af9ae6b2124e3a28a58528fe0281847700c5b580baaeb93d8d8c7926a",
+      "bytes": 3298
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/search21.py",
+      "sha256": "129f6268da54321807af8bde0c8a19d80ae9f7bd2fb4e11d98d6d154bbe8eaee",
+      "bytes": 2738
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/stage16.py",
+      "sha256": "3b8ce50125608e32b11e2ffdceabc719830f6a1f20f1007dd1fb3b5e73fde149",
+      "bytes": 9534
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/structural.json",
+      "sha256": "53d22a95bc61636b1bba9c724817ad2bde0afb9d58efcc4499e285fb7bb458f5",
+      "bytes": 14367
+    },
+    {
+      "source": "evidence/heredado/historical/stage16/structural_checks.py",
+      "sha256": "05745e0c643aafd5c054098fa6185834051071b962d9f520ec06f8543ee63444",
+      "bytes": 3519
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/audit.json",
+      "sha256": "586ea352ac2033f0feaaa886990ed970a011e943994fff793187eeed847e8cbb",
+      "bytes": 52696
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/audit.py",
+      "sha256": "da47aa7366ebe23527d53d44562252fd1f4a95daf14b3ff11dba086940f5b504",
+      "bytes": 3749
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/certificate.json",
+      "sha256": "6e6acd1d9aafaab1c392f938f5c2bd739c591314cd03bd0e9433c86f6ac81254",
+      "bytes": 67987
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/conditioning.csv",
+      "sha256": "38b91188222b9bd69c66c2b935808df1dc252543259ce3bf40f46a5a36e609f4",
+      "bytes": 1688
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/design.py",
+      "sha256": "daad37f674fb70a44f284a90067cef6b186bd84e34b4ec885fac88904221ac91",
+      "bytes": 5852
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/matrices.npz",
+      "sha256": "092ae99792371238c29b0a7ba5feba78551b5b233337676e69ee7a4892c8d078",
+      "bytes": 47683
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/parent_sha256.txt",
+      "sha256": "314626e8f9410209638c96cfba050471e1a27e9321ce1e7e6069f89445e06601",
+      "bytes": 3068
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/parent_transport.py",
+      "sha256": "e8091e1ba0957b26938a29f1f5d007f967668e0458f41a0e46befa1a25081d29",
+      "bytes": 12869
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run1/jet_convergence.csv",
+      "sha256": "3bfe43ffd33ca70c2bb5223c3e8527a8ca849a3a0a38af9416269e7e4303b0a8",
+      "bytes": 4819
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run1/wave.json",
+      "sha256": "a0c52622ec757ac3b64ecc25e5c1d269604e7a50c11d5dd2de068c3880078be4",
+      "bytes": 2932
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run2/jet_convergence.csv",
+      "sha256": "8644286765d1689098534112ec3ec3d7c255132822dfbe8d98685e400e0628b5",
+      "bytes": 4813
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run2/wave.json",
+      "sha256": "4fad807d5d6db84bc6fa12aa127c776c4bc4f03f3fd8b945636337be39fddada",
+      "bytes": 2932
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/wave.py",
+      "sha256": "b93724aaaf65e62eacc7a40b80150f804fc3d106f28cc39123d6dcc3316fbb98",
+      "bytes": 7090
+    }
+  ],
+  "packaged_inputs_unchanged": true,
+  "adaptation": "Paths, fresh-output protection, input hashes and portable log paths only; archived mathematical scripts are copied and executed unchanged.",
+  "interpretation": "Reproduced finite mathematical assertions and analytic-metric benchmarks; not empirical observations or universal proofs."
+}

@@ -1,0 +1,12 @@
+{
+  "metric_components_exact": 108,
+  "physical_cases": 8,
+  "max_full_error": 1.2588329433941974e-15,
+  "max_ricci_error": 1.3228887944625507e-15,
+  "max_weyl_error": 8.589304833950543e-16,
+  "max_scalar_error": 1.3322676295501878e-15,
+  "Sch_Kottler_optical_delta": 1.788112030672749e-18,
+  "Minkowski_deSitter_optical_delta": 1.0842021724855044e-19,
+  "Gram_cubo_exact": true,
+  "all_basis_inverse_error": 6.4605243616560134e-15
+}

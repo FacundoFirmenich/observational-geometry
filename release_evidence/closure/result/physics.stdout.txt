@@ -1,0 +1,5 @@
+{
+  "all_passed": true,
+  "number_of_checks": 45,
+  "output": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/physics/checks.json"
+}

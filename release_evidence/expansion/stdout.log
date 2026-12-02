@@ -1,0 +1,78 @@
+{
+  "started_utc": "2026-12-02T01:55:41.105728+00:00",
+  "scope": "Portable replay of the finite checks; the TeX proofs establish all-order claims.",
+  "software": {
+    "Python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0"
+  },
+  "runs": [
+    {
+      "name": "spectrum",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_all_order_optical_spectrum.py",
+        "--output-file",
+        "spectrum_checks.json"
+      ],
+      "runtime_seconds": 2.5840550090000534,
+      "exit_status": 0,
+      "inputs": [
+        {
+          "path": "verify_all_order_optical_spectrum.py",
+          "sha256": "01c9bcf826b524788189550c33c294a5cb17449af75f1ba4e97167a93f29278c"
+        },
+        {
+          "path": "baseline_optical_spectrum.json",
+          "sha256": "11f1e58beb6b6d8739034e15ec02bda4480c7e85757a5870c381c5445e841569"
+        }
+      ],
+      "input_hashes_unchanged": true,
+      "result": "spectrum_checks.json",
+      "result_sha256": "bf00f2cd8ce5e869c45aa41b127865b8b682445304228edd4005cfc882046f22",
+      "reported_status": "PASS"
+    },
+    {
+      "name": "kernel",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_kernel_parametrization.py",
+        "--output-file",
+        "kernel_checks.json"
+      ],
+      "runtime_seconds": 4.34229561799998,
+      "exit_status": 0,
+      "inputs": [
+        {
+          "path": "verify_kernel_parametrization.py",
+          "sha256": "59becaf874608b7c937e57287607efdff1906e50fd79d6eff5260f0057ea4ffd"
+        }
+      ],
+      "input_hashes_unchanged": true,
+      "result": "kernel_checks.json",
+      "result_sha256": "0ce0cb6a7825356a5882c42be7111db64b44207eb44aaa8342cc51035ed803d0",
+      "reported_status": "PASS"
+    },
+    {
+      "name": "acquisition",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_cap_weak_sector.py"
+      ],
+      "runtime_seconds": 1.2173399280000012,
+      "exit_status": 0,
+      "inputs": [
+        {
+          "path": "verify_cap_weak_sector.py",
+          "sha256": "d5b0cd573126b4ad3a06f398a116658c979b5ba82b0f2fec11771a7e79646c2a"
+        }
+      ],
+      "input_hashes_unchanged": true,
+      "result": "verification_cap_002/result.json",
+      "result_sha256": "2edc4b96e160500cc2f3db24879bb9ec865fccf1efc621458a4e8886084689cc",
+      "reported_status": null
+    }
+  ],
+  "status": "PASS"
+}

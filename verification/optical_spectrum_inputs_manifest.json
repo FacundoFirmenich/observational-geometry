@@ -1,0 +1,24 @@
+{
+  "copied_inputs": [
+    {
+      "order": 2,
+      "source": "evidence/heredado/historical/stage21/matrices.npz",
+      "sha256": "c92dedaaa677ce275befa6a39e1576e19faff5f9ef5abd2dbe29a721f7eea832",
+      "arrays": [
+        "Q",
+        "B"
+      ]
+    },
+    {
+      "order": 3,
+      "source": "evidence/heredado/historical/stage17/matrices.npz",
+      "sha256": "092ae99792371238c29b0a7ba5feba78551b5b233337676e69ee7a4892c8d078",
+      "arrays": [
+        "Q",
+        "B"
+      ]
+    }
+  ],
+  "output_sha256": "caad46c60654de0865c7cb3edeecdd6cf5b5267a952e3b43ddc635d1f0827710",
+  "interpretation": "Only exact homogeneous curvature-difference bases and Bianchi constraint matrices are copied. No optical observations or random tensors are generated."
+}

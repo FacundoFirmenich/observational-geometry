@@ -1,0 +1,462 @@
+{
+  "outcome": "implementation and finite assertions verified in the stated range",
+  "arithmetic": "exact rational arithmetic and exact polynomial algebra",
+  "coverage": {
+    "j_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rho_values": [
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "cases": 18,
+    "nodes_counted_with_parameter_multiplicity": 627,
+    "entries_counted_with_parameter_multiplicity": 35799,
+    "sampling": false,
+    "skipped_cases": []
+  },
+  "case_checks": [
+    {
+      "j": 1,
+      "rho": "1/2",
+      "nodes": 4,
+      "matrix_entries": 16,
+      "minimum_squared_timelike_normalization": "15/16",
+      "S_squared": "193",
+      "weighted_frobenius_squared": "97",
+      "evaluation_matrix_sha256": "ce1ab761b4e9151b7828cbaa27e38f29e854b7b5fa3e2b4b4bb85729aff572d5",
+      "tensor_inverse_sha256": "11887313ca9d4acc133e8c81ca6f0daed4b39d9b32e469af62ed027af979a2a3",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 1,
+      "rho": "3/4",
+      "nodes": 4,
+      "matrix_entries": 16,
+      "minimum_squared_timelike_normalization": "55/64",
+      "S_squared": "259/3",
+      "weighted_frobenius_squared": "131/3",
+      "evaluation_matrix_sha256": "69864cb7a44eedbc12ada05524dbb719d0831a229a136776dbf959af742e5c4a",
+      "tensor_inverse_sha256": "b7c7605a78aefaa606183404099e8e69cefeb19fc90c585e40423d3325c7ac95",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 1,
+      "rho": "1",
+      "nodes": 4,
+      "matrix_entries": 16,
+      "minimum_squared_timelike_normalization": "3/4",
+      "S_squared": "49",
+      "weighted_frobenius_squared": "25",
+      "evaluation_matrix_sha256": "0cd19073e7aa7db777f9a311c765c552164190e5a1964ac087298be0165b24e2",
+      "tensor_inverse_sha256": "c10cfa1bcb9359f21a6ceb642b0b8747dceeb53a82aaa8903df505d13dea45c6",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 2,
+      "rho": "1/2",
+      "nodes": 10,
+      "matrix_entries": 100,
+      "minimum_squared_timelike_normalization": "8/9",
+      "S_squared": "47521",
+      "weighted_frobenius_squared": "13960",
+      "evaluation_matrix_sha256": "c8ea125d8e40d1c6bf54bdda8b3f2574de21a7eb2abc7477a17c6a037ff5a7c8",
+      "tensor_inverse_sha256": "adf91c8911bcfefce9d23dfa1b95e7be278754b47704781f0c3e6eebe35bd00e",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 2,
+      "rho": "3/4",
+      "nodes": 10,
+      "matrix_entries": 100,
+      "minimum_squared_timelike_normalization": "3/4",
+      "S_squared": "9601",
+      "weighted_frobenius_squared": "2845",
+      "evaluation_matrix_sha256": "b53666b9f47340d4287fea98385d871cb1f6313baf7fbc4e4a32cb785843b072",
+      "tensor_inverse_sha256": "6641a905d6ee50090697b024736352a864f1a3bc316ae55c8eef53c5bd8fb4fd",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 2,
+      "rho": "1",
+      "nodes": 10,
+      "matrix_entries": 100,
+      "minimum_squared_timelike_normalization": "5/9",
+      "S_squared": "3133",
+      "weighted_frobenius_squared": "3757/4",
+      "evaluation_matrix_sha256": "d8f80c8193236add76511163ad58958d434fb37823449b3baeee201dc0e2b0eb",
+      "tensor_inverse_sha256": "a23a32bfd3fd9c80cb902e858222153928c154848c43eaf12d289fe2ce5c7bb6",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 3,
+      "rho": "1/2",
+      "nodes": 20,
+      "matrix_entries": 400,
+      "minimum_squared_timelike_normalization": "55/64",
+      "S_squared": "117253129/9",
+      "weighted_frobenius_squared": "22154537/9",
+      "evaluation_matrix_sha256": "99ebb74a62197645b585fd11a2cf439596ef6ac329d0a33539a171f821c6a75e",
+      "tensor_inverse_sha256": "df53d432a8e69bd2ed16b89d296597ab4cb83ee60b3fa7d3a3d66bd694f80ab1",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 3,
+      "rho": "3/4",
+      "nodes": 20,
+      "matrix_entries": 400,
+      "minimum_squared_timelike_normalization": "175/256",
+      "S_squared": "289976563/243",
+      "weighted_frobenius_squared": "2048137/9",
+      "evaluation_matrix_sha256": "f59edca182628c7841b397b49f4585dd9e31b5f5d69679a6e69b48c714c35e73",
+      "tensor_inverse_sha256": "64204ca0771d19e73d13d3a3175fa9ac7d1bd1b7c5d24edfe2d1b584f7cb7277",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 3,
+      "rho": "1",
+      "nodes": 20,
+      "matrix_entries": 400,
+      "minimum_squared_timelike_normalization": "7/16",
+      "S_squared": "2024713/9",
+      "weighted_frobenius_squared": "390929/9",
+      "evaluation_matrix_sha256": "25f513912c91c46c2a8ff02596ae430943103c1cfc7e83e73071d1a809bafe4b",
+      "tensor_inverse_sha256": "e7da1e7992f20e158b392d7ee7643ad3f1da839efb2dd73e0e04cfcf9c999982",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 4,
+      "rho": "1/2",
+      "nodes": 35,
+      "matrix_entries": 1225,
+      "minimum_squared_timelike_normalization": "21/25",
+      "S_squared": "3794675201",
+      "weighted_frobenius_squared": "11864002399/24",
+      "evaluation_matrix_sha256": "43c0909ce7be0bde599bc5ce6cd36eab130a6be0564aac687c0d908e4de9d742",
+      "tensor_inverse_sha256": "b4dad7ecd92258f3a5bb73bebc54eafb112f8ef5ca32aba73e7fd0910540eb8a",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 4,
+      "rho": "3/4",
+      "nodes": 35,
+      "matrix_entries": 1225,
+      "minimum_squared_timelike_normalization": "16/25",
+      "S_squared": "115074765529/729",
+      "weighted_frobenius_squared": "272184846497/13122",
+      "evaluation_matrix_sha256": "6ce9c1d6fe8477df692bc2d0e9b4c0afd5b8847b89deba27ccaa980bb391f3c4",
+      "tensor_inverse_sha256": "9e4cc3f287ec6885a4cf52743a1813b7b32de36ccdeed1687f7695575fcda2e8",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 4,
+      "rho": "1",
+      "nodes": 35,
+      "matrix_entries": 1225,
+      "minimum_squared_timelike_normalization": "9/25",
+      "S_squared": "17231301",
+      "weighted_frobenius_squared": "439835567/192",
+      "evaluation_matrix_sha256": "ba24c48d7bc30abd70a7f537919fa8a116b163ec02e6eb554de36475a83c6d47",
+      "tensor_inverse_sha256": "c07bd1725d7caa6a54138048bd419b2a3588174939194b85b7f0ddfb4187e920",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 5,
+      "rho": "1/2",
+      "nodes": 56,
+      "matrix_entries": 3136,
+      "minimum_squared_timelike_normalization": "119/144",
+      "S_squared": "143634539348093/125",
+      "weighted_frobenius_squared": "13609869399959/125",
+      "evaluation_matrix_sha256": "d6937d6afd58d49e9d8d223e86f420f247492c179b15d54bd9b65c6ceb7879a7",
+      "tensor_inverse_sha256": "8b4f832ff60acad228d5329a623fb3e4acd2c00a05b840104a173e56425e5c10",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 5,
+      "rho": "3/4",
+      "nodes": 56,
+      "matrix_entries": 3136,
+      "minimum_squared_timelike_normalization": "39/64",
+      "S_squared": "8148391297399/375",
+      "weighted_frobenius_squared": "2333366404061/1125",
+      "evaluation_matrix_sha256": "932c65d97cf1b8acc340b2907fbd63deabff71b11d3cf9816113a7ce3ea01b06",
+      "tensor_inverse_sha256": "f349c1dbac20e5370f82050b810064c8a6e7f3ae781c051e49afc3d799846b6f",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 5,
+      "rho": "1",
+      "nodes": 56,
+      "matrix_entries": 3136,
+      "minimum_squared_timelike_normalization": "11/36",
+      "S_squared": "171889992317/125",
+      "weighted_frobenius_squared": "66288406709/500",
+      "evaluation_matrix_sha256": "6ef4303d77280aec521cff12c48ebd81a74caa8a56b10760e2ac4db950dc0bd5",
+      "tensor_inverse_sha256": "25d8be77a8a158eefa4e2bcf69f482a3d33fb4f2ffe86f4d4b2eb22aa76abc79",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 6,
+      "rho": "1/2",
+      "nodes": 84,
+      "matrix_entries": 7056,
+      "minimum_squared_timelike_normalization": "40/49",
+      "S_squared": "1206576109512184111/3375",
+      "weighted_frobenius_squared": "1041225465776313361/40500",
+      "evaluation_matrix_sha256": "1101e2e6a3a22355c5b62858eb3abe048bb423cc1a15409a9fbd47539c460b51",
+      "tensor_inverse_sha256": "f897035795336dcea83865415ae43eecca2193073b47ff8a259623956d734d66",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 6,
+      "rho": "3/4",
+      "nodes": 84,
+      "matrix_entries": 7056,
+      "minimum_squared_timelike_normalization": "115/196",
+      "S_squared": "22696305732054483077/7381125",
+      "weighted_frobenius_squared": "398856308115357368578/1793613375",
+      "evaluation_matrix_sha256": "1e906d7e25eac06244ad4ea719c41978acfd72b5bf9951014848d9d9181d17b9",
+      "tensor_inverse_sha256": "280e900477a3c4b3e4fa1ff127c547df081476d985d8ac77d30c519ea010d229",
+      "all_exact_checks_passed": true
+    },
+    {
+      "j": 6,
+      "rho": "1",
+      "nodes": 84,
+      "matrix_entries": 7056,
+      "minimum_squared_timelike_normalization": "13/49",
+      "S_squared": "381032440414291/3375",
+      "weighted_frobenius_squared": "5332049832732031/648000",
+      "evaluation_matrix_sha256": "33d75c3a11db363990b5afe4bd97b9bae6919b07ef8d55785af0ba90c55ef9b5",
+      "tensor_inverse_sha256": "4e104d5f43b414f1e9bca3d65a20d11da18ce8886f6637ad0a2649ecc6ca73ff",
+      "all_exact_checks_passed": true
+    }
+  ],
+  "scaling_checks": [
+    {
+      "j": 1,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 1,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 1,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 2,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 2,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 2,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 3,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 3,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 3,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 4,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 4,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 4,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 5,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 5,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 5,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 6,
+      "rho_pair": [
+        "1/2",
+        "3/4"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 6,
+      "rho_pair": [
+        "1/2",
+        "1"
+      ],
+      "identity_passed": true
+    },
+    {
+      "j": 6,
+      "rho_pair": [
+        "3/4",
+        "1"
+      ],
+      "identity_passed": true
+    }
+  ],
+  "symbolic_checks": {
+    "critical_point_derivative": true,
+    "F_derivative_equals_f_over_u_squared": true
+  },
+  "certified_rate_roundings": [
+    {
+      "rho": "1/2",
+      "A_squared": "12",
+      "u_bracket": [
+        "11648860461395075647/281474976710656000000",
+        "5824430230698037823/140737488355328000000"
+      ],
+      "endpoint_signs_of_u_over_1_plus_A2u2_minus_log1p": [
+        1,
+        -1
+      ],
+      "bisection_steps": 48,
+      "log_terms": 40,
+      "exp_degree": 64,
+      "lambda_rounded_four_decimals": "19.0267",
+      "certified_rounding_interval": [
+        "380533/20000",
+        "76107/4000"
+      ],
+      "exact_squared_interval_comparison_passed": true
+    },
+    {
+      "rho": "3/4",
+      "A_squared": "16/3",
+      "u_bracket": [
+        "25999764872942313181/281474976710656000000",
+        "1299988243647165659/14073748835532800000"
+      ],
+      "endpoint_signs_of_u_over_1_plus_A2u2_minus_log1p": [
+        1,
+        -1
+      ],
+      "bisection_steps": 48,
+      "log_terms": 40,
+      "exp_degree": 64,
+      "lambda_rounded_four_decimals": "12.8419",
+      "certified_rounding_interval": [
+        "256837/20000",
+        "256839/20000"
+      ],
+      "exact_squared_interval_comparison_passed": true
+    },
+    {
+      "rho": "1",
+      "A_squared": "3",
+      "u_bracket": [
+        "45735743349876100249/281474976710656000000",
+        "5716967918734637531/35184372088832000000"
+      ],
+      "endpoint_signs_of_u_over_1_plus_A2u2_minus_log1p": [
+        1,
+        -1
+      ],
+      "bisection_steps": 48,
+      "log_terms": 40,
+      "exp_degree": 64,
+      "lambda_rounded_four_decimals": "9.7915",
+      "certified_rounding_interval": [
+        "195829/20000",
+        "195831/20000"
+      ],
+      "exact_squared_interval_comparison_passed": true
+    }
+  ],
+  "non_claims": [
+    "No finite sweep proves the all-order theorem.",
+    "No optimality among arbitrary acquisition designs or all left inverses is tested.",
+    "The sharp rate uses rescaled data, not a raw unit-vector noise norm."
+  ]
+}

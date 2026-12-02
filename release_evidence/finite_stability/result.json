@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "outcome": "implementation and finite assertions verified in the stated range",
+  "orders": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "arithmetic": "exact rational arithmetic; Q(sqrt(2)) for direct null contractions",
+  "norms": "one derivative multi-index component without multinomial weights; ordinary Euclidean Frobenius in curvature slots",
+  "non_claims": [
+    "Finite checks do not prove the all-order formulas; the manuscript supplies their proofs.",
+    "No exact spectral norm of C_j or the projected full inverse is claimed.",
+    "No observational noise data, empirical observations, or random samples are used.",
+    "No uniform stability of differentiation of measured Jacobi profiles is asserted."
+  ],
+  "software": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "script_sha256": "97fc445fcd6d11c0fdcfa805ac00047afee233d0fb0d354c8e0bb92ffbf0827d",
+  "temporal_maps": [
+    {
+      "j": 1,
+      "temporal_nodes": 4,
+      "screen_matrix_readings": 36,
+      "scalar_entries": 108,
+      "admissible_dimension": 60,
+      "newton_inverse_identity": true,
+      "newton_polynomial_and_stirling_maps_equal": true,
+      "direct_tensor_evaluation_times_K_equals_V": true,
+      "complete_temporal_inverse_identity": true,
+      "all_row_sum_formulas_verified": true,
+      "V_inverse_infinity_norm": "2",
+      "K_infinity_norm": "4",
+      "B_infinity_norm": "8",
+      "K_spectral_upper_bound_squared": "64",
+      "B_spectral_lower_bound_squared": "32",
+      "B_spectral_upper_bound_squared": "256",
+      "C_spectral_upper_bound_squared": "8384/3",
+      "full_error_bound_squared_excluding_A0": "33536/3",
+      "largest_timelike_metric_norm": "-15/16"
+    },
+    {
+      "j": 2,
+      "temporal_nodes": 10,
+      "screen_matrix_readings": 90,
+      "scalar_entries": 270,
+      "admissible_dimension": 126,
+      "newton_inverse_identity": true,
+      "newton_polynomial_and_stirling_maps_equal": true,
+      "direct_tensor_evaluation_times_K_equals_V": true,
+      "complete_temporal_inverse_identity": true,
+      "all_row_sum_formulas_verified": true,
+      "V_inverse_infinity_norm": "4",
+      "K_infinity_norm": "18",
+      "B_infinity_norm": "72",
+      "K_spectral_upper_bound_squared": "3240",
+      "B_spectral_lower_bound_squared": "1944",
+      "B_spectral_upper_bound_squared": "51840",
+      "C_spectral_upper_bound_squared": "141480",
+      "full_error_bound_squared_excluding_A0": "2263680",
+      "largest_timelike_metric_norm": "-8/9"
+    },
+    {
+      "j": 3,
+      "temporal_nodes": 20,
+      "screen_matrix_readings": 180,
+      "scalar_entries": 540,
+      "admissible_dimension": 224,
+      "newton_inverse_identity": true,
+      "newton_polynomial_and_stirling_maps_equal": true,
+      "direct_tensor_evaluation_times_K_equals_V": true,
+      "complete_temporal_inverse_identity": true,
+      "all_row_sum_formulas_verified": true,
+      "V_inverse_infinity_norm": "8",
+      "K_infinity_norm": "256/3",
+      "B_infinity_norm": "2048/3",
+      "K_spectral_upper_bound_squared": "1310720/9",
+      "B_spectral_lower_bound_squared": "1310720/9",
+      "B_spectral_upper_bound_squared": "83886080/9",
+      "C_spectral_upper_bound_squared": "171704320/27",
+      "full_error_bound_squared_excluding_A0": "10989076480/27",
+      "largest_timelike_metric_norm": "-55/64"
+    },
+    {
+      "j": 4,
+      "temporal_nodes": 35,
+      "screen_matrix_readings": 315,
+      "scalar_entries": 945,
+      "admissible_dimension": 360,
+      "newton_inverse_identity": true,
+      "newton_polynomial_and_stirling_maps_equal": true,
+      "direct_tensor_evaluation_times_K_equals_V": true,
+      "complete_temporal_inverse_identity": true,
+      "all_row_sum_formulas_verified": true,
+      "V_inverse_infinity_norm": "16",
+      "K_infinity_norm": "1250/3",
+      "B_infinity_norm": "20000/3",
+      "K_spectral_upper_bound_squared": "54687500/9",
+      "B_spectral_lower_bound_squared": "109375000/9",
+      "B_spectral_upper_bound_squared": "14000000000/9",
+      "C_spectral_upper_bound_squared": "7164062500/27",
+      "full_error_bound_squared_excluding_A0": "1834000000000/27",
+      "largest_timelike_metric_norm": "-21/25"
+    }
+  ],
+  "bianchi_maps": [
+    {
+      "j": 1,
+      "ambient_H_shape": [
+        4,
+        64
+      ],
+      "H_rows_have_disjoint_column_support": true,
+      "H_spectral_norm_squared": "64",
+      "all_homogeneous_metric_symbols_tested": 200,
+      "symmetrized_bianchi_factor_four_verified": true
+    },
+    {
+      "j": 2,
+      "ambient_H_shape": [
+        10,
+        160
+      ],
+      "H_rows_have_disjoint_column_support": true,
+      "H_spectral_norm_squared": "64",
+      "all_homogeneous_metric_symbols_tested": 350,
+      "symmetrized_bianchi_factor_four_verified": true
+    },
+    {
+      "j": 3,
+      "ambient_H_shape": [
+        20,
+        320
+      ],
+      "H_rows_have_disjoint_column_support": true,
+      "H_spectral_norm_squared": "64",
+      "all_homogeneous_metric_symbols_tested": 560,
+      "symmetrized_bianchi_factor_four_verified": true
+    },
+    {
+      "j": 4,
+      "ambient_H_shape": [
+        35,
+        560
+      ],
+      "H_rows_have_disjoint_column_support": true,
+      "H_spectral_norm_squared": "64",
+      "all_homogeneous_metric_symbols_tested": 840,
+      "symmetrized_bianchi_factor_four_verified": true
+    }
+  ],
+  "algebraic_curvature_and_nine_ray_design": {
+    "algebraic_curvature_basis_dimension": 20,
+    "scalar_free_span_dimension": 19,
+    "G_Frobenius_norm_squared": 24,
+    "scalar_curvature_of_G": 12,
+    "scalar_free_curvature_is_Frobenius_orthogonal_to_G": true,
+    "direct_nine_ray_curvature_contraction_shape": [
+      27,
+      20
+    ],
+    "direct_nine_ray_curvature_contraction_rank": 19,
+    "constant_curvature_direction_annihilated": true,
+    "screen_convention": "s1=(e3 cross n)/|e3 cross n|; s2=n cross s1",
+    "integer_directions_before_division_by_sqrt_two": [
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "A0_smallest_singular_value": "not numerically estimated or certified"
+  },
+  "uniform_recomposition_spectral_bound_squared": "131/3"
+}

@@ -1,0 +1,19 @@
+{
+  "max_QB_residual": 0,
+  "exact_contractions_equal": true,
+  "parent_report_sha256_recorded_not_rechecked": "c9123a44058bc69ae0720338df22f4966e19e24189c925c1639b443b199034d3",
+  "sharp_unit_gap_constants": {
+    "first_derivative": "1/2",
+    "second_derivative": "1/16"
+  },
+  "max_ribbon_theta_difference": 6.306621891383202e-13,
+  "max_ribbon_holonomy_flux_residual": 9.292677064405886e-13,
+  "max_raychaudhuri_residual": 3.624878175401136e-14,
+  "max_jacobi_determinant_residual": 1.1546319456101628e-14,
+  "convergence_rows": 72,
+  "max_relative_error_difference_between_runs": 7.012120397080523e-06,
+  "max_exact_jet_reconstruction_error": 8.766943035698473e-13,
+  "inverse_norm_improvement": 678.3703284260627,
+  "condition_improvement": 418.86882755120115
+}
+{'1000003': {'constraints': (196, 1), 'basis': (224, 1000002), '12_directions': (224, 403467), '38_pairs': (224, 144727)}, '1000033': {'constraints': (196, 1), 'basis': (224, 1000032), '12_directions': (224, 566510), '38_pairs': (224, 177447)}}

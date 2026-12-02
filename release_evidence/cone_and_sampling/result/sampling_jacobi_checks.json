@@ -1,0 +1,144 @@
+{
+  "exact_polar": {
+    "spin_values": [
+      0,
+      2
+    ],
+    "ell_max": 5,
+    "same_m_pairs_checked": 161,
+    "arithmetic": "exact symbolic",
+    "assertion": "polar products have polynomial degree <= ell+ell_prime and normalized inner product delta"
+  },
+  "numerical_gram": [
+    {
+      "j": 0,
+      "L": 2,
+      "nodes": 15,
+      "spin_0": {
+        "complex_columns": 9,
+        "max_abs_gram_defect": 1.3322676295501878e-15,
+        "condition_2": 1.000000000000001
+      },
+      "spin_2": {
+        "complex_columns": 5,
+        "max_abs_gram_defect": 6.661350863680539e-16,
+        "condition_2": 1.0000000000000007
+      }
+    },
+    {
+      "j": 1,
+      "L": 3,
+      "nodes": 28,
+      "spin_0": {
+        "complex_columns": 16,
+        "max_abs_gram_defect": 1.1102230246251565e-15,
+        "condition_2": 1.0000000000000016
+      },
+      "spin_2": {
+        "complex_columns": 12,
+        "max_abs_gram_defect": 8.881784197001252e-16,
+        "condition_2": 1.0000000000000018
+      }
+    },
+    {
+      "j": 2,
+      "L": 4,
+      "nodes": 45,
+      "spin_0": {
+        "complex_columns": 25,
+        "max_abs_gram_defect": 2.1094237467877974e-15,
+        "condition_2": 1.0000000000000022
+      },
+      "spin_2": {
+        "complex_columns": 21,
+        "max_abs_gram_defect": 1.1102230246251565e-15,
+        "condition_2": 1.0000000000000018
+      }
+    },
+    {
+      "j": 3,
+      "L": 5,
+      "nodes": 66,
+      "spin_0": {
+        "complex_columns": 36,
+        "max_abs_gram_defect": 2.1094237467877974e-15,
+        "condition_2": 1.0000000000000029
+      },
+      "spin_2": {
+        "complex_columns": 32,
+        "max_abs_gram_defect": 2.4424906541753444e-15,
+        "condition_2": 1.0000000000000027
+      }
+    },
+    {
+      "j": 4,
+      "L": 6,
+      "nodes": 91,
+      "spin_0": {
+        "complex_columns": 49,
+        "max_abs_gram_defect": 1.7763568394002505e-15,
+        "condition_2": 1.000000000000006
+      },
+      "spin_2": {
+        "complex_columns": 45,
+        "max_abs_gram_defect": 2.220446049250313e-15,
+        "condition_2": 1.0000000000000053
+      }
+    },
+    {
+      "j": 5,
+      "L": 7,
+      "nodes": 120,
+      "spin_0": {
+        "complex_columns": 64,
+        "max_abs_gram_defect": 4.39615424821988e-15,
+        "condition_2": 1.0000000000000075
+      },
+      "spin_2": {
+        "complex_columns": 60,
+        "max_abs_gram_defect": 3.817590534183362e-15,
+        "condition_2": 1.0000000000000067
+      }
+    },
+    {
+      "j": 6,
+      "L": 8,
+      "nodes": 153,
+      "spin_0": {
+        "complex_columns": 81,
+        "max_abs_gram_defect": 1.4432899320127035e-14,
+        "condition_2": 1.0000000000000158
+      },
+      "spin_2": {
+        "complex_columns": 77,
+        "max_abs_gram_defect": 7.105427357601002e-15,
+        "condition_2": 1.0000000000000093
+      }
+    }
+  ],
+  "jacobi": {
+    "j_min": 0,
+    "j_max": 5,
+    "arithmetic": "noncommutative symbolic",
+    "explicit_D3_to_D7": {
+      "3": "-T0",
+      "4": "-2*T1",
+      "5": "T0**2 - 3*T2",
+      "6": "2*T0*T1 + 4*T1*T0 - 4*T3",
+      "7": "3*T0*T2 - T0**3 + 10*T1**2 + 10*T2*T0 - 5*T4"
+    },
+    "ode_coefficients_checked": 7,
+    "noncommuting_order_countercheck": [
+      [
+        "0",
+        "-12"
+      ],
+      [
+        "12",
+        "0"
+      ]
+    ]
+  },
+  "interpretation": "Finite consistency checks only; see uniform_sampling_EN.tex and jacobi_bridge_EN.tex for universal proofs.",
+  "randomness_used": false
+}

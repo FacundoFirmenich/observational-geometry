@@ -1,0 +1,80 @@
+{
+  "claim_id": "REV20261129_transport",
+  "mathematics": {
+    "assertion_tested": "Convergence of documented finite holonomy and derivative stencils on specified exact Schwarzschild and Brinkmann metrics.",
+    "coefficient_domain": "Rational and symbolic exact arithmetic; finite prime fields; IEEE double for designated numerical blocks.",
+    "conventions": "Original frozen signed tetrad, matrix and coordinate conventions; (-+++) metric.",
+    "inputs": [
+      "Archived explicit tensors, metrics and frozen designs; see hashed artifacts."
+    ],
+    "bounds": {
+      "group": "transport",
+      "protocol": "Documented archive commands and original parameter grids."
+    },
+    "non_claims": [
+      "No empirical observations.",
+      "No proof of universal theorems by sampling.",
+      "No new design search or stochastic simulated data."
+    ]
+  },
+  "execution_artifacts": [
+    "verification/run_rechecks.py",
+    "evidence/historical/stage16/ETAPA15.md",
+    "evidence/historical/stage16/INFORME.md",
+    "evidence/historical/stage16/REPRODUCIR.md",
+    "evidence/historical/stage16/design21.npz",
+    "evidence/historical/stage16/parent_transport.py",
+    "evidence/historical/stage16/probe.npz",
+    "evidence/historical/stage16/probe.py",
+    "evidence/historical/stage16/replay_algebra/certificate.json",
+    "evidence/historical/stage16/reproduction.json",
+    "evidence/historical/stage16/run1/analytic_truth.json",
+    "evidence/historical/stage16/run1/certificate.json",
+    "evidence/historical/stage16/run1/convergence.csv",
+    "evidence/historical/stage16/run2/analytic_truth.json",
+    "evidence/historical/stage16/run2/certificate.json",
+    "evidence/historical/stage16/run2/convergence.csv",
+    "evidence/historical/stage16/search21.py",
+    "evidence/historical/stage16/stage16.py",
+    "evidence/historical/stage16/structural.json",
+    "evidence/historical/stage16/structural_checks.py",
+    "evidence/historical/stage17/ETAPA16.md",
+    "evidence/historical/stage17/INFORME.md",
+    "evidence/historical/stage17/REPRODUCIR.md",
+    "evidence/historical/stage17/audit.json",
+    "evidence/historical/stage17/audit.py",
+    "evidence/historical/stage17/certificate.json",
+    "evidence/historical/stage17/conditioning.csv",
+    "evidence/historical/stage17/design.py",
+    "evidence/historical/stage17/matrices.npz",
+    "evidence/historical/stage17/parent_transport.py",
+    "evidence/historical/stage17/run1/jet_convergence.csv",
+    "evidence/historical/stage17/run1/wave.json",
+    "evidence/historical/stage17/run2/jet_convergence.csv",
+    "evidence/historical/stage17/run2/wave.json",
+    "evidence/historical/stage17/wave.py"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.3.5"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.17.0"
+    },
+    {
+      "name": "SymPy",
+      "version": "1.14.0"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

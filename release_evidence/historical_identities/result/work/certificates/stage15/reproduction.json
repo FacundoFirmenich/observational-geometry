@@ -1,0 +1,15 @@
+{
+  "exact_and_deterministic_identical": [
+    "additional_pairs.csv",
+    "analytic_derivative.json",
+    "design.csv",
+    "direction_ranks.csv",
+    "exact_system.json",
+    "redundancy.csv",
+    "redundant_transport.csv",
+    "structural_checks.json"
+  ],
+  "derivative_max_absolute_error_difference": 2.0814124993538165e-07,
+  "commutator_max_absolute_error_difference_h_ge_0_05": 2.7099006916540087e-07,
+  "scope": "two tolerances; own audit, not external replication"
+}

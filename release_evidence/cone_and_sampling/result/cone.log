@@ -1,0 +1,123 @@
+{
+  "schema": "hyperaccess-exact-check-v1",
+  "status": "completed",
+  "checked_at_utc": "2026-12-02T01:55:37.515597+00:00",
+  "command": "python3 verify_cone_einstein.py",
+  "script_sha256": "a1a70c0b2319d741ffad46796b66d85b4b8f36b8897900121f90053ddc51a778",
+  "software": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "arithmetic": "exact symbolic over rational/complex polynomial expressions",
+  "null_parameterization": "all finite real stereographic coordinates a,b",
+  "connection_cancellation_all_vector_components": true,
+  "coordinate_Ricci_exponential_family": true,
+  "coordinate_Ricci_spaceform_family": true,
+  "hessian_basis_checks": [
+    {
+      "j": 0,
+      "all_homogeneous_basis_monomials": 1
+    },
+    {
+      "j": 1,
+      "all_homogeneous_basis_monomials": 4
+    },
+    {
+      "j": 2,
+      "all_homogeneous_basis_monomials": 10
+    },
+    {
+      "j": 3,
+      "all_homogeneous_basis_monomials": 20
+    },
+    {
+      "j": 4,
+      "all_homogeneous_basis_monomials": 35
+    },
+    {
+      "j": 5,
+      "all_homogeneous_basis_monomials": 56
+    },
+    {
+      "j": 6,
+      "all_homogeneous_basis_monomials": 84
+    }
+  ],
+  "conformal_trace_restriction_checks": [
+    {
+      "j": 0,
+      "source_dimension": 10,
+      "exact_trace_rank": 9,
+      "exact_kernel_dimension": 1
+    },
+    {
+      "j": 1,
+      "source_dimension": 20,
+      "exact_trace_rank": 16,
+      "exact_kernel_dimension": 4
+    },
+    {
+      "j": 2,
+      "source_dimension": 35,
+      "exact_trace_rank": 25,
+      "exact_kernel_dimension": 10
+    },
+    {
+      "j": 3,
+      "source_dimension": 56,
+      "exact_trace_rank": 36,
+      "exact_kernel_dimension": 20
+    },
+    {
+      "j": 4,
+      "source_dimension": 84,
+      "exact_trace_rank": 49,
+      "exact_kernel_dimension": 35
+    },
+    {
+      "j": 5,
+      "source_dimension": 120,
+      "exact_trace_rank": 64,
+      "exact_kernel_dimension": 56
+    },
+    {
+      "j": 6,
+      "source_dimension": 165,
+      "exact_trace_rank": 81,
+      "exact_kernel_dimension": 84
+    }
+  ],
+  "spinor_polynomial_checks": [
+    {
+      "j": 0,
+      "complex_basis_dimension": 5,
+      "exact_rank": 5
+    },
+    {
+      "j": 1,
+      "complex_basis_dimension": 12,
+      "exact_rank": 12
+    },
+    {
+      "j": 2,
+      "complex_basis_dimension": 21,
+      "exact_rank": 21
+    },
+    {
+      "j": 3,
+      "complex_basis_dimension": 32,
+      "exact_rank": 32
+    },
+    {
+      "j": 4,
+      "complex_basis_dimension": 45,
+      "exact_rank": 45
+    }
+  ],
+  "non_claims": [
+    "No proof of nonlinear Einstein realization.",
+    "No numerical or observational reconstruction claim.",
+    "Finite basis checks do not replace the universal proofs."
+  ],
+  "elapsed_seconds": 8.293555462999961
+}

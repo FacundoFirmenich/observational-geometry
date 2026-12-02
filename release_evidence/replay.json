@@ -1,0 +1,284 @@
+{
+  "status": "PASS",
+  "selected_tasks": 22,
+  "runs": [
+    {
+      "task": "finite_catalogue",
+      "exit_code": 0,
+      "seconds": 3.31,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_finite_complement.py",
+        "--output-dir",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/finite_catalogue/result"
+      ],
+      "log": "finite_catalogue/stdout.log"
+    },
+    {
+      "task": "finite_stability",
+      "exit_code": 0,
+      "seconds": 2.776,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_finite_stability.py",
+        "--output-file",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/finite_stability/result.json"
+      ],
+      "log": "finite_stability/stdout.log"
+    },
+    {
+      "task": "angular_norms",
+      "exit_code": 0,
+      "seconds": 3.108,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_finite_angular_norms.py",
+        "--output-file",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/angular_norms/result.json"
+      ],
+      "log": "angular_norms/stdout.log"
+    },
+    {
+      "task": "optical_spectrum",
+      "exit_code": 0,
+      "seconds": 24.427,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_optical_spectrum.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/optical_spectrum/result"
+      ],
+      "log": "optical_spectrum/stdout.log"
+    },
+    {
+      "task": "local_revisions",
+      "exit_code": 0,
+      "seconds": 1.968,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_local_revisions.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/local_revisions/result"
+      ],
+      "log": "local_revisions/stdout.log"
+    },
+    {
+      "task": "cone_and_sampling",
+      "exit_code": 0,
+      "seconds": 12.899,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/run_new_checks.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/cone_and_sampling/result"
+      ],
+      "log": "cone_and_sampling/stdout.log"
+    },
+    {
+      "task": "historical_identities",
+      "exit_code": 0,
+      "seconds": 10.388,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/run_rechecks.py",
+        "identities",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/historical_identities/result"
+      ],
+      "log": "historical_identities/stdout.log"
+    },
+    {
+      "task": "historical_certificates",
+      "exit_code": 0,
+      "seconds": 49.489,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/run_rechecks.py",
+        "certificates",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/historical_certificates/result"
+      ],
+      "log": "historical_certificates/stdout.log"
+    },
+    {
+      "task": "historical_transport",
+      "exit_code": 0,
+      "seconds": 26.779,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/run_rechecks.py",
+        "transport",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/historical_transport/result"
+      ],
+      "log": "historical_transport/stdout.log"
+    },
+    {
+      "task": "expansion",
+      "exit_code": 0,
+      "seconds": 8.936,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/replay_expansion.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/expansion/result"
+      ],
+      "log": "expansion/stdout.log"
+    },
+    {
+      "task": "closure",
+      "exit_code": 0,
+      "seconds": 21.311,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/replay_closure.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result"
+      ],
+      "log": "closure/stdout.log"
+    },
+    {
+      "task": "temporal_lattice",
+      "exit_code": 0,
+      "seconds": 32.59,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/research/frontier/temporal/verify_temporal_lattice.py",
+        "--result",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/temporal_lattice/result.json"
+      ],
+      "log": "temporal_lattice/stdout.log"
+    },
+    {
+      "task": "chebyshev",
+      "exit_code": 0,
+      "seconds": 2.391,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/research/frontier/root/current/verify_chebyshev_acquisition.py",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/chebyshev/result"
+      ],
+      "log": "chebyshev/stdout.log"
+    },
+    {
+      "task": "three_ray_module",
+      "exit_code": 0,
+      "seconds": 0.692,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/research/frontier/acquisition/verify_three_ray_certificate.py",
+        "/mnt/data/observational_geometry_supplement/research/frontier/acquisition/three_ray_groebner_certificate.json",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/three_ray_module/result.json"
+      ],
+      "log": "three_ray_module/stdout.log"
+    },
+    {
+      "task": "plane_wave",
+      "exit_code": 0,
+      "seconds": 1.039,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/plane_wave/work/verify_plane_wave.py"
+      ],
+      "log": "plane_wave/stdout.log"
+    },
+    {
+      "task": "granular_optics",
+      "exit_code": 0,
+      "seconds": 4.19,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_granular_optics.py",
+        "--source-root",
+        "/mnt/data/observational_geometry_supplement",
+        "--output-dir",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/granular_optics/result"
+      ],
+      "log": "granular_optics/stdout.log"
+    },
+    {
+      "task": "local_geometry",
+      "exit_code": 0,
+      "seconds": 2.378,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_local_geometry.py",
+        "--output-dir",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/local_geometry/result"
+      ],
+      "log": "local_geometry/stdout.log"
+    },
+    {
+      "task": "robust_catalogue",
+      "exit_code": 0,
+      "seconds": 16.935,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/verify_robust_ray_catalogue.py",
+        "--output-dir",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/robust_catalogue/result"
+      ],
+      "log": "robust_catalogue/stdout.log"
+    },
+    {
+      "task": "robust_independent",
+      "exit_code": 0,
+      "seconds": 4.796,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/verification/audit_robust_minors_portable.py",
+        "--source-root",
+        "/mnt/data/observational_geometry_supplement",
+        "--certificate",
+        "/mnt/data/observational_geometry_supplement/verification/robust_ray_catalogue_certificate.json",
+        "--output-dir",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/robust_independent/result"
+      ],
+      "log": "robust_independent/stdout.log"
+    },
+    {
+      "task": "conformal_parameter",
+      "exit_code": 0,
+      "seconds": 9.541,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/validation/adversarial/norms/check_conformal_parameter.py",
+        "--source-root",
+        "/mnt/data/observational_geometry_supplement",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/conformal_parameter/result.json"
+      ],
+      "log": "conformal_parameter/stdout.log"
+    },
+    {
+      "task": "independent_norms",
+      "exit_code": 0,
+      "seconds": 8.118,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/validation/adversarial/norms/check_norms_independent.py",
+        "--source-root",
+        "/mnt/data/observational_geometry_supplement",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/independent_norms/result.json"
+      ],
+      "log": "independent_norms/stdout.log"
+    },
+    {
+      "task": "independent_regressions",
+      "exit_code": 0,
+      "seconds": 2.938,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/observational_geometry_supplement/validation/adversarial/regressions/independent_regressions.py",
+        "--source-root",
+        "/mnt/data/observational_geometry_supplement",
+        "--output",
+        "/mnt/data/observational_geometry_supplement/runs/full_001/independent_regressions/result.json"
+      ],
+      "log": "independent_regressions/stdout.log"
+    }
+  ],
+  "seconds": 65.066,
+  "python": "3.13.5",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "scope": "Finite algebraic certificates, symbolic identities and declared numerical checks; no general proof or Lean certification implied."
+}

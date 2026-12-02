@@ -1,0 +1,43 @@
+{
+  "script": "verify_geometry_optics_cp04.py",
+  "script_sha256": "fda4b5fbcb4079b1640ad254f3f7866771af557c0e1e5d275dedb829ee555078",
+  "sympy_version": "1.14.0",
+  "check_count": 22,
+  "groups": {
+    "geometry_and_optics": {
+      "checks": {
+        "a2": true,
+        "a3": true,
+        "a4": true,
+        "a5": true,
+        "a6": true,
+        "curvature_dimension_20": true,
+        "one_frame_rank14": true,
+        "two_frames_rank19": true,
+        "first_four_rank18": true,
+        "five_rank20": true,
+        "annihilator_exact": true
+      },
+      "all_pass": true,
+      "scope": "Exact symbolic coefficients for arbitrary symmetric T derivatives through order four; finite exact rank at beta=1/2, while the all-beta result is analytic."
+    },
+    "redshift_channels": {
+      "checks": {
+        "w_A": true,
+        "R_A_full": true,
+        "T_A": true,
+        "T14": true,
+        "T26": true,
+        "A_ode": true,
+        "B_ode": true,
+        "wronskian": true,
+        "Delta": true,
+        "J_det": true,
+        "J_norm": true
+      },
+      "all_pass": true,
+      "scope": "Exact rational symbolic identities in the specified inherited profile; no empirical data."
+    }
+  },
+  "all_pass": true
+}

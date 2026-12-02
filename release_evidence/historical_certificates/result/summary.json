@@ -1,0 +1,394 @@
+{
+  "group": "certificates",
+  "status": "completed",
+  "runs": [
+    {
+      "name": "stage17_audit",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "audit.py"
+      ],
+      "cwd_relative_to_output": "work/stage17",
+      "exit_code": 0,
+      "runtime_seconds": 1.9472573180000836,
+      "outputs": [
+        {
+          "path": "stage17_audit__audit.json",
+          "sha256": "22e0b13b29227833ffec704a82f9e846c8f9d2871e6ec32ab23eee85e7c40e6e"
+        }
+      ]
+    },
+    {
+      "name": "stage19_exact",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "compute.py",
+        "revised"
+      ],
+      "cwd_relative_to_output": "work/stage19",
+      "exit_code": 0,
+      "runtime_seconds": 2.8299915630000214,
+      "outputs": [
+        {
+          "path": "stage19_exact__summary.json",
+          "sha256": "9197c8d603215b3c7f240333894a5877b32d51374ce89a20c75c9c044710cca6"
+        }
+      ]
+    },
+    {
+      "name": "stage19_analytical_metrics",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "physical.py",
+        "revised"
+      ],
+      "cwd_relative_to_output": "work/stage19",
+      "exit_code": 0,
+      "runtime_seconds": 1.7688775760000226,
+      "outputs": [
+        {
+          "path": "stage19_analytical_metrics__physical_summary.json",
+          "sha256": "d6bac59d796437481eb0f8820a0a1b100b240df24351572c8f3b8d742872e4f8"
+        },
+        {
+          "path": "stage19_analytical_metrics__physical_checks.csv",
+          "sha256": "8ac1168a453dcae84152efa227ce2106925071a50b4c050635bf9d64b262b240"
+        }
+      ]
+    },
+    {
+      "name": "stage20",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "CERTIFY_STAGE20.py"
+      ],
+      "cwd_relative_to_output": "work/stage20",
+      "exit_code": 0,
+      "runtime_seconds": 35.04271681900002,
+      "outputs": [
+        {
+          "path": "stage20__certificate_replay.json",
+          "sha256": "c0b045cdc0cbc42197823f25d20750c239ffeeb4bcf0758c945ccb1754f7147c"
+        }
+      ]
+    },
+    {
+      "name": "stage21",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "CERTIFY_STAGE21.py"
+      ],
+      "cwd_relative_to_output": "work/stage21",
+      "exit_code": 0,
+      "runtime_seconds": 2.669277491999992,
+      "outputs": [
+        {
+          "path": "stage21__certificate.json",
+          "sha256": "b744a45f188138f0be17009d00f87e20dfceaf3808c021b88994898f36874d1e"
+        }
+      ]
+    },
+    {
+      "name": "stage21_angular",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "angular.py"
+      ],
+      "cwd_relative_to_output": "work/stage21",
+      "exit_code": 0,
+      "runtime_seconds": 0.9819323929998518,
+      "outputs": [
+        {
+          "path": "stage21_angular__angular.json",
+          "sha256": "3e3f2b0468337c8f11d8bfec130161c88b7ea687e3d1f90945bf21ab9ee17c13"
+        }
+      ]
+    },
+    {
+      "name": "stage21_flrw",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "flrw.py"
+      ],
+      "cwd_relative_to_output": "work/stage21",
+      "exit_code": 0,
+      "runtime_seconds": 3.346269617999951,
+      "outputs": [
+        {
+          "path": "stage21_flrw__flrw.json",
+          "sha256": "09425184786d1a8fda45efb5dd058391d320bced6ba57b03e568e0ebad643a32"
+        }
+      ]
+    }
+  ],
+  "input_copy_hashes": [
+    {
+      "source": "evidence/heredado/historical/stage17/audit.json",
+      "sha256": "586ea352ac2033f0feaaa886990ed970a011e943994fff793187eeed847e8cbb",
+      "bytes": 52696
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/audit.py",
+      "sha256": "da47aa7366ebe23527d53d44562252fd1f4a95daf14b3ff11dba086940f5b504",
+      "bytes": 3749
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/certificate.json",
+      "sha256": "6e6acd1d9aafaab1c392f938f5c2bd739c591314cd03bd0e9433c86f6ac81254",
+      "bytes": 67987
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/conditioning.csv",
+      "sha256": "38b91188222b9bd69c66c2b935808df1dc252543259ce3bf40f46a5a36e609f4",
+      "bytes": 1688
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/design.py",
+      "sha256": "daad37f674fb70a44f284a90067cef6b186bd84e34b4ec885fac88904221ac91",
+      "bytes": 5852
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/matrices.npz",
+      "sha256": "092ae99792371238c29b0a7ba5feba78551b5b233337676e69ee7a4892c8d078",
+      "bytes": 47683
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/parent_sha256.txt",
+      "sha256": "314626e8f9410209638c96cfba050471e1a27e9321ce1e7e6069f89445e06601",
+      "bytes": 3068
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/parent_transport.py",
+      "sha256": "e8091e1ba0957b26938a29f1f5d007f967668e0458f41a0e46befa1a25081d29",
+      "bytes": 12869
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run1/jet_convergence.csv",
+      "sha256": "3bfe43ffd33ca70c2bb5223c3e8527a8ca849a3a0a38af9416269e7e4303b0a8",
+      "bytes": 4819
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run1/wave.json",
+      "sha256": "a0c52622ec757ac3b64ecc25e5c1d269604e7a50c11d5dd2de068c3880078be4",
+      "bytes": 2932
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run2/jet_convergence.csv",
+      "sha256": "8644286765d1689098534112ec3ec3d7c255132822dfbe8d98685e400e0628b5",
+      "bytes": 4813
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/run2/wave.json",
+      "sha256": "4fad807d5d6db84bc6fa12aa127c776c4bc4f03f3fd8b945636337be39fddada",
+      "bytes": 2932
+    },
+    {
+      "source": "evidence/heredado/historical/stage17/wave.py",
+      "sha256": "b93724aaaf65e62eacc7a40b80150f804fc3d106f28cc39123d6dcc3316fbb98",
+      "bytes": 7090
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/compute.py",
+      "sha256": "40723ab7d09c1a3e7229471499c4094492a76f97a9ec1fae5ba000fa6c392b09",
+      "bytes": 5957
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/environment.txt",
+      "sha256": "e8d2ee8b43c23d503ee2cc0d39eb184e2fca157902dc20ffe3d25cbe6f2f625e",
+      "bytes": 150
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/parent_zip_sha256.txt",
+      "sha256": "5107bb51e580f59886c680db9b0c01d8b8738f8188ed76e4a2c6e4ab2bdb5667",
+      "bytes": 135
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/physical.py",
+      "sha256": "7e101f6a8fb421af3c82aa30bc5b4b482e3a38fd9dba31d0162e717d263ed3df",
+      "bytes": 7003
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/cubo_exact_gram.txt",
+      "sha256": "5b6e6a62af12548a2c985b6032b298bbe1ca2614ba50bad2905a48317ba82c1e",
+      "bytes": 662
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/direct_matrix_9.txt",
+      "sha256": "fb412459b54e0c81f172a1f6fc009427ebf5ba9138fefd9576e3ab6d26305c37",
+      "bytes": 2233
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/five_weyl_subsets.csv",
+      "sha256": "e047e7ab85e0e4b3e111a5838866d402cc8ccaea5e56c6a4390073b8cec2fb90",
+      "bytes": 24169
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/nine_subsets.csv",
+      "sha256": "da23d0dab8837f2e639cc59e4b49c719972a4add74e02f43feadedac5a3ac39b",
+      "bytes": 14406
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/physical_checks.csv",
+      "sha256": "8ac1168a453dcae84152efa227ce2106925071a50b4c050635bf9d64b262b240",
+      "bytes": 1094
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/physical_summary.json",
+      "sha256": "d6bac59d796437481eb0f8820a0a1b100b240df24351572c8f3b8d742872e4f8",
+      "bytes": 434
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/scalar_kernel.txt",
+      "sha256": "cc9201b1361f0e898dd702ebe90df1068db88755e5c96db8d16f26c901c2ebd1",
+      "bytes": 74
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/replay/summary.json",
+      "sha256": "9197c8d603215b3c7f240333894a5877b32d51374ce89a20c75c9c044710cca6",
+      "bytes": 4845
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/cubo_exact_gram.txt",
+      "sha256": "5b6e6a62af12548a2c985b6032b298bbe1ca2614ba50bad2905a48317ba82c1e",
+      "bytes": 662
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/direct_matrix_9.txt",
+      "sha256": "fb412459b54e0c81f172a1f6fc009427ebf5ba9138fefd9576e3ab6d26305c37",
+      "bytes": 2233
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/five_weyl_subsets.csv",
+      "sha256": "e047e7ab85e0e4b3e111a5838866d402cc8ccaea5e56c6a4390073b8cec2fb90",
+      "bytes": 24169
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/nine_subsets.csv",
+      "sha256": "da23d0dab8837f2e639cc59e4b49c719972a4add74e02f43feadedac5a3ac39b",
+      "bytes": 14406
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/physical_checks.csv",
+      "sha256": "8ac1168a453dcae84152efa227ce2106925071a50b4c050635bf9d64b262b240",
+      "bytes": 1094
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/physical_summary.json",
+      "sha256": "d6bac59d796437481eb0f8820a0a1b100b240df24351572c8f3b8d742872e4f8",
+      "bytes": 434
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/scalar_kernel.txt",
+      "sha256": "cc9201b1361f0e898dd702ebe90df1068db88755e5c96db8d16f26c901c2ebd1",
+      "bytes": 74
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run1/summary.json",
+      "sha256": "9197c8d603215b3c7f240333894a5877b32d51374ce89a20c75c9c044710cca6",
+      "bytes": 4845
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/cubo_exact_gram.txt",
+      "sha256": "5b6e6a62af12548a2c985b6032b298bbe1ca2614ba50bad2905a48317ba82c1e",
+      "bytes": 662
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/direct_matrix_9.txt",
+      "sha256": "fb412459b54e0c81f172a1f6fc009427ebf5ba9138fefd9576e3ab6d26305c37",
+      "bytes": 2233
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/five_weyl_subsets.csv",
+      "sha256": "e047e7ab85e0e4b3e111a5838866d402cc8ccaea5e56c6a4390073b8cec2fb90",
+      "bytes": 24169
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/nine_subsets.csv",
+      "sha256": "da23d0dab8837f2e639cc59e4b49c719972a4add74e02f43feadedac5a3ac39b",
+      "bytes": 14406
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/physical_checks.csv",
+      "sha256": "8ac1168a453dcae84152efa227ce2106925071a50b4c050635bf9d64b262b240",
+      "bytes": 1094
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/physical_summary.json",
+      "sha256": "d6bac59d796437481eb0f8820a0a1b100b240df24351572c8f3b8d742872e4f8",
+      "bytes": 434
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/scalar_kernel.txt",
+      "sha256": "cc9201b1361f0e898dd702ebe90df1068db88755e5c96db8d16f26c901c2ebd1",
+      "bytes": 74
+    },
+    {
+      "source": "evidence/heredado/historical/stage19/run2/summary.json",
+      "sha256": "9197c8d603215b3c7f240333894a5877b32d51374ce89a20c75c9c044710cca6",
+      "bytes": 4845
+    },
+    {
+      "source": "evidence/heredado/historical/stage20/CERTIFY_STAGE20.py",
+      "sha256": "6ec3f05eb0f245ca9583d50745245caffc68344503013798ea6684987eec5895",
+      "bytes": 7200
+    },
+    {
+      "source": "evidence/heredado/historical/stage20/certificate_replay.json",
+      "sha256": "c0b045cdc0cbc42197823f25d20750c239ffeeb4bcf0758c945ccb1754f7147c",
+      "bytes": 1220
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/CERTIFY_STAGE21.py",
+      "sha256": "ed2437640e16400dabcb5391c0b7fa2ee54f4077c542e3ff8b697d051c036145",
+      "bytes": 5157
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/angular.json",
+      "sha256": "3e3f2b0468337c8f11d8bfec130161c88b7ea687e3d1f90945bf21ab9ee17c13",
+      "bytes": 1148
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/angular.py",
+      "sha256": "266cec8f69861e49163d98e3627d0b0a47bb87f519951385e07709cab4bf61a4",
+      "bytes": 3461
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/angular_exploratory.py",
+      "sha256": "2df628b8cbaf12892bb1cde9eb5de47efaf1c3c7283f514cec5e0621957bf23b",
+      "bytes": 3388
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/certificate.json",
+      "sha256": "b744a45f188138f0be17009d00f87e20dfceaf3808c021b88994898f36874d1e",
+      "bytes": 42813
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/certify.py",
+      "sha256": "994c84a4bb5b5c709a7536255471497a52188e3a5339a8a2df4a855870f3ffa7",
+      "bytes": 6858
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/flrw.json",
+      "sha256": "09425184786d1a8fda45efb5dd058391d320bced6ba57b03e568e0ebad643a32",
+      "bytes": 1235
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/flrw.py",
+      "sha256": "d1e04557e43b2d5fc06fa1d010cf0d3a1e94803d1144fecc06b2854c79d8d0d6",
+      "bytes": 5621
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/matrices.npz",
+      "sha256": "c92dedaaa677ce275befa6a39e1576e19faff5f9ef5abd2dbe29a721f7eea832",
+      "bytes": 249581
+    },
+    {
+      "source": "evidence/heredado/historical/stage21/parent_sha256.txt",
+      "sha256": "947d7639b6aeb90812216d2cab3ecfde05a21c046c972ddff947625cbd606e18",
+      "bytes": 114
+    }
+  ],
+  "packaged_inputs_unchanged": true,
+  "adaptation": "Paths, fresh-output protection, input hashes and portable log paths only; archived mathematical scripts are copied and executed unchanged.",
+  "interpretation": "Reproduced finite mathematical assertions and analytic-metric benchmarks; not empirical observations or universal proofs."
+}

@@ -1,0 +1,71 @@
+{
+  "claim_id": "REV20261129_EXTENSIONS",
+  "mathematics": {
+    "assertion_tested": "Exact cone connection cancellation, conformal Ricci and polynomial jet restrictions; spinor polynomial injectivity in finite degrees; Gauss-Legendre scalar/spin Grams and ordered Jacobi recurrence.",
+    "coefficient_domain": "Symbolic exact rationals and complex polynomials; IEEE double for the complete numerical Grams.",
+    "conventions": "Signature (-+++); scalar/spin2 sky modes; vertex D0=0,D1=I.",
+    "inputs": [
+      "Declared harmonic basis elements and homogeneous coordinate monomials."
+    ],
+    "bounds": {
+      "conformal_j": [
+        0,
+        6
+      ],
+      "spinor_j": [
+        0,
+        4
+      ],
+      "polar_ell_max": 5,
+      "Gram_L": [
+        2,
+        8
+      ],
+      "Jacobi_j": [
+        0,
+        5
+      ]
+    },
+    "non_claims": [
+      "No nonlinear Einstein existence theorem.",
+      "No empirical observations or stochastic noise data.",
+      "Finite checks do not prove universal statements."
+    ]
+  },
+  "execution_artifacts": [
+    "verification/run_new_checks.py",
+    "research/cone/verify_cone_einstein.py",
+    "research/sampling/verify_sampling_jacobi.py",
+    "research/cone/einstein_EN.tex",
+    "research/cone/einstein_ES.tex",
+    "research/cone/full_cone_EN.tex",
+    "research/cone/full_cone_ES.tex",
+    "research/sampling/jacobi_bridge_EN.tex",
+    "research/sampling/jacobi_bridge_ES.tex",
+    "research/sampling/uniform_sampling_EN.tex",
+    "research/sampling/uniform_sampling_ES.tex"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.3.5"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.17.0"
+    },
+    {
+      "name": "SymPy",
+      "version": "1.14.0"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

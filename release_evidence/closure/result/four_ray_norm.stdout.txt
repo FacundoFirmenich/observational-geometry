@@ -1,0 +1,37 @@
+{
+  "norms": {
+    "domain": "Ordered derivative slots and all 256 curvature entries, positive tetrad Frobenius.",
+    "codomain": "Ordered derivative slots and four full symmetric screen matrices, Frobenius with off-diagonal weight 2."
+  },
+  "order": 3,
+  "four_rays": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "dimension": 224,
+  "output_dimension": 240,
+  "tau_3_approx": 0.0005888842814549161,
+  "sigma_max_3_approx": 1.34382799127063,
+  "condition_3_approx": 2281.9899148106415,
+  "algebraic_screen_operator_norm_approx": 1.3715465118895656,
+  "uniform_upper_condition_bound_approx": 2329.059469036904,
+  "basis_orthogonality_residual": 1.383014317758015e-14,
+  "domain_constraint_residual": 3.947469025170795e-15,
+  "exact_positivity_source": "verify_block_acquisition.py, full column rank at order 3 over F1000003.",
+  "status": "Numerical approximation, exact positivity independently certified",
+  "script_sha256": "f1d56c2ff4374828bdb7356949670f5676fb6c136bc338cab9494c904031c5aa"
+}

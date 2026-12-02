@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "orders": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "output_file": "/mnt/data/observational_geometry_supplement/runs/full_001/finite_stability/result.json"
+}

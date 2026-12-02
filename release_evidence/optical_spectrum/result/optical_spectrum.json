@@ -1,0 +1,667 @@
+{
+  "status": "PASS",
+  "orders": [
+    {
+      "j": 0,
+      "dimension": 20,
+      "rank": 19,
+      "nullity": 1,
+      "trace_rank": 9,
+      "shear_rank": 10,
+      "basis_origin": "Exact rational nullspace generated in this execution.",
+      "exact_modular_ranks": {
+        "1000003": {
+          "constraint_rank": 1,
+          "basis_rank": 20
+        },
+        "1000033": {
+          "constraint_rank": 1,
+          "basis_rank": 20
+        }
+      },
+      "exact_bianchi_residual_zero": true,
+      "exact_normal_radial_residual_zero": true,
+      "exact_normal_curvature_inverse_identity": true,
+      "normal_identity_factor_for_twice_curvature": -6,
+      "quadrature_nodes": 15,
+      "comparison_quadrature_nodes": 28,
+      "domain_orthogonality_defect_2norm": 2.4726720851568236e-16,
+      "quadrature_gram_defect_2norm": 2.7917857848829223e-16,
+      "quadrature_spectrum_defect_max": 2.220446049250313e-16,
+      "rank_threshold": 1.631687946612622e-13,
+      "largest_returned_zero_singular_value": 9.739864125505278e-17,
+      "sigma_min_positive": 0.258198889747161,
+      "sigma_max": 0.8164965809277259,
+      "condition_on_kernel_orthogonal_complement": 3.1622776601683804,
+      "pseudoinverse_norm": 3.872983346207419,
+      "nonzero_singular_values_descending": [
+        0.8164965809277259,
+        0.5773502691896256,
+        0.5773502691896256,
+        0.5773502691896256,
+        0.31622776601683805,
+        0.316227766016838,
+        0.316227766016838,
+        0.316227766016838,
+        0.31622776601683794,
+        0.3162277660168379,
+        0.3162277660168379,
+        0.3162277660168379,
+        0.31622776601683783,
+        0.31622776601683783,
+        0.2581988897471614,
+        0.25819888974716115,
+        0.2581988897471611,
+        0.2581988897471611,
+        0.258198889747161
+      ],
+      "exact_spectrum_certificate": {
+        "whole_spectrum_certified_over_QQ": true,
+        "squared_singular_values_with_multiplicities": [
+          {
+            "squared_singular_value": "0",
+            "multiplicity": 1,
+            "exact_pencil_rank_over_QQ": 19
+          },
+          {
+            "squared_singular_value": "2/3",
+            "multiplicity": 1,
+            "exact_pencil_rank_over_QQ": 19
+          },
+          {
+            "squared_singular_value": "1/3",
+            "multiplicity": 3,
+            "exact_pencil_rank_over_QQ": 17
+          },
+          {
+            "squared_singular_value": "1/10",
+            "multiplicity": 10,
+            "exact_pencil_rank_over_QQ": 10
+          },
+          {
+            "squared_singular_value": "1/15",
+            "multiplicity": 5,
+            "exact_pencil_rank_over_QQ": 15
+          }
+        ],
+        "moment_matrix_common_denominator": 15,
+        "optical_gram_common_denominator": 60,
+        "exact_moment_gram_vs_quadrature_defect_2norm": 1.7875356432243496e-16,
+        "proof_scope": "The domain Gram is positive definite because B has full rank and all tetrad norm weights are positive. The exact pencil eigenspace dimensions sum to N_j, exhausting the whole generalized spectrum including zero."
+      },
+      "integer_arithmetic_bounds": {
+        "bianchi_times_basis": 21,
+        "normal_contraction_times_basis": 42,
+        "normal_radial_constraint": 200,
+        "normal_curvature_inverse": 400,
+        "normal_curvature_expected": 6,
+        "tensor_moment_kronecker": 75,
+        "moment_times_normal_basis": 15000,
+        "exact_optical_gram_numerator": 12000,
+        "integer_tetrad_weights": 8,
+        "exact_tetrad_gram": 168,
+        "pencil_0": 104,
+        "pencil_2/3": 2232,
+        "pencil_1/3": 1272,
+        "pencil_1/10": 2000,
+        "pencil_1/15": 2520
+      },
+      "int64_max": 9223372036854775807
+    },
+    {
+      "j": 1,
+      "dimension": 60,
+      "rank": 40,
+      "nullity": 20,
+      "trace_rank": 16,
+      "shear_rank": 24,
+      "basis_origin": "Exact rational nullspace generated in this execution.",
+      "exact_modular_ranks": {
+        "1000003": {
+          "constraint_rank": 24,
+          "basis_rank": 60
+        },
+        "1000033": {
+          "constraint_rank": 24,
+          "basis_rank": 60
+        }
+      },
+      "exact_bianchi_residual_zero": true,
+      "exact_normal_radial_residual_zero": true,
+      "exact_normal_curvature_inverse_identity": true,
+      "normal_identity_factor_for_twice_curvature": -12,
+      "quadrature_nodes": 28,
+      "comparison_quadrature_nodes": 45,
+      "domain_orthogonality_defect_2norm": 9.330645892457123e-16,
+      "quadrature_gram_defect_2norm": 8.440603174644413e-16,
+      "quadrature_spectrum_defect_max": 3.3306690738754696e-16,
+      "rank_threshold": 3.730349362740526e-13,
+      "largest_returned_zero_singular_value": 1.3746719236739177e-16,
+      "sigma_min_positive": 0.1543033499620918,
+      "sigma_max": 1.0,
+      "condition_on_kernel_orthogonal_complement": 6.480740698407865,
+      "pseudoinverse_norm": 6.480740698407865,
+      "nonzero_singular_values_descending": [
+        1.0,
+        0.7745966692414835,
+        0.7745966692414834,
+        0.774596669241483,
+        0.44721359549995804,
+        0.447213595499958,
+        0.447213595499958,
+        0.44721359549995787,
+        0.44721359549995787,
+        0.40824829046386324,
+        0.4082482904638631,
+        0.4082482904638631,
+        0.408248290463863,
+        0.408248290463863,
+        0.4082482904638629,
+        0.4082482904638629,
+        0.4082482904638629,
+        0.4082482904638629,
+        0.40824829046386274,
+        0.1690308509457034,
+        0.16903085094570333,
+        0.16903085094570333,
+        0.16903085094570328,
+        0.16903085094570328,
+        0.16903085094570328,
+        0.16903085094570328,
+        0.15430334996209194,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.1543033499620919,
+        0.15430334996209188,
+        0.15430334996209186,
+        0.15430334996209186,
+        0.15430334996209186,
+        0.15430334996209186,
+        0.1543033499620918
+      ],
+      "exact_spectrum_certificate": {
+        "whole_spectrum_certified_over_QQ": true,
+        "squared_singular_values_with_multiplicities": [
+          {
+            "squared_singular_value": "0",
+            "multiplicity": 20,
+            "exact_pencil_rank_over_QQ": 40
+          },
+          {
+            "squared_singular_value": "1",
+            "multiplicity": 1,
+            "exact_pencil_rank_over_QQ": 59
+          },
+          {
+            "squared_singular_value": "3/5",
+            "multiplicity": 3,
+            "exact_pencil_rank_over_QQ": 57
+          },
+          {
+            "squared_singular_value": "1/5",
+            "multiplicity": 5,
+            "exact_pencil_rank_over_QQ": 55
+          },
+          {
+            "squared_singular_value": "1/6",
+            "multiplicity": 10,
+            "exact_pencil_rank_over_QQ": 50
+          },
+          {
+            "squared_singular_value": "1/35",
+            "multiplicity": 7,
+            "exact_pencil_rank_over_QQ": 53
+          },
+          {
+            "squared_singular_value": "1/42",
+            "multiplicity": 14,
+            "exact_pencil_rank_over_QQ": 46
+          }
+        ],
+        "moment_matrix_common_denominator": 105,
+        "optical_gram_common_denominator": 420,
+        "exact_moment_gram_vs_quadrature_defect_2norm": 5.125281102222948e-16,
+        "proof_scope": "The domain Gram is positive definite because B has full rank and all tetrad norm weights are positive. The exact pencil eigenspace dimensions sum to N_j, exhausting the whole generalized spectrum including zero."
+      },
+      "integer_arithmetic_bounds": {
+        "bianchi_times_basis": 84,
+        "normal_contraction_times_basis": 168,
+        "normal_radial_constraint": 1200,
+        "normal_curvature_inverse": 7200,
+        "normal_curvature_expected": 12,
+        "tensor_moment_kronecker": 525,
+        "moment_times_normal_basis": 630000,
+        "exact_optical_gram_numerator": 756000,
+        "integer_tetrad_weights": 8,
+        "exact_tetrad_gram": 672,
+        "pencil_0": 1528,
+        "pencil_1": 14968,
+        "pencil_3/5": 47960,
+        "pencil_1/5": 21080,
+        "pencil_1/6": 22608,
+        "pencil_1/35": 66920,
+        "pencil_1/42": 77616
+      },
+      "int64_max": 9223372036854775807
+    },
+    {
+      "j": 2,
+      "dimension": 126,
+      "rank": 67,
+      "nullity": 59,
+      "trace_rank": 25,
+      "shear_rank": 42,
+      "basis_origin": "Frozen integer basis B_2; provenance in optical_spectrum_inputs_manifest.json.",
+      "exact_modular_ranks": {
+        "1000003": {
+          "constraint_rank": 84,
+          "basis_rank": 126
+        },
+        "1000033": {
+          "constraint_rank": 84,
+          "basis_rank": 126
+        }
+      },
+      "exact_bianchi_residual_zero": true,
+      "exact_normal_radial_residual_zero": true,
+      "exact_normal_curvature_inverse_identity": true,
+      "normal_identity_factor_for_twice_curvature": -40,
+      "quadrature_nodes": 45,
+      "comparison_quadrature_nodes": 66,
+      "domain_orthogonality_defect_2norm": 7.958942711899716e-16,
+      "quadrature_gram_defect_2norm": 1.062649781293301e-15,
+      "quadrature_spectrum_defect_max": 5.551115123125783e-16,
+      "rank_threshold": 7.583400292125676e-13,
+      "largest_returned_zero_singular_value": 1.9984682690280272e-16,
+      "sigma_min_positive": 0.08908708063747472,
+      "sigma_max": 1.264911064067352,
+      "condition_on_kernel_orthogonal_complement": 14.198591479439093,
+      "pseudoinverse_norm": 11.224972160321833,
+      "nonzero_singular_values_descending": [
+        1.264911064067352,
+        1.0327955589886448,
+        1.0327955589886444,
+        1.0327955589886442,
+        0.6761234037828137,
+        0.6761234037828133,
+        0.6761234037828133,
+        0.6761234037828132,
+        0.6761234037828131,
+        0.5345224838248492,
+        0.534522483824849,
+        0.5345224838248489,
+        0.5345224838248489,
+        0.5345224838248489,
+        0.5345224838248489,
+        0.5345224838248488,
+        0.5345224838248487,
+        0.5345224838248485,
+        0.5345224838248483,
+        0.3380617018914068,
+        0.3380617018914067,
+        0.3380617018914066,
+        0.33806170189140655,
+        0.33806170189140655,
+        0.3380617018914065,
+        0.33806170189140644,
+        0.2672612419124246,
+        0.26726124191242456,
+        0.26726124191242445,
+        0.2672612419124244,
+        0.2672612419124244,
+        0.2672612419124244,
+        0.2672612419124244,
+        0.2672612419124244,
+        0.26726124191242434,
+        0.26726124191242423,
+        0.26726124191242423,
+        0.26726124191242423,
+        0.26726124191242423,
+        0.2672612419124242,
+        0.11268723396380229,
+        0.11268723396380224,
+        0.11268723396380223,
+        0.11268723396380222,
+        0.1126872339638022,
+        0.11268723396380219,
+        0.11268723396380219,
+        0.11268723396380217,
+        0.11268723396380212,
+        0.08908708063747486,
+        0.08908708063747484,
+        0.08908708063747484,
+        0.08908708063747482,
+        0.08908708063747481,
+        0.08908708063747481,
+        0.08908708063747481,
+        0.08908708063747481,
+        0.0890870806374748,
+        0.0890870806374748,
+        0.0890870806374748,
+        0.0890870806374748,
+        0.08908708063747478,
+        0.08908708063747478,
+        0.08908708063747475,
+        0.08908708063747475,
+        0.08908708063747474,
+        0.08908708063747472
+      ],
+      "exact_spectrum_certificate": {
+        "whole_spectrum_certified_over_QQ": true,
+        "squared_singular_values_with_multiplicities": [
+          {
+            "squared_singular_value": "0",
+            "multiplicity": 59,
+            "exact_pencil_rank_over_QQ": 67
+          },
+          {
+            "squared_singular_value": "8/5",
+            "multiplicity": 1,
+            "exact_pencil_rank_over_QQ": 125
+          },
+          {
+            "squared_singular_value": "16/15",
+            "multiplicity": 3,
+            "exact_pencil_rank_over_QQ": 123
+          },
+          {
+            "squared_singular_value": "16/35",
+            "multiplicity": 5,
+            "exact_pencil_rank_over_QQ": 121
+          },
+          {
+            "squared_singular_value": "2/7",
+            "multiplicity": 10,
+            "exact_pencil_rank_over_QQ": 116
+          },
+          {
+            "squared_singular_value": "4/35",
+            "multiplicity": 7,
+            "exact_pencil_rank_over_QQ": 119
+          },
+          {
+            "squared_singular_value": "1/14",
+            "multiplicity": 14,
+            "exact_pencil_rank_over_QQ": 112
+          },
+          {
+            "squared_singular_value": "4/315",
+            "multiplicity": 9,
+            "exact_pencil_rank_over_QQ": 117
+          },
+          {
+            "squared_singular_value": "1/126",
+            "multiplicity": 18,
+            "exact_pencil_rank_over_QQ": 108
+          }
+        ],
+        "moment_matrix_common_denominator": 945,
+        "optical_gram_common_denominator": 3780,
+        "exact_moment_gram_vs_quadrature_defect_2norm": 8.0979967656024e-16,
+        "proof_scope": "The domain Gram is positive definite because B has full rank and all tetrad norm weights are positive. The exact pencil eigenspace dimensions sum to N_j, exhausting the whole generalized spectrum including zero."
+      },
+      "integer_arithmetic_bounds": {
+        "bianchi_times_basis": 420,
+        "normal_contraction_times_basis": 1680,
+        "normal_radial_constraint": 4200,
+        "normal_curvature_inverse": 100800,
+        "normal_curvature_expected": 80,
+        "tensor_moment_kronecker": 4725,
+        "moment_times_normal_basis": 19845000,
+        "exact_optical_gram_numerator": 66679200,
+        "integer_tetrad_weights": 32,
+        "exact_tetrad_gram": 6720,
+        "pencil_0": 105408,
+        "pencil_8/5": 2946240,
+        "pencil_16/15": 6419520,
+        "pencil_16/35": 8527680,
+        "pencil_2/7": 1342656,
+        "pencil_4/35": 4898880,
+        "pencil_1/14": 1778112,
+        "pencil_4/315": 34413120,
+        "pencil_1/126": 13583808
+      },
+      "int64_max": 9223372036854775807
+    },
+    {
+      "j": 3,
+      "dimension": 224,
+      "rank": 100,
+      "nullity": 124,
+      "trace_rank": 36,
+      "shear_rank": 64,
+      "basis_origin": "Frozen integer basis B_3; provenance in optical_spectrum_inputs_manifest.json.",
+      "exact_modular_ranks": {
+        "1000003": {
+          "constraint_rank": 196,
+          "basis_rank": 224
+        },
+        "1000033": {
+          "constraint_rank": 196,
+          "basis_rank": 224
+        }
+      },
+      "exact_bianchi_residual_zero": true,
+      "exact_normal_radial_residual_zero": true,
+      "exact_normal_curvature_inverse_identity": true,
+      "normal_identity_factor_for_twice_curvature": -180,
+      "quadrature_nodes": 66,
+      "comparison_quadrature_nodes": 91,
+      "domain_orthogonality_defect_2norm": 7.665647240743168e-16,
+      "quadrature_gram_defect_2norm": 1.9976076972347086e-15,
+      "quadrature_spectrum_defect_max": 4.440892098500626e-16,
+      "rank_threshold": 1.6244360001832326e-12,
+      "largest_returned_zero_singular_value": 6.181462688191528e-16,
+      "sigma_min_positive": 0.05504818825631796,
+      "sigma_max": 1.632993161855452,
+      "condition_on_kernel_orthogonal_complement": 29.66479394838269,
+      "pseudoinverse_norm": 18.165902124584974,
+      "nonzero_singular_values_descending": [
+        1.632993161855452,
+        1.380131118684709,
+        1.3801311186847087,
+        1.380131118684708,
+        0.9759000729485339,
+        0.9759000729485334,
+        0.9759000729485332,
+        0.9759000729485329,
+        0.9759000729485328,
+        0.7071067811865482,
+        0.707106781186548,
+        0.7071067811865477,
+        0.7071067811865477,
+        0.7071067811865477,
+        0.7071067811865477,
+        0.7071067811865476,
+        0.7071067811865475,
+        0.707106781186547,
+        0.707106781186547,
+        0.5634361698190113,
+        0.563436169819011,
+        0.5634361698190109,
+        0.5634361698190108,
+        0.5634361698190107,
+        0.5634361698190107,
+        0.5634361698190102,
+        0.4082482904638634,
+        0.4082482904638633,
+        0.4082482904638633,
+        0.40824829046386324,
+        0.40824829046386313,
+        0.40824829046386313,
+        0.4082482904638631,
+        0.4082482904638631,
+        0.4082482904638631,
+        0.408248290463863,
+        0.4082482904638629,
+        0.4082482904638629,
+        0.4082482904638629,
+        0.4082482904638628,
+        0.2519763153394851,
+        0.251976315339485,
+        0.2519763153394849,
+        0.2519763153394849,
+        0.25197631533948484,
+        0.2519763153394848,
+        0.2519763153394848,
+        0.2519763153394848,
+        0.2519763153394847,
+        0.1825741858350555,
+        0.1825741858350555,
+        0.1825741858350555,
+        0.1825741858350555,
+        0.18257418583505547,
+        0.18257418583505539,
+        0.18257418583505539,
+        0.18257418583505539,
+        0.18257418583505536,
+        0.18257418583505536,
+        0.18257418583505536,
+        0.18257418583505536,
+        0.18257418583505536,
+        0.18257418583505536,
+        0.1825741858350553,
+        0.1825741858350553,
+        0.1825741858350553,
+        0.18257418583505527,
+        0.0759737176397587,
+        0.07597371763975869,
+        0.07597371763975866,
+        0.07597371763975866,
+        0.07597371763975865,
+        0.07597371763975865,
+        0.07597371763975862,
+        0.07597371763975862,
+        0.07597371763975859,
+        0.07597371763975858,
+        0.07597371763975855,
+        0.0550481882563181,
+        0.05504818825631808,
+        0.05504818825631807,
+        0.05504818825631806,
+        0.05504818825631806,
+        0.055048188256318055,
+        0.055048188256318055,
+        0.05504818825631804,
+        0.05504818825631804,
+        0.055048188256318034,
+        0.055048188256318034,
+        0.055048188256318034,
+        0.05504818825631802,
+        0.05504818825631802,
+        0.05504818825631801,
+        0.05504818825631801,
+        0.05504818825631801,
+        0.055048188256318006,
+        0.055048188256318006,
+        0.055048188256317986,
+        0.055048188256317965,
+        0.05504818825631796
+      ],
+      "exact_spectrum_certificate": {
+        "whole_spectrum_certified_over_QQ": true,
+        "squared_singular_values_with_multiplicities": [
+          {
+            "squared_singular_value": "0",
+            "multiplicity": 124,
+            "exact_pencil_rank_over_QQ": 100
+          },
+          {
+            "squared_singular_value": "8/3",
+            "multiplicity": 1,
+            "exact_pencil_rank_over_QQ": 223
+          },
+          {
+            "squared_singular_value": "40/21",
+            "multiplicity": 3,
+            "exact_pencil_rank_over_QQ": 221
+          },
+          {
+            "squared_singular_value": "20/21",
+            "multiplicity": 5,
+            "exact_pencil_rank_over_QQ": 219
+          },
+          {
+            "squared_singular_value": "1/2",
+            "multiplicity": 10,
+            "exact_pencil_rank_over_QQ": 214
+          },
+          {
+            "squared_singular_value": "20/63",
+            "multiplicity": 7,
+            "exact_pencil_rank_over_QQ": 217
+          },
+          {
+            "squared_singular_value": "1/6",
+            "multiplicity": 14,
+            "exact_pencil_rank_over_QQ": 210
+          },
+          {
+            "squared_singular_value": "4/63",
+            "multiplicity": 9,
+            "exact_pencil_rank_over_QQ": 215
+          },
+          {
+            "squared_singular_value": "1/30",
+            "multiplicity": 18,
+            "exact_pencil_rank_over_QQ": 206
+          },
+          {
+            "squared_singular_value": "4/693",
+            "multiplicity": 11,
+            "exact_pencil_rank_over_QQ": 213
+          },
+          {
+            "squared_singular_value": "1/330",
+            "multiplicity": 22,
+            "exact_pencil_rank_over_QQ": 202
+          }
+        ],
+        "moment_matrix_common_denominator": 10395,
+        "optical_gram_common_denominator": 41580,
+        "exact_moment_gram_vs_quadrature_defect_2norm": 1.373152507019164e-15,
+        "proof_scope": "The domain Gram is positive definite because B has full rank and all tetrad norm weights are positive. The exact pencil eigenspace dimensions sum to N_j, exhausting the whole generalized spectrum including zero."
+      },
+      "integer_arithmetic_bounds": {
+        "bianchi_times_basis": 840,
+        "normal_contraction_times_basis": 10080,
+        "normal_radial_constraint": 23520,
+        "normal_curvature_inverse": 2822400,
+        "normal_curvature_expected": 360,
+        "tensor_moment_kronecker": 51975,
+        "moment_times_normal_basis": 1222452000,
+        "exact_optical_gram_numerator": 5802572160,
+        "integer_tetrad_weights": 96,
+        "exact_tetrad_gram": 40320,
+        "pencil_0": 2862432,
+        "pencil_8/3": 120354336,
+        "pencil_40/21": 618946272,
+        "pencil_20/21": 339528672,
+        "pencil_1/2": 19695744,
+        "pencil_20/63": 459750816,
+        "pencil_1/6": 31145472,
+        "pencil_4/63": 236216736,
+        "pencil_1/30": 99843840,
+        "pencil_4/693": 2039548896,
+        "pencil_1/330": 958573440
+      },
+      "int64_max": 9223372036854775807
+    }
+  ],
+  "input_sha256": "caad46c60654de0865c7cb3edeecdd6cf5b5267a952e3b43ddc635d1f0827710",
+  "script_sha256": "6f630bd0440adc5f82ef388561159d2647dcf4fa85f66b37d133c56863e62d96",
+  "software": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "domain_norm": "Sum of squares of all ordered tetrad components D_{a1...aj;abcd}. In sorted derivative/bivector coordinates this is 4*sum_I multiplicity(I)*sum_{p<=q}(2-delta_pq)*C[I,p,q]^2.",
+  "range_norm": "Normalised spherical mean of r^2+|Upsilon|^2, Upsilon=(J11-J22)/2+i*J12; normalized k=(1,n) and oriented orthonormal spatial screens.",
+  "interpretation": "Nonzero singular spectrum of the longitudinal optical map itself, not of sky-image sampling alone. The inverse reconstructs only the orthogonal projection onto the complement of the kernel in the stated positive tetrad norm.",
+  "numerics": "IEEE-double quadrature and singular-value calculations provide cross-checks. Separately, exact rational spherical moments and exact pencil ranks over QQ certify all squared singular values and their multiplicities for j=0,...,3.",
+  "randomness": false
+}

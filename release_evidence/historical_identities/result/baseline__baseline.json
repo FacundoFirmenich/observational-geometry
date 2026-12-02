@@ -1,0 +1,2073 @@
+{
+  "status": "passed",
+  "checks_count": 479,
+  "checks": [
+    {
+      "name": "equilateral_spherical_excess_t2_t4_t6",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "tail_coefficient_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "tail_coefficient_4",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "tail_coefficient_6",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "UMI_equiareality",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_derivative_coefficients_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_1",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_1",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_1",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_2",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_2",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_3_1",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_3",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_3",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_4_1",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_4",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_4",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_4",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_4",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_4",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_5_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_5_2",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_5",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_5",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_5",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_5",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_5",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_6_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_6_2",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_6",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_6",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_6",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_6",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_6",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_7_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_7_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_7_3",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_7",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_7",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_7",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_7",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_7",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_8_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_8_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_8_3",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_8",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_8",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_8",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_8",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_8",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_9_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_9_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_9_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_9_4",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_9",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_9",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_9",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_9",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_9",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_10_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_10_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_10_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_10_4",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_10",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_10",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_10",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_10",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_10",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_11_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_11_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_11_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_11_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_11_5",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_11",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_11",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_11",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_11",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_11",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_12_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_12_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_12_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_12_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_12_5",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_12",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_12",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_12",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_12",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_12",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_13_6",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_13",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_13",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_13",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_13",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_13",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_13",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_14_6",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_14",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_14",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_14",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_14",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_14",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_14",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_15_7",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_15",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_15",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_15",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_15",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_15",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_15",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_16_7",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_16",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_16",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_16",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_16",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_16",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_16",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_17_8",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_17",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_17",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_17",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_17",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_17",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_17",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_18_8",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_18",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_18",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_18",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_18",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_18",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_18",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_19_9",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_19",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_19",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_19",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_19",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_19",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_19",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_20_9",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_20",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_20",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_20",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_20",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_20",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_20",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_21_10",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_21",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_21",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_21",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_21",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_21",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_21",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_22_10",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_22",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_22",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_22",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_22",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_22",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_22",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_23_11",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_23",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_23",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_23",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_23",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_23",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_23",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_24_11",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_24",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_24",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_24",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_24",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_24",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_24",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_25_12",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_25",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_25",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_25",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_25",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_25",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_25",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_26_12",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_26",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_26",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_26",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_26",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_26",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_26",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_27_13",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_27",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_27",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_27",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_27",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_27",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_27",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_28_13",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_28",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_28",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_28",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_28",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_28",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_28",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_13",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_29_14",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_29",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_29",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_29",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_29",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_29",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_29",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_13",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_30_14",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_30",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_30",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_30",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_30",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_30",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_30",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_13",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_14",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_31_15",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_31",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_31",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_31",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_31",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_31",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_31",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_1",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_2",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_3",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_4",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_5",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_6",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_7",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_8",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_9",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_10",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_11",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_12",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_13",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_14",
+      "passed": true
+    },
+    {
+      "name": "odd_denominator_32_15",
+      "passed": true
+    },
+    {
+      "name": "Legendre_derivative_coefficients_32",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "Legendre_integral_multiplier_32",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonzero_at_one_half_32",
+      "passed": true
+    },
+    {
+      "name": "nonzero_at_sqrt_three_half_32",
+      "passed": true
+    },
+    {
+      "name": "complement_parity_32",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "hemisphere_kernel_32",
+      "passed": true
+    },
+    {
+      "name": "product_scalar_curvature",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_0_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_0_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_0_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_0_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_1_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_1_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_1_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_1_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_2_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_2_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_2_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_2_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_3_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_3_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_3_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "product_Einstein_3_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "magnetic_invariant",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_0_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_0_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_0_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_0_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_1_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_1_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_1_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_1_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_2_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_2_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_2_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_2_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_3_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_3_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_3_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "common_action_Einstein_3_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonlinear_Maxwell_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonlinear_Maxwell_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonlinear_Maxwell_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "nonlinear_Maxwell_3",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "independent_metric_variation_0",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "independent_metric_variation_1",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "independent_metric_variation_2",
+      "passed": true,
+      "residual": "0"
+    },
+    {
+      "name": "independent_metric_variation_3",
+      "passed": true,
+      "residual": "0"
+    }
+  ],
+  "elapsed_seconds": 2.341637,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "source_sha256": {
+    "verification/verify_paper.py": "555f069b38d18b8485f761d1fe1ebe26d96c4ff1c077ba7c5385b29cb4caba10"
+  },
+  "scope": "Finite exact symbolic identities. Analytic theorems require the written proofs. No observations, random inputs, or synthetic measurements.",
+  "magnetic_branch_hypothesis": "K>0; the square root is replaced by K only under this hypothesis."
+}

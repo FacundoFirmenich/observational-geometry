@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "claim_id": "CLOSURE-FOUR-RAY-D3-INDEPENDENT",
+  "repository": {
+    "commit": "unversioned-authorized-workspace",
+    "dirty": true
+  },
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/root/independent_four_ray_check.py",
+    "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/root/normal_metric_check"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.13.5"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.3.5"
+      }
+    ],
+    "hardware": "x86_64, 5 logical CPUs exposed; single-process NumPy modular elimination"
+  },
+  "mathematics": {
+    "assertion_tested": "The 576 by 560 stacked normal-metric and four-ray observation matrix has full column rank at j=3.",
+    "coefficient_domain": "Integer matrix reduced over F_65521",
+    "conventions": "Signature -+++; g_ab(X)X^b=eta_ab X^b; 2R linearized Hessian formula; symmetric metric entries include both off-diagonal positions.",
+    "inputs": [
+      "script-defined monomial bases and four integer chart pairs"
+    ],
+    "bounds": {
+      "jet_order": 3,
+      "metric_degree": 5
+    },
+    "non_claims": [
+      "No sampled inference to all orders.",
+      "No claim of a singular-value bound from modular rank."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T01:55:57.886893+00:00",
+    "runtime_seconds": 0.9924822109999241,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "runs/full_001/closure/result/work/root/normal_metric_check/result.json",
+      "sha256": "7f80d02899323cb4d812eb065385f39691ade801abdafdde7d06a11126edc690",
+      "kind": "result"
+    },
+    {
+      "path": "runs/full_001/closure/result/work/root/normal_metric_check/normal_metric_matrices.npz",
+      "sha256": "fbcf2bf26a42530388f4b36c1cacb17d6f36c15b809598a57983c5fb753fc50e",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    "Null and screen identities exact over integers",
+    "Normal constraint dimension agrees with N_3=224",
+    "Recorded square minor independently re-eliminated"
+  ],
+  "result": "implementation and finite assertion verified in the stated range",
+  "residual_risks": [
+    "The all-order reduction and interpretation require the separate mathematical proof."
+  ],
+  "input_artifacts": [
+    {
+      "path": "runs/full_001/closure/result/work/root/independent_four_ray_check.py",
+      "sha256": "a0e60700275c4cebe065e2ccef4769bbd5e5521b04a8609fd19f690064283845",
+      "sha256_after": "a0e60700275c4cebe065e2ccef4769bbd5e5521b04a8609fd19f690064283845"
+    }
+  ],
+  "declared_results": [
+    "runs/full_001/closure/result/work/root/normal_metric_check/result.json",
+    "runs/full_001/closure/result/work/root/normal_metric_check/normal_metric_matrices.npz"
+  ],
+  "manifest_note": "Path/kind metadata normalized by replay_closure; inputs and results unchanged."
+}

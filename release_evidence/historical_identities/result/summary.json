@@ -1,0 +1,236 @@
+{
+  "group": "identities",
+  "status": "completed",
+  "runs": [
+    {
+      "name": "baseline",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "verification/verify_paper.py",
+        "baseline.json"
+      ],
+      "cwd_relative_to_output": "work",
+      "exit_code": 0,
+      "runtime_seconds": 3.861531287000048,
+      "outputs": [
+        {
+          "path": "baseline__baseline.json",
+          "sha256": "abe9b8485eb1079384d24c506aa551659265f2aa3151f73e504ace8b7e924722"
+        }
+      ]
+    },
+    {
+      "name": "geometry_optics",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "verification/verify_geometry_optics_cp04.py"
+      ],
+      "cwd_relative_to_output": "work",
+      "exit_code": 0,
+      "runtime_seconds": 1.3468088729999863,
+      "outputs": [
+        {
+          "path": "geometry_optics__geometry_optics_cp04_results.json",
+          "sha256": "3a28afc5c74edb958d1b7e8a55ceeee303c94a5debc19fe1ff7ed542bf91e1e4"
+        }
+      ]
+    },
+    {
+      "name": "additions",
+      "argv": [
+        "/opt/pyvenv/bin/python",
+        "verification/verify_cqg_additions.py",
+        "additions.json"
+      ],
+      "cwd_relative_to_output": "work",
+      "exit_code": 0,
+      "runtime_seconds": 4.245782730999963,
+      "outputs": [
+        {
+          "path": "additions__additions.json",
+          "sha256": "b4c17a8326ff7a2d87262cf8ec30f49a1ecbdc15562f6edabd559577616ff117"
+        }
+      ]
+    }
+  ],
+  "input_copy_hashes": [
+    {
+      "source": "evidence/heredado/verification/verify_cqg_additions.py",
+      "sha256": "f2ec658570879644f67c21088d1340fc5ca3dbf9484117f0146c16534b5c2dd7",
+      "bytes": 5974
+    },
+    {
+      "source": "evidence/heredado/verification/verify_geometry_optics_cp04.py",
+      "sha256": "fda4b5fbcb4079b1640ad254f3f7866771af557c0e1e5d275dedb829ee555078",
+      "bytes": 7185
+    },
+    {
+      "source": "evidence/heredado/verification/verify_paper.py",
+      "sha256": "555f069b38d18b8485f761d1fe1ebe26d96c4ff1c077ba7c5385b29cb4caba10",
+      "bytes": 5474
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/design_probe.py",
+      "sha256": "ae5ee937ef5ce01d6762deb682576dec7cf2dd66be38a9165e2ef850b1d441eb",
+      "bytes": 3201
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/parent_sha256.txt",
+      "sha256": "80d7e6136ca6b91398fdba64f3010b5fb9c339b0c28f12f19f230fa830f17aaa",
+      "bytes": 1144
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/redundancy.py",
+      "sha256": "69605f6fdebd2f110d312b540011c9ca296e686076907a4570369e93259d4b1f",
+      "bytes": 3673
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/reproduction.json",
+      "sha256": "eafb5310e2a8e38e738435ed9d8777025312d951dc83ee0585a89f291d4d70ee",
+      "bytes": 477
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/additional_pairs.csv",
+      "sha256": "3b88943e96da11616f02162168a99befcf9dcd081477c5252985b21c60f03c34",
+      "bytes": 395
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/analytic_derivative.json",
+      "sha256": "97ae0900c2f1ffda0c95d42a3bc02dd8e87561a2a5f5a81869a8f0dcc413ad9f",
+      "bytes": 2843
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/derivative_convergence.csv",
+      "sha256": "7a718fa20827f37b4115486a347f7f7c8f29090c4c73476b2ba21a0924c396ce",
+      "bytes": 2171
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/design.csv",
+      "sha256": "d52e4992adc86abc57be5a8de37f674b15098c9b45de328cb6f0aa46c374020b",
+      "bytes": 506
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/design_search.json",
+      "sha256": "38f8f52cd735465e4ccb91c819f1d7541cdf29331ad4fe02b7afdbf7961ede34",
+      "bytes": 2673
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/direction_ranks.csv",
+      "sha256": "ae7de09bb21151f82c941cd2f1729750db247e38c89318ec1ae855cbb3eeceee",
+      "bytes": 78
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/exact_system.json",
+      "sha256": "c22839e2200e6b141b159119d9cbc0ecf3e3d90816a671439978fc40d764632b",
+      "bytes": 194892
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/graph.json",
+      "sha256": "6c6c03c36a363c52d9558e10c71301f22f65c76a0eeb6466b89376e0ef60695b",
+      "bytes": 218
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/noncommuting_loops.csv",
+      "sha256": "4e5338585ac765e6789422ebde747ec2153e90cf555ce481498682f07f8fc309",
+      "bytes": 673
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/redundancy.csv",
+      "sha256": "e386cb69bcdf973700f1be890986adea25cd75d7df6f5ac84c224de017eed081",
+      "bytes": 630
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/redundant_transport.csv",
+      "sha256": "ab60f0e12cde43464651ab188ed45b766a66cfb769d299aa391db8d8fc0b1951",
+      "bytes": 904
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/structural_checks.json",
+      "sha256": "3b805a11971be74709a2c8886f266e63e5218a29fd991f2751ad826c21b40e25",
+      "bytes": 958
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run1/summary.json",
+      "sha256": "3b80e1181aa1294bbb24c45df8130cba046013e0b7c92d775c68f4d92c049146",
+      "bytes": 2176
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/additional_pairs.csv",
+      "sha256": "3b88943e96da11616f02162168a99befcf9dcd081477c5252985b21c60f03c34",
+      "bytes": 395
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/analytic_derivative.json",
+      "sha256": "97ae0900c2f1ffda0c95d42a3bc02dd8e87561a2a5f5a81869a8f0dcc413ad9f",
+      "bytes": 2843
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/derivative_convergence.csv",
+      "sha256": "ba076c817de74f64315ae3658d656a308ef0ef8bafb3d9eb3356d8467d47f08b",
+      "bytes": 2172
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/design.csv",
+      "sha256": "d52e4992adc86abc57be5a8de37f674b15098c9b45de328cb6f0aa46c374020b",
+      "bytes": 506
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/design_search.json",
+      "sha256": "bb337691dd65468d43140bb4036f36bda218fc2a05db7b5f78bd79c65f35e543",
+      "bytes": 2673
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/direction_ranks.csv",
+      "sha256": "ae7de09bb21151f82c941cd2f1729750db247e38c89318ec1ae855cbb3eeceee",
+      "bytes": 78
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/exact_system.json",
+      "sha256": "c22839e2200e6b141b159119d9cbc0ecf3e3d90816a671439978fc40d764632b",
+      "bytes": 194892
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/graph.json",
+      "sha256": "0807eee3fb2668fb726f7570e4766e8462a44ee882acd3dcacb77475f237b7bc",
+      "bytes": 218
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/noncommuting_loops.csv",
+      "sha256": "72d3d83f50489e74c72a2a46c787c3f6876da41772c174363b3e9b813f623a65",
+      "bytes": 675
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/redundancy.csv",
+      "sha256": "e386cb69bcdf973700f1be890986adea25cd75d7df6f5ac84c224de017eed081",
+      "bytes": 630
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/redundant_transport.csv",
+      "sha256": "ab60f0e12cde43464651ab188ed45b766a66cfb769d299aa391db8d8fc0b1951",
+      "bytes": 904
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/structural_checks.json",
+      "sha256": "3b805a11971be74709a2c8886f266e63e5218a29fd991f2751ad826c21b40e25",
+      "bytes": 958
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/run2/summary.json",
+      "sha256": "2aa571590bbb75060b7ac9d33142eb5dd0218371033fbe449c686c52748c1662",
+      "bytes": 2180
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/structural_checks.py",
+      "sha256": "cb9a3a91db283272b6e623857ad1ff0d61a12b67a787527edd14455ac7e02225",
+      "bytes": 2248
+    },
+    {
+      "source": "evidence/heredado/historical/stage15/verify_network.py",
+      "sha256": "e8091e1ba0957b26938a29f1f5d007f967668e0458f41a0e46befa1a25081d29",
+      "bytes": 12869
+    }
+  ],
+  "packaged_inputs_unchanged": true,
+  "adaptation": "Paths, fresh-output protection, input hashes and portable log paths only; archived mathematical scripts are copied and executed unchanged.",
+  "interpretation": "Reproduced finite mathematical assertions and analytic-metric benchmarks; not empirical observations or universal proofs."
+}

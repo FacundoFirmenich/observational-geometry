@@ -1,0 +1,82 @@
+{
+  "assertion_tested": "Exact Jacobi m=1 trigonometric coefficient identity; exact multipliers at degrees 1,7,13,19,25,31 agree with an independent Legendre recurrence; degrees 61,121,301,601,1201 have the predicted sign and leading ratio within 0.02 of one, with 80/120-digit relative agreement better than 1e-70.",
+  "interpretation": "Finite arithmetic and numerical consistency checks passed. The all-degree bounds, limiting coefficient and minimax rates are supplied by the analytic proof, not by these checks.",
+  "libraries": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "normalization": "Lambda_l=2*pi*sin(theta)^2*P_l'(cos(theta)); theta=pi/6",
+  "exact_coefficient_identity_residual": "0",
+  "exact_benchmarks": [
+    {
+      "degree": 1,
+      "lambda_over_pi_exact": "1/2",
+      "relative_error_recurrence_vs_exact": "1.71887428042e-90"
+    },
+    {
+      "degree": 7,
+      "lambda_over_pi_exact": "-539/2048",
+      "relative_error_recurrence_vs_exact": "9.49975922094e-90"
+    },
+    {
+      "degree": 13,
+      "lambda_over_pi_exact": "1663935/8388608",
+      "relative_error_recurrence_vs_exact": "2.40272911372e-89"
+    },
+    {
+      "degree": 19,
+      "lambda_over_pi_exact": "-5687030885/34359738368",
+      "relative_error_recurrence_vs_exact": "5.5701603968e-89"
+    },
+    {
+      "degree": 25,
+      "lambda_over_pi_exact": "20393032777975/140737488355328",
+      "relative_error_recurrence_vs_exact": "1.05683085103e-88"
+    },
+    {
+      "degree": 31,
+      "lambda_over_pi_exact": "-18799111441215747/144115188075855872",
+      "relative_error_recurrence_vs_exact": "1.15747965321e-88"
+    }
+  ],
+  "asymptotic_checks": [
+    {
+      "degree": 61,
+      "normalized_leading_ratio": "0.99564557292218367866130639486439735",
+      "relative_error_leading_asymptotic": "0.00435442707781632134",
+      "precision_agreement_80_vs_120_digits": "4.30270169542e-78",
+      "two_term_remainder_times_degree_squared": "0.0682860739580532480050317236913"
+    },
+    {
+      "degree": 121,
+      "normalized_leading_ratio": "0.99786796049135927101354845282602171",
+      "relative_error_leading_asymptotic": "0.00213203950864072899",
+      "precision_agreement_80_vs_120_digits": "1.34306323359e-77",
+      "two_term_remainder_times_degree_squared": "0.0745805991198049072903186797503"
+    },
+    {
+      "degree": 301,
+      "normalized_leading_ratio": "0.99915870527975570662915856883116601",
+      "relative_error_leading_asymptotic": "0.000841294720244293371",
+      "precision_agreement_80_vs_120_digits": "6.75847091286e-77",
+      "two_term_remainder_times_degree_squared": "0.0785085370781156654708661737823"
+    },
+    {
+      "degree": 601,
+      "normalized_leading_ratio": "0.99958132902438744540197908768212459",
+      "relative_error_leading_asymptotic": "0.000418670975612554598",
+      "precision_agreement_80_vs_120_digits": "3.00936325982e-76",
+      "two_term_remainder_times_degree_squared": "0.0798429570980205392884771408619"
+    },
+    {
+      "degree": 1201,
+      "normalized_leading_ratio": "0.99979116384802962131924453428872234",
+      "relative_error_leading_asymptotic": "0.000208836151970378681",
+      "precision_agreement_80_vs_120_digits": "1.18529029644e-75",
+      "two_term_remainder_times_degree_squared": "0.0805148585100198831809650584145"
+    }
+  ],
+  "leading_constant": "2.302485092879599099078991156000845936592",
+  "randomness_used": false
+}

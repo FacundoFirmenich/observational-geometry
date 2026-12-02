@@ -1,0 +1,10 @@
+{"fixed_ray_order": 0, "remaining_dimension": 8}
+{"fixed_ray_order": 1, "remaining_dimension": 12}
+{"fixed_ray_order": 2, "remaining_dimension": 6}
+{"fixed_ray_order": 3, "remaining_dimension": 0}
+{"minimum_screen_order": 1, "screens": 7, "ambient_rank": 84}
+{"minimum_screen_order": 2, "screens": 20, "ambient_rank": 210}
+{"minimum_screen_order": 3, "screens": 42, "ambient_rank": 420}
+{"minimum_screen_order": 4, "screens": 74, "ambient_rank": 735}
+{"minimum_screen_order": 5, "screens": 119, "ambient_rank": 1176}
+{"status": "PASS", "elapsed_seconds": 16.15123789100005}

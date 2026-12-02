@@ -1,0 +1,26 @@
+Symbolic identities checked.
+Direct contractions and counted ordered norms match supplied matrices exactly.
+{
+  "domain_dimension": 224,
+  "domain_rank_exact": 196,
+  "output_dimension": 240,
+  "tau_3_svd": 0.0005888842814549375,
+  "sigma_max_3_svd": 1.3438279912706317,
+  "smallest_5_singular_values": [
+    0.007908456149857896,
+    0.006707123193092763,
+    0.002471309693271058,
+    0.0016357179430732645,
+    0.0005888842814549375
+  ],
+  "basis_orthogonality_residual": 3.580755090887065e-15,
+  "construction": "Exact rational Bianchi kernel, direct ordered component contractions, exact norm multiplicities, weighted QR, SVD.",
+  "supplied_matrices_match_exact_direct_construction": true
+}
+{
+  "status": "PASS",
+  "tau_3_svd": 0.0005888842814549375,
+  "sqrt_rayleigh_80dps_diagnostic": "0.0005888842814548632151661852459784734176993252848176508911264404875282089",
+  "residue": 774190,
+  "elapsed_seconds": 1.6045088550001765
+}

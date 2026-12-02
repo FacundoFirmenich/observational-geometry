@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "runs": [
+    {
+      "name": "cone",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_cone_einstein.py"
+      ],
+      "exit_code": 0,
+      "runtime_seconds": 9.840684269999997
+    },
+    {
+      "name": "sampling",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "verify_sampling_jacobi.py",
+        "--output",
+        "sampling_jacobi_checks.json"
+      ],
+      "exit_code": 0,
+      "runtime_seconds": 2.195111591
+    }
+  ],
+  "input_copy_hashes": [
+    {
+      "source": "research/cone/verify_cone_einstein.py",
+      "sha256": "a1a70c0b2319d741ffad46796b66d85b4b8f36b8897900121f90053ddc51a778",
+      "bytes": 6606
+    },
+    {
+      "source": "research/sampling/verify_sampling_jacobi.py",
+      "sha256": "af5fc2ca12489c81ca63a7e433877cde70a4af46d595773f9950e12f64398165",
+      "bytes": 6684
+    }
+  ],
+  "packaged_inputs_unchanged": true,
+  "adaptation": "Paths, explicit fresh output and execution provenance; the two mathematical scripts are copied and executed unchanged.",
+  "scope": "Deterministic symbolic and harmonic-basis consistency checks. Universal statements rest on the written proofs."
+}

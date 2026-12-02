@@ -1,0 +1,249 @@
+{
+  "primary_source_root": "/mnt/data/observational_geometry_supplement",
+  "proof_review_is_separate_from_finite_checks": true,
+  "arithmetic": "Exact rational arithmetic except explicitly labelled float64 norm displays.",
+  "randomness_used": false,
+  "manuscript_modified": false,
+  "proof_sources": "Reserved in the private manuscript; finite mathematical check only.",
+  "temporal": [
+    {
+      "j": 1,
+      "rho": "1/2",
+      "dimension": 4,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "4",
+      "B_infinity": "8",
+      "row_sums": [
+        "1",
+        "8"
+      ],
+      "S_squared": "193",
+      "norms_display_only_float64": {
+        "B_2": 8.046919090294141,
+        "weighted_B_2": 8.046919090294141
+      },
+      "all_derivative_weights_equal_one": true
+    },
+    {
+      "j": 1,
+      "rho": "1",
+      "dimension": 4,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "2",
+      "B_infinity": "4",
+      "row_sums": [
+        "1",
+        "4"
+      ],
+      "S_squared": "49",
+      "norms_display_only_float64": {
+        "B_2": 4.094063485209915,
+        "weighted_B_2": 4.094063485209915
+      },
+      "all_derivative_weights_equal_one": true
+    },
+    {
+      "j": 2,
+      "rho": "1/2",
+      "dimension": 10,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "18",
+      "B_infinity": "72",
+      "row_sums": [
+        "1",
+        "12",
+        "72"
+      ],
+      "S_squared": "47521",
+      "norms_display_only_float64": {
+        "B_2": 70.373383763886,
+        "weighted_B_2": 86.75716813716649
+      },
+      "all_derivative_weights_equal_one": false
+    },
+    {
+      "j": 2,
+      "rho": "1",
+      "dimension": 10,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "9/2",
+      "B_infinity": "18",
+      "row_sums": [
+        "1",
+        "6",
+        "18"
+      ],
+      "S_squared": "3133",
+      "norms_display_only_float64": {
+        "B_2": 18.090407058983992,
+        "weighted_B_2": 22.46582120190885
+      },
+      "all_derivative_weights_equal_one": false
+    },
+    {
+      "j": 3,
+      "rho": "1/2",
+      "dimension": 20,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "256/3",
+      "B_infinity": "2048/3",
+      "row_sums": [
+        "1",
+        "160/9",
+        "128",
+        "2048/3"
+      ],
+      "S_squared": "117253129/9",
+      "norms_display_only_float64": {
+        "B_2": 646.5324933048317,
+        "weighted_B_2": 1089.5516855984738
+      },
+      "all_derivative_weights_equal_one": false
+    },
+    {
+      "j": 3,
+      "rho": "1",
+      "dimension": 20,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "32/3",
+      "B_infinity": "256/3",
+      "row_sums": [
+        "1",
+        "80/9",
+        "32",
+        "256/3"
+      ],
+      "S_squared": "2024713/9",
+      "norms_display_only_float64": {
+        "B_2": 83.87693432014042,
+        "weighted_B_2": 143.84410002908433
+      },
+      "all_derivative_weights_equal_one": false
+    },
+    {
+      "j": 4,
+      "rho": "1/2",
+      "dimension": 35,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "1250/3",
+      "B_infinity": "20000/3",
+      "row_sums": [
+        "1",
+        "80/3",
+        "2000/9",
+        "4000/3",
+        "20000/3"
+      ],
+      "S_squared": "3794675201",
+      "norms_display_only_float64": {
+        "B_2": 6127.892186856462,
+        "weighted_B_2": 15050.446148720264
+      },
+      "all_derivative_weights_equal_one": false
+    },
+    {
+      "j": 4,
+      "rho": "1",
+      "dimension": 35,
+      "direct_evaluation_inverse_and_newton_conversion_exact": true,
+      "row_sums_and_signs_all_entries_exact": true,
+      "K_infinity": "625/24",
+      "B_infinity": "1250/3",
+      "row_sums": [
+        "1",
+        "40/3",
+        "500/9",
+        "500/3",
+        "1250/3"
+      ],
+      "S_squared": "17231301",
+      "norms_display_only_float64": {
+        "B_2": 400.63213786919295,
+        "weighted_B_2": 1014.418745353661
+      },
+      "all_derivative_weights_equal_one": false
+    }
+  ],
+  "bianchi": [
+    {
+      "j": 1,
+      "all_ambient_Gram_entries_exact": true,
+      "STF_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "64",
+      "STF_norm_squared": "36",
+      "Rec_norm_squared": "4"
+    },
+    {
+      "j": 2,
+      "all_ambient_Gram_entries_exact": true,
+      "STF_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "40",
+      "STF_norm_squared": "36",
+      "Rec_norm_squared": "4"
+    },
+    {
+      "j": 3,
+      "all_ambient_Gram_entries_exact": true,
+      "STF_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "32",
+      "STF_norm_squared": "76/3",
+      "Rec_norm_squared": "28/9"
+    },
+    {
+      "j": 4,
+      "all_ambient_Gram_entries_exact": true,
+      "STF_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "28",
+      "STF_norm_squared": "24",
+      "Rec_norm_squared": "3"
+    }
+  ],
+  "kulkarni_nomizu": {
+    "all_algebraic_curvature_basis_dimension": 20,
+    "symmetric_two_tensor_basis_dimension": 10,
+    "adjoint_identity_all_200_basis_pairs_exact": true,
+    "Ricci_contraction_identity_exact": true,
+    "STF_right_inverse_Gram_exact": true,
+    "G_squared_norm": 24,
+    "g_wedge_g_equals_2G": true
+  },
+  "conformal": {
+    "finite_examples": [
+      {
+        "j": 1,
+        "all_three_directional_second_derivatives_identically_zero": true,
+        "Hessian_not_identically_zero": true
+      },
+      {
+        "j": 2,
+        "all_three_directional_second_derivatives_identically_zero": true,
+        "Hessian_not_identically_zero": true
+      },
+      {
+        "j": 3,
+        "all_three_directional_second_derivatives_identically_zero": true,
+        "Hessian_not_identically_zero": true
+      },
+      {
+        "j": 4,
+        "all_three_directional_second_derivatives_identically_zero": true,
+        "Hessian_not_identically_zero": true
+      }
+    ],
+    "shift_identity_verified_as_polynomial_at_orders_1_to_4": true,
+    "universal_argument": "For Q(k)=ell(k)=0, f(X+t k)=(Q(X)+2t g(X,k))ell(X)^j is affine in t for every X."
+  },
+  "software": {
+    "sympy": "1.14.0",
+    "numpy": "2.3.5"
+  },
+  "script_sha256": "442885493fafd7bb0ca64b113a4b874c1ee5406a6bed9ed8b610b1b9192fa04c",
+  "status": "PASS in the stated finite ranges; universal proofs reviewed separately."
+}

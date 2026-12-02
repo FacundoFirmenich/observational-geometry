@@ -1,0 +1,97 @@
+{
+  "claim_id": "REV20261129_certificates",
+  "mathematics": {
+    "assertion_tested": "Frozen rank certificates, modular minors, angular moment identities and exact FLRW comparisons.",
+    "coefficient_domain": "Rational and symbolic exact arithmetic; finite prime fields; IEEE double for designated numerical blocks.",
+    "conventions": "Original frozen signed tetrad, matrix and coordinate conventions; (-+++) metric.",
+    "inputs": [
+      "Archived explicit tensors, metrics and frozen designs; see hashed artifacts."
+    ],
+    "bounds": {
+      "group": "certificates",
+      "protocol": "Documented archive commands and original parameter grids."
+    },
+    "non_claims": [
+      "No empirical observations.",
+      "No proof of universal theorems by sampling.",
+      "No new design search or stochastic simulated data."
+    ]
+  },
+  "execution_artifacts": [
+    "verification/run_rechecks.py",
+    "evidence/historical/stage17/ETAPA16.md",
+    "evidence/historical/stage17/INFORME.md",
+    "evidence/historical/stage17/REPRODUCIR.md",
+    "evidence/historical/stage17/audit.json",
+    "evidence/historical/stage17/audit.py",
+    "evidence/historical/stage17/certificate.json",
+    "evidence/historical/stage17/conditioning.csv",
+    "evidence/historical/stage17/design.py",
+    "evidence/historical/stage17/matrices.npz",
+    "evidence/historical/stage17/parent_transport.py",
+    "evidence/historical/stage17/run1/jet_convergence.csv",
+    "evidence/historical/stage17/run1/wave.json",
+    "evidence/historical/stage17/run2/jet_convergence.csv",
+    "evidence/historical/stage17/run2/wave.json",
+    "evidence/historical/stage17/wave.py",
+    "evidence/historical/stage19/ETAPA18.md",
+    "evidence/historical/stage19/INFORME.md",
+    "evidence/historical/stage19/REPRODUCIR.md",
+    "evidence/historical/stage19/compute.py",
+    "evidence/historical/stage19/physical.py",
+    "evidence/historical/stage19/replay/five_weyl_subsets.csv",
+    "evidence/historical/stage19/replay/nine_subsets.csv",
+    "evidence/historical/stage19/replay/physical_checks.csv",
+    "evidence/historical/stage19/replay/physical_summary.json",
+    "evidence/historical/stage19/replay/summary.json",
+    "evidence/historical/stage19/run1/five_weyl_subsets.csv",
+    "evidence/historical/stage19/run1/nine_subsets.csv",
+    "evidence/historical/stage19/run1/physical_checks.csv",
+    "evidence/historical/stage19/run1/physical_summary.json",
+    "evidence/historical/stage19/run1/summary.json",
+    "evidence/historical/stage19/run2/five_weyl_subsets.csv",
+    "evidence/historical/stage19/run2/nine_subsets.csv",
+    "evidence/historical/stage19/run2/physical_checks.csv",
+    "evidence/historical/stage19/run2/physical_summary.json",
+    "evidence/historical/stage19/run2/summary.json",
+    "evidence/historical/stage20/CERTIFY_STAGE20.py",
+    "evidence/historical/stage20/INFORME.md",
+    "evidence/historical/stage20/REPRODUCIR.md",
+    "evidence/historical/stage20/certificate_replay.json",
+    "evidence/historical/stage21/CERTIFY_STAGE21.py",
+    "evidence/historical/stage21/ETAPA20.md",
+    "evidence/historical/stage21/INFORME.md",
+    "evidence/historical/stage21/REPRODUCIR.md",
+    "evidence/historical/stage21/angular.json",
+    "evidence/historical/stage21/angular.py",
+    "evidence/historical/stage21/angular_exploratory.py",
+    "evidence/historical/stage21/certificate.json",
+    "evidence/historical/stage21/certify.py",
+    "evidence/historical/stage21/flrw.json",
+    "evidence/historical/stage21/flrw.py",
+    "evidence/historical/stage21/matrices.npz"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "NumPy",
+      "version": "2.3.5"
+    },
+    {
+      "name": "SciPy",
+      "version": "1.17.0"
+    },
+    {
+      "name": "SymPy",
+      "version": "1.14.0"
+    }
+  ],
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  }
+}

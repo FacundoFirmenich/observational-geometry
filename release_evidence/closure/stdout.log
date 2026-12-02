@@ -1,0 +1,8 @@
+{"task": "four_ray_norm", "exit_status": 0}
+{"task": "quadratic", "exit_status": 0}
+{"task": "physics", "exit_status": 0}
+{"task": "independent_order_three", "exit_status": 0}
+{"task": "norms", "exit_status": 0}
+{"task": "blocks", "exit_status": 0}
+{"task": "independent_quadratic", "exit_status": 0}
+{"status": "PASS", "output": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result", "runtime_seconds": 20.673726133999935}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "ranks": [
+    1,
+    20,
+    59,
+    124
+  ],
+  "example_first_Weyl_jet": {
+    "component": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "derivative": 1,
+    "value": "-9/4"
+  },
+  "elapsed_seconds": 3.111700563999989
+}

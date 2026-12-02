@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "sympy_version": "1.14.0",
+  "profile": "arbitrary symbolic a(u)",
+  "checks": {
+    "metric_determinant_minus_one": true,
+    "inverse_exact": true,
+    "all_connection_components_match": true,
+    "all_curvature_components_match": true,
+    "ricci_identically_zero": true,
+    "tetrad_orthonormal": true,
+    "future_null_u_component": true,
+    "future_null_norm_polynomial": true,
+    "axis_ray_affine": true,
+    "axis_screen_parallel": true,
+    "calibrated_optical_matrix": true
+  },
+  "independent_curvature": {
+    "R_uxux": "-a(u)",
+    "R_uyuy": "a(u)"
+  },
+  "nonzero_connection_components": {
+    "Gamma^v_uu": "(-x**2 + y**2)*Derivative(a(u), u)/2",
+    "Gamma^v_ux": "-x*a(u)",
+    "Gamma^v_uy": "y*a(u)",
+    "Gamma^v_xu": "-x*a(u)",
+    "Gamma^v_yu": "y*a(u)",
+    "Gamma^x_uu": "-x*a(u)",
+    "Gamma^y_uu": "y*a(u)"
+  },
+  "nonzero_covariant_curvature_components": {
+    "R_uxux": "-a(u)",
+    "R_uxxu": "a(u)",
+    "R_uyuy": "a(u)",
+    "R_uyyu": "-a(u)",
+    "R_xuux": "a(u)",
+    "R_xuxu": "-a(u)",
+    "R_yuuy": "-a(u)",
+    "R_yuyu": "a(u)"
+  },
+  "unverified_by_computation": [
+    "smoothness and flatness of one-sided exponential profiles",
+    "Borel convergence and preservation of an arbitrary infinite tower",
+    "support, signature, and normal-neighbourhood arguments",
+    "global or characteristic uniqueness assertions"
+  ]
+}

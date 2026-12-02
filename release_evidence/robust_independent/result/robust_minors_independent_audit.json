@@ -1,0 +1,2022 @@
+{
+  "status": "PASS",
+  "auditor": "granular_duality",
+  "prime": 1000003,
+  "input_hashes_before_and_after": {
+    "/mnt/data/observational_geometry_supplement/verification/verify_robust_ray_catalogue.py": "64bac7e077a369357d14f3e5c4b6ccb749befaeb9c221cb7b7881ebc1b3acc5a",
+    "/mnt/data/observational_geometry_supplement/verification/robust_ray_catalogue_certificate.json": "e722cac17c45d4176c4449e5ee16e1383b4e5058de9315bd87f55f176808bc39"
+  },
+  "algorithm": "Independent forward Gaussian elimination with exact modular arithmetic and original-row determinant signs; no use of original rref/kernel/search routines",
+  "matrix_construction": "Reused reviewed geometric constructors; independently checked all full-minor hashes and pivot-parity determinant identities",
+  "counts": {
+    "j1_four_ray_subsets": 35,
+    "j2_five_ray_subsets": 21,
+    "j3_four_ray_subsets": 35,
+    "total": 91
+  },
+  "outcomes": {
+    "1": [
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 319928
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 548040
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 582141
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 713818
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 345795
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 601734
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 285313
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 103499
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 666460
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 29499
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 180233
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 860937
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 942411
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 62700
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 778978
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 351289
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 513766
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 185982
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 662629
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 69128
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 581534
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 664411
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 596536
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 491280
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 500867
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 870210
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 417550
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 686321
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 778340
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 677245
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 372953
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 325988
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 958921
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 290863
+      },
+      {
+        "rays": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 828137
+      }
+    ],
+    "2": [
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 109429
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 4704
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 470345
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 219298
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 200749
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 918098
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 308528
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 419290
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 796568
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 738778
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 517166
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 11225
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 520602
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 139183
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 37902
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 77046
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 565719
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 899062
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 566473
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 341656
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 435942
+      }
+    ],
+    "3": [
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 829422
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 99373
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 395223
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 206037
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 887697
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 842361
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 848308
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 549003
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 97872
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 715361
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 15396
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 353197
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 337566
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 621320
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 457540
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 991430
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 688550
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 535020
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 631480
+      },
+      {
+        "rays": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 334911
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 327078
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 834027
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 78805
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 85246
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 490571
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 492732
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 343843
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 894696
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 288491
+      },
+      {
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 953681
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ]
+        ],
+        "determinant_original_order_mod_prime": 187790
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 188754
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 299210
+      },
+      {
+        "rays": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 361298
+      },
+      {
+        "rays": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -3,
+            3
+          ]
+        ],
+        "determinant_original_order_mod_prime": 254957
+      }
+    ]
+  },
+  "seconds": 3.857336819000011,
+  "scope": "Finite rational rank certificates at j=1,2,3; all-order conclusions require analytic prolongation proof"
+}

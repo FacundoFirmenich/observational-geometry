@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "claim_id": "granular-optics-R0101",
+  "repository": {
+    "commit": "unavailable: task workspace is not a git checkout",
+    "dirty": true
+  },
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "/mnt/data/observational_geometry_supplement/verification/verify_granular_optics.py",
+    "--source-root",
+    "/mnt/data/observational_geometry_supplement",
+    "--output-dir",
+    "/mnt/data/observational_geometry_supplement/runs/full_001/granular_optics/result"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.13.5"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "SciPy",
+        "version": "1.17.0"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.3.5"
+      }
+    ],
+    "hardware": "x86_64; Linux"
+  },
+  "mathematics": {
+    "assertion_tested": "sharp scalar deterministic minimax recovery of R_0101 from the actual nine-ray 27-by-19 scalar-free curvature map for one declared heterogeneous budget profile",
+    "coefficient_domain": "Q(sqrt(2)); float64 LP selects supports only",
+    "conventions": "27 unweighted entries (J11,J22,J12), grouped per physical screen; componentwise deterministic bounds; R(e0,e1,e0,e1), scalar-free algebraic curvature E0 in signature (-,+,+,+)",
+    "inputs": [
+      "/mnt/data/observational_geometry_supplement/verification/verify_finite_angular_norms.py",
+      "/mnt/data/observational_geometry_supplement/verification/verify_granular_optics.py"
+    ],
+    "bounds": {
+      "jet_order": 0,
+      "rays": 9,
+      "channels": 27,
+      "parameter_dimension": 19,
+      "budget_profiles": 1
+    },
+    "non_claims": [
+      "No empirical observation or synthetic measurement data",
+      "No finite test proves the all-order theorems",
+      "No interval claim for decimal approximations"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T01:56:10.099057+00:00",
+    "runtime_seconds": 2.8309215859999313,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "runs/full_001/granular_optics/result/granular_optical_certificate.json",
+      "sha256": "5e3022ced4f243ee19c3237ba52badae725b9f3ed7d2297c47d8b809090dd016",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    "A^T lambda=target",
+    "all 54 local primal inequalities",
+    "27 exact complementarity identities",
+    "primal objective=dual objective",
+    "minimum Euclidean dual in ran(A)",
+    "strict aggregate envelope gap",
+    "scalar curvature zero",
+    "all 256 algebraic Bianchi identities"
+  ],
+  "result": "implementation and finite assertion verified exactly over Q(sqrt(2))",
+  "residual_risks": [
+    "Float64 support selection affects ability to find a certificate, never acceptance of an invalid exact certificate"
+  ],
+  "input_artifacts": [
+    {
+      "path": "verification/verify_finite_angular_norms.py",
+      "sha256": "022d69ae6cc011497ac095a0cf33a60d634ba4b0886e7bc655da3c750838746b",
+      "sha256_after": "022d69ae6cc011497ac095a0cf33a60d634ba4b0886e7bc655da3c750838746b"
+    },
+    {
+      "path": "verification/verify_granular_optics.py",
+      "sha256": "a95e3a8dcd8daf950cd6912e70d2a2100b5ae4de7efdb61032f1d084138dc901",
+      "sha256_after": "a95e3a8dcd8daf950cd6912e70d2a2100b5ae4de7efdb61032f1d084138dc901"
+    }
+  ],
+  "declared_results": [
+    "runs/full_001/granular_optics/result/granular_optical_certificate.json"
+  ],
+  "manifest_root": "/mnt/data/observational_geometry_supplement"
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "claim_id": "independent-91-optical-minors",
+  "repository": {
+    "commit": "unavailable: task workspace is not a git checkout",
+    "dirty": true
+  },
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "/mnt/data/observational_geometry_supplement/verification/audit_robust_minors_portable.py",
+    "--source-script",
+    "/mnt/data/observational_geometry_supplement/verification/verify_robust_ray_catalogue.py",
+    "--certificate",
+    "/mnt/data/observational_geometry_supplement/verification/robust_ray_catalogue_certificate.json",
+    "--output-dir",
+    "/mnt/data/observational_geometry_supplement/runs/full_001/robust_independent/result"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.13.5"
+      },
+      {
+        "name": "NumPy",
+        "version": "2.3.5"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      }
+    ],
+    "hardware": "x86_64; Linux"
+  },
+  "mathematics": {
+    "assertion_tested": "All 91 recorded full-column minors are nonzero over Q, certified modulo prime 1000003 with independent elimination",
+    "coefficient_domain": "F_1000003 applied to integer geometric matrices",
+    "conventions": "Ordered bivectors (01,02,03,23,31,12), symmetric derivative indices, full Bianchi rows and calibrated null-screen blocks",
+    "inputs": [
+      "/mnt/data/observational_geometry_supplement/verification/verify_robust_ray_catalogue.py",
+      "/mnt/data/observational_geometry_supplement/verification/robust_ray_catalogue_certificate.json"
+    ],
+    "bounds": {
+      "orders": [
+        1,
+        2,
+        3
+      ],
+      "minors": 91
+    },
+    "non_claims": [
+      "All-order injectivity requires the separate prolongation proof",
+      "Matrix constructors are reused after source review; elimination is independent"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T01:56:14.022512+00:00",
+    "runtime_seconds": 3.85793785199985,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "runs/full_001/robust_independent/result/robust_minors_independent_audit.json",
+      "sha256": "85035f8e2d1469d9049bdb594ccd4db4ea2986f16666349f98cfa0ee5acf22d6",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    "prime verified",
+    "91 full matrix hashes",
+    "91 independent forward determinants",
+    "91 pivot-parity identities",
+    "inputs unchanged"
+  ],
+  "result": "implementation and finite assertion verified in the stated range",
+  "residual_risks": [
+    "Finite rank certification is separate from all-order analytic prolongation"
+  ],
+  "input_artifacts": [
+    {
+      "path": "verification/verify_robust_ray_catalogue.py",
+      "sha256": "64bac7e077a369357d14f3e5c4b6ccb749befaeb9c221cb7b7881ebc1b3acc5a",
+      "sha256_after": "64bac7e077a369357d14f3e5c4b6ccb749befaeb9c221cb7b7881ebc1b3acc5a"
+    },
+    {
+      "path": "verification/robust_ray_catalogue_certificate.json",
+      "sha256": "e722cac17c45d4176c4449e5ee16e1383b4e5058de9315bd87f55f176808bc39",
+      "sha256_after": "e722cac17c45d4176c4449e5ee16e1383b4e5058de9315bd87f55f176808bc39"
+    },
+    {
+      "path": "verification/audit_robust_minors_portable.py",
+      "sha256": "f081c8d352a996a8075e4fafdfab06494f297aba629f5572feb45a3cbcdca05c",
+      "sha256_after": "f081c8d352a996a8075e4fafdfab06494f297aba629f5572feb45a3cbcdca05c"
+    }
+  ],
+  "declared_results": [
+    "runs/full_001/robust_independent/result/robust_minors_independent_audit.json"
+  ],
+  "manifest_root": "/mnt/data/observational_geometry_supplement"
+}

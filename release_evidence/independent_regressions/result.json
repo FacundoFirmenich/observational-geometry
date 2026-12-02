@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "software": {
+    "Python": "3.13.5",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "SymPy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "spherical_series": {
+    "product": "3*x**4 + 12*x**6 + 218*x**8/5 + O(x**10)",
+    "positive_square_root": "sqrt(3)*x**2 + 2*sqrt(3)*x**4 + 79*sqrt(3)*x**6/15 + O(x**8)",
+    "four_arctan_in_x": "4*sqrt(3)*x**2 + 8*sqrt(3)*x**4 + 256*sqrt(3)*x**6/15 + O(x**8)",
+    "excess_in_t": "sqrt(3)*t**6/240 + sqrt(3)*t**4/32 + sqrt(3)*t**2/4 + O(t**8)",
+    "antecedent": "tan(3x)*tan(x)**3, an analytic nonnegative function for real x near 0; after factoring x**4 its residual is strictly positive."
+  },
+  "temporal_margin": {
+    "rho": "sqrt(1 - delta)",
+    "d_log_rho_d_delta": "-1/(2*(1 - delta))",
+    "chain_rule_result": "(z**2 - 1)/(2*(delta - 1))",
+    "interpretation": "z=t_{sqrt(1-delta)}; exponent 2 and a minus sign inside 1-z**2; positive derivative because 0<z<1."
+  },
+  "flux_corollary": {
+    "P_L": "0",
+    "magnetic_stress_positive_B": "Matrix([[B/kappa, 0, 0, 0], [0, -B/kappa, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",
+    "citation_target": "newphys:eq:general-magnetic-stress = (C.3)",
+    "transformation_law": "B -> exp(-2u) B; I -> exp(-4u) I; dV -> exp(2u) dV is unnumbered prose immediately following (C.3).",
+    "comparison": "Einstein=diag(K,-K,0,0)=kappa*T gives K=abs(B)."
+  },
+  "tau_independent": {
+    "domain_dimension": 224,
+    "domain_rank_exact": 196,
+    "output_dimension": 240,
+    "tau_3_svd": 0.0005888842814549375,
+    "sigma_max_3_svd": 1.3438279912706317,
+    "smallest_5_singular_values": [
+      0.007908456149857896,
+      0.006707123193092763,
+      0.002471309693271058,
+      0.0016357179430732645,
+      0.0005888842814549375
+    ],
+    "basis_orthogonality_residual": 3.580755090887065e-15,
+    "construction": "Exact rational Bianchi kernel, direct ordered component contractions, exact norm multiplicities, weighted QR, SVD.",
+    "supplied_matrices_match_exact_direct_construction": true,
+    "rayleigh_quotient_80dps": "0.0000003467846969446105560398751326930022556892457041843568422760107660738834",
+    "sqrt_rayleigh_80dps_diagnostic": "0.0005888842814548632151661852459784734176993252848176508911264404875282089",
+    "high_precision_scope": "The exact-matrix Rayleigh quotient is evaluated at 80 dps on a double-precision singular-vector candidate; the displayed extra digits are diagnostic, not claimed certified digits of the true minimum."
+  },
+  "exact_positivity": {
+    "prime": 1000003,
+    "minor_dimension": 420,
+    "computed_residue": 774190,
+    "expected_residue": 774190,
+    "conclusion": "The unweighted rational stacked (Q_3,L_3) has full column rank. Positive row and norm scalings preserve injectivity, proving tau_3>0."
+  },
+  "elapsed_seconds": 1.6045088550001765
+}

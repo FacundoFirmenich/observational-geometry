@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite-basis and direction checks; universal statements use the written proofs.",
+  "arithmetic": "integer, rational and the exact real algebraic field Q(sqrt(2))",
+  "randomness_used": false,
+  "software": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "script_sha256": "c0c52c79246c6a63bfeb50c6b7c1a096e57da9ac037fee6498a03a885e8bf6cf",
+  "temporal_catalogue": [
+    {
+      "j": 1,
+      "temporal_vectors": 4,
+      "screen_matrix_readings": 36,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 2,
+      "largest_timelike_metric_norm": "-15/16",
+      "all_timelike": true
+    },
+    {
+      "j": 2,
+      "temporal_vectors": 10,
+      "screen_matrix_readings": 90,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 4,
+      "largest_timelike_metric_norm": "-8/9",
+      "all_timelike": true
+    },
+    {
+      "j": 3,
+      "temporal_vectors": 20,
+      "screen_matrix_readings": 180,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 8,
+      "largest_timelike_metric_norm": "-55/64",
+      "all_timelike": true
+    },
+    {
+      "j": 4,
+      "temporal_vectors": 35,
+      "screen_matrix_readings": 315,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 16,
+      "largest_timelike_metric_norm": "-21/25",
+      "all_timelike": true
+    },
+    {
+      "j": 5,
+      "temporal_vectors": 56,
+      "screen_matrix_readings": 504,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 32,
+      "largest_timelike_metric_norm": "-119/144",
+      "all_timelike": true
+    },
+    {
+      "j": 6,
+      "temporal_vectors": 84,
+      "screen_matrix_readings": 756,
+      "newton_inverse_identity": true,
+      "newton_inverse_infinity_norm": 64,
+      "largest_timelike_metric_norm": "-40/49",
+      "all_timelike": true
+    }
+  ],
+  "null_design": {
+    "integer_vectors": [
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "trace_design_determinant": 384,
+    "normalized_trace_design_determinant": "3*sqrt(2)",
+    "trace_rank": 9,
+    "real_shear_rank": 10,
+    "scalar_free_design_shape": [
+      27,
+      19
+    ],
+    "scalar_free_design_rank": 19,
+    "coordinates": "trace and calibrated complex quartic shear; invertibly equivalent to the three screen-matrix entries"
+  }
+}

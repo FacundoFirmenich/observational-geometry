@@ -1,0 +1,14 @@
+{
+  "claim_id": "FINITE_COMPLETION_COMPONENT_STABILITY_J1_J4",
+  "mathematics": {
+    "assertion_tested": "For each j=1,2,3,4, exact Newton-to-tensor conversion and the complete temporal inverse agree with direct tensor evaluation; the displayed infinity norms and row sums hold; symmetrized contracted Bianchi recovers the scalar derivative for every homogeneous linearized metric basis symbol of degree j+2; direct nine-ray algebraic-curvature contractions have rank 19.",
+    "coefficient_domain": "Q; Q(sqrt(2)) for the nine calibrated null directions",
+    "conventions": "One unweighted component per distinct symmetric derivative multi-index. Curvature slots use ordinary positive Euclidean Frobenius norm in the fixed Lorentz tetrad. Metric signs (-1,1,1,1). The mesh is h=1/[2(j+1)].",
+    "inputs": ["All polynomial tensor basis vectors at orders 1 through 4", "All symmetric metric monomials of homogeneous degrees 3 through 6", "The 20-dimensional algebraic curvature basis and the nine rays specified in Appendix int:sup:null"],
+    "bounds": {"j_min": 1, "j_max": 4},
+    "non_claims": ["The finite run does not establish an all-order theorem", "No exact spectral norm of C_j or the projected full inverse is asserted", "No empirical or simulated physical observations are introduced", "No conditioning result for Jacobi differentiation is asserted"]
+  },
+  "execution_artifacts": ["verification/verify_finite_stability.py", "EN/integration/finite_complement.tex", "ES/integration/finite_complement.tex"],
+  "software": [{"name": "Python", "version": "3.12.14"}, {"name": "SymPy", "version": "1.14.0"}],
+  "randomness": {"used": false, "generator": "", "seed": null}
+}

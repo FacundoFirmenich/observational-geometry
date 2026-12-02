@@ -1,0 +1,10 @@
+{"accepted_ray": [1, -1], "catalogue_size": 5}
+{"accepted_ray": [-3, -1], "catalogue_size": 6}
+{"accepted_ray": [-3, 3], "catalogue_size": 7}
+{"order": 1, "subsets": 35, "all_full_rank": true}
+{"order": 2, "subsets": 21, "all_full_rank": true}
+{"order": 3, "subsets": 35, "all_full_rank": true}
+{"full_minor_order": 1, "certified": 35}
+{"full_minor_order": 2, "certified": 21}
+{"full_minor_order": 3, "certified": 35}
+{"status": "PASS", "rays": [[0, 0], [1, 0], [0, 1], [2, 3], [1, -1], [-3, -1], [-3, 3]], "elapsed_seconds": 16.27816155000005}

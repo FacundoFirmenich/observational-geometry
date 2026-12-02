@@ -1,0 +1,190 @@
+{
+  "assertion_tested": "Exhaustive exact parameter, gauge and normal-map ranks for j=0..3; explicit nonconformal Weyl first jet; direct finite-curvature equality along one nonflat analytic example.",
+  "status": "PASS",
+  "orders": [
+    {
+      "j": 0,
+      "parameter_ambient_dimension": 11,
+      "divisibility_constraint_rank": 10,
+      "admissible_parameter_dimension": 1,
+      "gauge_dimension": 0,
+      "image_rank_exact": 1,
+      "expected_optical_kernel_dimension": 1,
+      "radial_identity_exact": true,
+      "gauge_annihilated_exactly": true,
+      "coefficient_domain": "Q"
+    },
+    {
+      "j": 1,
+      "parameter_ambient_dimension": 44,
+      "divisibility_constraint_rank": 20,
+      "admissible_parameter_dimension": 24,
+      "gauge_dimension": 4,
+      "image_rank_exact": 20,
+      "expected_optical_kernel_dimension": 20,
+      "radial_identity_exact": true,
+      "gauge_annihilated_exactly": true,
+      "coefficient_domain": "Q"
+    },
+    {
+      "j": 2,
+      "parameter_ambient_dimension": 110,
+      "divisibility_constraint_rank": 35,
+      "admissible_parameter_dimension": 75,
+      "gauge_dimension": 16,
+      "image_rank_exact": 59,
+      "expected_optical_kernel_dimension": 59,
+      "radial_identity_exact": true,
+      "gauge_annihilated_exactly": true,
+      "coefficient_domain": "Q"
+    },
+    {
+      "j": 3,
+      "parameter_ambient_dimension": 220,
+      "divisibility_constraint_rank": 56,
+      "admissible_parameter_dimension": 164,
+      "gauge_dimension": 40,
+      "image_rank_exact": 124,
+      "expected_optical_kernel_dimension": 124,
+      "radial_identity_exact": true,
+      "gauge_annihilated_exactly": true,
+      "coefficient_domain": "Q"
+    }
+  ],
+  "nonconformal_example": {
+    "A_01": "y",
+    "A_02": "-x",
+    "other_A_components": "zero except symmetry",
+    "A_XX_exactly_zero": true,
+    "nonzero_first_Weyl_jet_components": [
+      {
+        "component": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "derivative": 1,
+        "value": "-9/4"
+      },
+      {
+        "component": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "derivative": 1,
+        "value": "9/4"
+      },
+      {
+        "component": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "derivative": 3,
+        "value": "3/2"
+      },
+      {
+        "component": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "derivative": 3,
+        "value": "-3/2"
+      },
+      {
+        "component": [
+          0,
+          2,
+          1,
+          2
+        ],
+        "derivative": 2,
+        "value": "-9/4"
+      },
+      {
+        "component": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "derivative": 3,
+        "value": "-3/2"
+      },
+      {
+        "component": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "derivative": 2,
+        "value": "9/4"
+      },
+      {
+        "component": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "derivative": 3,
+        "value": "3/2"
+      }
+    ],
+    "linearized_Ricci": [
+      [
+        "0",
+        "-15*y/2",
+        "15*x/2",
+        "0"
+      ],
+      [
+        "-15*y/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "15*x/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "linearized_scalar": "0"
+  },
+  "nonflat_background_check": {
+    "background": "eta + w tensor w, w=(y,0,-t,0)",
+    "perturbation": "The cubic h from A_01=y, A_02=-x",
+    "ray": "X=lambda(1,1,0,0)",
+    "screen_Gram": "Matrix([[lambda**2 + 1, 0], [0, 1]])",
+    "coordinate_tidal_matrix": "Matrix([[(-2*lambda**2 - 3)/(lambda**2 + 1), 0], [0, 0]])",
+    "parallel_screen_tidal_matrix": "Matrix([[(-2*lambda**2 - 3)/(lambda**2 + 1)**2, 0], [0, 0]])",
+    "Jacobi_matrix": "Matrix([[lambda*sqrt(lambda**2 + 1), 0], [0, lambda]])",
+    "both_metrics_direct_curvature_equal_exactly": true,
+    "Jacobi_equation_exact": true
+  },
+  "non_claims": [
+    "Finite ranks alone do not prove the all-order classification.",
+    "One exact metric example alone does not prove universal optical-fibre equivalence."
+  ],
+  "script_sha256": "59becaf874608b7c937e57287607efdff1906e50fd79d6eff5260f0057ea4ffd",
+  "software": {
+    "Python": "3.13.5",
+    "SymPy": "1.14.0"
+  },
+  "elapsed_seconds": 3.111700563999989
+}

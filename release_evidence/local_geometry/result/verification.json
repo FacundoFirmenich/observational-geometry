@@ -1,0 +1,164 @@
+{
+  "arithmetic": "Exact rational polynomial algebra and cyclotomic quotient rings over Q",
+  "observations_used": "None; these are algebraic identity checks, not empirical or simulated data.",
+  "metric_basis": {
+    "orders": [
+      {
+        "j": 1,
+        "metric_monomials": 200,
+        "nonzero_linearized_curvature_monomials": 172,
+        "identities_per_monomial": 6,
+        "passed": true
+      },
+      {
+        "j": 2,
+        "metric_monomials": 350,
+        "nonzero_linearized_curvature_monomials": 322,
+        "identities_per_monomial": 6,
+        "passed": true
+      },
+      {
+        "j": 3,
+        "metric_monomials": 560,
+        "nonzero_linearized_curvature_monomials": 532,
+        "identities_per_monomial": 6,
+        "passed": true
+      }
+    ],
+    "exact_polynomial_identities": 6660
+  },
+  "chebyshev": {
+    "orders": [
+      {
+        "j": 1,
+        "n": 2,
+        "cyclotomic_order": 8,
+        "exact_gram_entries": 4,
+        "passed": true
+      },
+      {
+        "j": 2,
+        "n": 3,
+        "cyclotomic_order": 12,
+        "exact_gram_entries": 9,
+        "passed": true
+      },
+      {
+        "j": 3,
+        "n": 4,
+        "cyclotomic_order": 16,
+        "exact_gram_entries": 16,
+        "passed": true
+      },
+      {
+        "j": 4,
+        "n": 5,
+        "cyclotomic_order": 20,
+        "exact_gram_entries": 25,
+        "passed": true
+      },
+      {
+        "j": 5,
+        "n": 6,
+        "cyclotomic_order": 24,
+        "exact_gram_entries": 36,
+        "passed": true
+      },
+      {
+        "j": 6,
+        "n": 7,
+        "cyclotomic_order": 28,
+        "exact_gram_entries": 49,
+        "passed": true
+      },
+      {
+        "j": 7,
+        "n": 8,
+        "cyclotomic_order": 32,
+        "exact_gram_entries": 64,
+        "passed": true
+      }
+    ],
+    "exact_gram_entries": 203,
+    "interpretation": "Tensor product exactness follows by the proved product rule."
+  },
+  "minimax_witness": [
+    {
+      "j": 1,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 2,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 3,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 4,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 5,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 6,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 7,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    },
+    {
+      "j": 8,
+      "C0202": "1/2",
+      "ordered_Frobenius_squared": "1",
+      "normalized_full_screen_bound": "1/2",
+      "passed": true
+    }
+  ],
+  "noisy_compatibility_counterexample": {
+    "j": 2,
+    "scalar_completion": "0",
+    "required_scalar_gradient": [
+      "-4 X1",
+      "4 X0",
+      "0",
+      "0"
+    ],
+    "actual_scalar_gradient": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "violates_differential_contracted_Bianchi": true,
+    "pointwise_algebraic_curvature": true
+  },
+  "general_status": "General theorems are proved analytically in the EN/ES modules; finite checks audit implementation and signs.",
+  "elapsed_seconds": 1.388,
+  "all_assertions_passed": true
+}

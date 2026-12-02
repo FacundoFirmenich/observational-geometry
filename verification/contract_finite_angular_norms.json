@@ -1,0 +1,14 @@
+{
+  "claim_id": "FINITE_NINE_RAY_ANGULAR_SPECTRUM",
+  "mathematics": {
+    "assertion_tested": "The nine-ray map on scalar-free algebraic curvature has rank 19; its singular spectrum under the declared norms agrees numerically between a 256-component orthonormal QR basis, a generalized symmetric eigenproblem, and an 80-digit whitened Gram computation.",
+    "coefficient_domain": "Exact Q and Q(sqrt(2)) tensor and Gram matrices; floating-point QR/generalized eigenproblem; 80-digit mpmath eigenproblem",
+    "conventions": "Domain: full 256-component positive Euclidean Frobenius norm restricted to scalar-free algebraic curvature E0, with an orthonormal basis. Codomain: 27 unweighted entries J11,J22,J12. Nine directions are cuboctahedral one-based indices 2,3,4,5,6,8,9,10,12; s1=(e3 cross n)/|e3 cross n| and s2=n cross s1.",
+    "inputs": ["The complete 19-dimensional scalar-free algebraic curvature basis", "The specified nine normalized null rays and calibrated screens"],
+    "bounds": {"number_of_rays": 9, "domain_dimension": 19, "codomain_dimension": 27, "high_precision_decimal_digits": 80, "float64_residual_tolerance": 1e-12, "high_precision_residual_tolerance": "1e-60"},
+    "non_claims": ["The reported singular values are numerical approximations, not certified intervals", "These norms and this screen convention are part of the claim", "No empirical or simulated physical observations are introduced", "Positive-order temporal tests are not repeated"]
+  },
+  "execution_artifacts": ["verification/verify_finite_angular_norms.py"],
+  "software": [{"name": "Python", "version": "3.12.14"}, {"name": "SymPy", "version": "1.14.0"}, {"name": "NumPy", "version": "2.3.5"}, {"name": "SciPy", "version": "1.17.0"}, {"name": "mpmath", "version": "1.3.0"}],
+  "randomness": {"used": false, "generator": "", "seed": null}
+}

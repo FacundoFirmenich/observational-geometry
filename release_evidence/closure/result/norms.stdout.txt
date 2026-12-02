@@ -1,0 +1,1 @@
+{"status": "completed", "temporal_orders": [1, 2, 3, 4], "bianchi_orders": [1, 2, 3, 4, 5, 6], "result": "/mnt/data/observational_geometry_supplement/runs/full_001/closure/result/work/norms/checks.json"}

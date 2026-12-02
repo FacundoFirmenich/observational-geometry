@@ -1,0 +1,1 @@
+{"status": "PASS in the stated finite ranges; universal proofs reviewed separately.", "output": "/mnt/data/observational_geometry_supplement/runs/full_001/independent_norms/result.json", "temporal_cases": 8, "bianchi_orders": [1, 2, 3, 4], "curvature_basis_pairs": 200}

@@ -1,0 +1,50 @@
+{
+  "exact_checks": [
+    "q_and_UMI",
+    "r_m_squared",
+    "equi_area",
+    "screw_Lorentz_isometry",
+    "orientation_preservation",
+    "six_turns_rotation",
+    "quotient_loop_trace",
+    "nontrivial_flat_quotient_holonomy",
+    "optimal_h",
+    "optimal_d",
+    "shared_optimal_h",
+    "triadic_bias_ratio",
+    "triadic_noise_ratio",
+    "triadic_commutator_ratio"
+  ],
+  "count": 14,
+  "rotation_2U": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/2",
+      "-sqrt(3)/2",
+      "0"
+    ],
+    [
+      "0",
+      "sqrt(3)/2",
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "flat_cylinder_trace": 4,
+  "flat_screw_trace": 3,
+  "shared_size_optimum": "3**(1/5)*C**(1/5)*delta**(1/5)/(2*A + 2*B)**(1/5)",
+  "independent_h_optimum": "2**(1/10)*B**(1/10)*C**(1/5)*delta**(1/5)/A**(3/10)",
+  "independent_d_optimum": "2**(3/5)*A**(1/5)*C**(1/5)*delta**(1/5)/(2*B**(2/5))"
+}

@@ -1,0 +1,302 @@
+{
+  "assertions_passed": true,
+  "coefficient_domain": "Q, except labeled display-only numerics",
+  "randomness_used": false,
+  "multinomial_maxima": [
+    {
+      "j": 0,
+      "w_j_max": "1",
+      "all_multiindices": 1
+    },
+    {
+      "j": 1,
+      "w_j_max": "1",
+      "all_multiindices": 4
+    },
+    {
+      "j": 2,
+      "w_j_max": "2",
+      "all_multiindices": 10
+    },
+    {
+      "j": 3,
+      "w_j_max": "6",
+      "all_multiindices": 20
+    },
+    {
+      "j": 4,
+      "w_j_max": "24",
+      "all_multiindices": 35
+    },
+    {
+      "j": 5,
+      "w_j_max": "60",
+      "all_multiindices": 56
+    },
+    {
+      "j": 6,
+      "w_j_max": "180",
+      "all_multiindices": 84
+    },
+    {
+      "j": 7,
+      "w_j_max": "630",
+      "all_multiindices": 120
+    },
+    {
+      "j": 8,
+      "w_j_max": "2520",
+      "all_multiindices": 165
+    },
+    {
+      "j": 9,
+      "w_j_max": "7560",
+      "all_multiindices": 220
+    },
+    {
+      "j": 10,
+      "w_j_max": "25200",
+      "all_multiindices": 286
+    },
+    {
+      "j": 11,
+      "w_j_max": "92400",
+      "all_multiindices": 364
+    },
+    {
+      "j": 12,
+      "w_j_max": "369600",
+      "all_multiindices": 455
+    }
+  ],
+  "temporal": [
+    {
+      "j": 1,
+      "dimension": 4,
+      "matrix_entries_checked": 16,
+      "B_inverse_exact": true,
+      "all_row_signs_and_sums_exact": true,
+      "positive_polynomial_exact": true,
+      "S_j_squared": "193",
+      "weighted_B_Frobenius_squared": "97",
+      "row_sum_lower_bound_squared": "193/4"
+    },
+    {
+      "j": 2,
+      "dimension": 10,
+      "matrix_entries_checked": 100,
+      "B_inverse_exact": true,
+      "all_row_signs_and_sums_exact": true,
+      "positive_polynomial_exact": true,
+      "S_j_squared": "47521",
+      "weighted_B_Frobenius_squared": "13960",
+      "row_sum_lower_bound_squared": "47521/10"
+    },
+    {
+      "j": 3,
+      "dimension": 20,
+      "matrix_entries_checked": 400,
+      "B_inverse_exact": true,
+      "all_row_signs_and_sums_exact": true,
+      "positive_polynomial_exact": true,
+      "S_j_squared": "117253129/9",
+      "weighted_B_Frobenius_squared": "22154537/9",
+      "row_sum_lower_bound_squared": "117253129/180"
+    },
+    {
+      "j": 4,
+      "dimension": 35,
+      "matrix_entries_checked": 1225,
+      "B_inverse_exact": true,
+      "all_row_signs_and_sums_exact": true,
+      "positive_polynomial_exact": true,
+      "S_j_squared": "3794675201",
+      "weighted_B_Frobenius_squared": "11864002399/24",
+      "row_sum_lower_bound_squared": "3794675201/35"
+    }
+  ],
+  "bianchi": [
+    {
+      "j": 1,
+      "target_dimension": 4,
+      "ambient_input_dimension": 64,
+      "STF_input_dimension": 36,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "64",
+      "STF_norm_squared": "36",
+      "recomposition_norm_squared": "4",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "36",
+          "multiplicity": 4
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "target_dimension": 10,
+      "ambient_input_dimension": 160,
+      "STF_input_dimension": 90,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "40",
+      "STF_norm_squared": "36",
+      "recomposition_norm_squared": "4",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "20",
+          "multiplicity": 9
+        },
+        {
+          "eigenvalue": "36",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "j": 3,
+      "target_dimension": 20,
+      "ambient_input_dimension": 320,
+      "STF_input_dimension": 180,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "32",
+      "STF_norm_squared": "76/3",
+      "recomposition_norm_squared": "28/9",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "44/3",
+          "multiplicity": 16
+        },
+        {
+          "eigenvalue": "76/3",
+          "multiplicity": 4
+        }
+      ]
+    },
+    {
+      "j": 4,
+      "target_dimension": 35,
+      "ambient_input_dimension": 560,
+      "STF_input_dimension": 315,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "28",
+      "STF_norm_squared": "24",
+      "recomposition_norm_squared": "3",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "12",
+          "multiplicity": 25
+        },
+        {
+          "eigenvalue": "20",
+          "multiplicity": 9
+        },
+        {
+          "eigenvalue": "24",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "j": 5,
+      "target_dimension": 56,
+      "ambient_input_dimension": 896,
+      "STF_input_dimension": 504,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "128/5",
+      "STF_norm_squared": "516/25",
+      "recomposition_norm_squared": "68/25",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "52/5",
+          "multiplicity": 36
+        },
+        {
+          "eigenvalue": "84/5",
+          "multiplicity": 16
+        },
+        {
+          "eigenvalue": "516/25",
+          "multiplicity": 4
+        }
+      ]
+    },
+    {
+      "j": 6,
+      "target_dimension": 84,
+      "ambient_input_dimension": 1344,
+      "STF_input_dimension": 756,
+      "ambient_Gram_exact": true,
+      "STF_Gram_differential_identity_exact": true,
+      "STF_Gram_characteristic_polynomial_exact": true,
+      "ambient_norm_squared": "24",
+      "STF_norm_squared": "20",
+      "recomposition_norm_squared": "8/3",
+      "STF_Gram_spectrum": [
+        {
+          "eigenvalue": "28/3",
+          "multiplicity": 49
+        },
+        {
+          "eigenvalue": "44/3",
+          "multiplicity": 25
+        },
+        {
+          "eigenvalue": "164/9",
+          "multiplicity": 9
+        },
+        {
+          "eigenvalue": "20",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
+  "curvature": {
+    "ordered_curvature_components": 256,
+    "STF_basis_vectors": 9,
+    "Ricci_right_inverse_and_Gram_exact": true,
+    "G_norm_squared": "24",
+    "witness_alpha": [
+      "1/7",
+      "4/7",
+      "4/7",
+      "4/7"
+    ],
+    "witness_beta": [
+      "0",
+      "1",
+      "-1",
+      "0"
+    ],
+    "witness_Weyl_norm_squared": "39952/7203",
+    "all_1024_differential_Bianchi_witness_entries_zero": true
+  },
+  "root": {
+    "rational_root_bracket": [
+      "413850659036391/10000000000000000",
+      "51731332379549/1250000000000000"
+    ],
+    "log_series_terms": [
+      40,
+      41
+    ],
+    "bracket_signs_certified_over_Q": true,
+    "display_only_numerics_80_decimal_precision": {
+      "u_star": "0.0413850659036391298510959030346409671730268943636073539620732",
+      "t_star": "0.141911163092600892057307475305924881854141093440137841057837",
+      "Lambda_rec": "19.0266605907179171277926964570175543413832564938497458973133"
+    },
+    "Lambda_rec_display_is_not_an_interval_certificate": true
+  },
+  "scope": "Finite checks only; see physical_completion_EN.tex for all-order proofs."
+}
