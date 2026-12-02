@@ -1,0 +1,6 @@
+# Scientific replay environment used for this edition: CPython 3.12.14.
+# TeX compilation is separate and uses the existing build.py plus TeX Live.
+numpy==2.3.5
+scipy==1.17.0
+sympy==1.14.0
+mpmath==1.3.0
